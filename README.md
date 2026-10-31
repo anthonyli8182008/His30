@@ -8,6 +8,15 @@ surprising-but-specific analysis in the course's *"By looking at X, we can see Y
 Z"* framework, and essays built on specific evidence from several readings — using the study techniques with the
 strongest research support (retrieval practice, spacing, successive relearning).
 
+<p align="center">
+  <img src="docs/screenshots/today-desktop.png" alt="Today page: exam countdown, predicted recall on exam day, the next recommended step and a day plan" width="640">
+</p>
+<p align="center">
+  <img src="docs/screenshots/flashcard-mobile.png" alt="Flashcard on a phone with rating buttons" width="210">
+  <img src="docs/screenshots/idgym-mobile.png" alt="ID Gym model answer with colour-coded X, Y and Z" width="210">
+  <img src="docs/screenshots/term-desktop.png" alt="Term page with identification and significance statements" width="400">
+</p>
+
 ## Open the app
 
 - **Easiest:** open `app/index.html` in any modern browser (double-click it). No install, no account, no
@@ -59,6 +68,7 @@ His30/
 │   └── readings/*.json       ← one file per assigned reading: guide, terms, questions, timeline
 ├── docs/
 │   ├── research/             ← the research behind the design (learning science, motivation, UI/UX, exam analysis, decisions)
+│   ├── screenshots/          ← images used in this README
 │   └── content-authoring.md  ← how to edit or add content
 ├── scripts/
 │   ├── build-content.js      ← validates /content and compiles app/data/content.js
