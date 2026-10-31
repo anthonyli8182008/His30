@@ -31,6 +31,7 @@
       dueToday: S.dueCards(exam).length, learned: S.scopeCards(exam).length - fresh.length, weeks,
       essayPrompts: C.essays.filter((e) => e.exam === exam.id).length,
       mockDone: store.state.mocks.some((m) => m.examId === exam.id && m.finished),
+      examOver: S.examPast(exam),
     });
   }
   V.planFor = planFor;
@@ -87,8 +88,8 @@
           <div class="card-head"><h2 id="plan-h">Today's plan</h2>${today ? html`<span class="muted small">≈ ${today.minutes} min</span>` : ''}</div>
           ${today ? html`
             <div class="tasks">${today.tasks.map((task, i) => html`
-              <div class="task ${dayState.done && dayState.done[i] ? 'done' : ''}">
-                <input type="checkbox" id="task-${i}" data-task="${i}" ${dayState.done && dayState.done[i] ? U.raw('checked') : ''} aria-label="Mark done: ${task.title}">
+              <div class="task ${dayState.done && dayState.done[task.kind] ? 'done' : ''}">
+                <input type="checkbox" id="task-${i}" data-task="${task.kind}" ${dayState.done && dayState.done[task.kind] ? U.raw('checked') : ''} aria-label="Mark done: ${task.title}">
                 <div class="task-body">
                   <label for="task-${i}" class="task-title">${task.route ? html`<a href="${task.route}">${task.title}</a>` : task.title}</label>
                   ${task.detail ? html`<div class="small muted">${task.detail}</div>` : ''}
@@ -102,13 +103,13 @@
             </label>
             ${plan.warnings.length ? html`<div class="callout warn">${ui.icon('info')}<div class="small">${plan.warnings[0]}</div></div>` : ''}
             <p class="mb0 mt1"><a href="#/plan">See the full plan →</a></p>
-          ` : html`<p class="muted">Set the exam date on the <a href="#/plan">Plan page</a> to get a day-by-day plan.</p>`}
+          ` : plan && plan.warnings.length ? html`<p class="muted">${plan.warnings[0]}</p>` : html`<p class="muted">Set the exam date on the <a href="#/plan">Plan page</a> to get a day-by-day plan.</p>`}
         </section>
 
         <div class="stack">
           <section class="card" aria-labelledby="week-h">
             <div class="card-head"><h2 id="week-h">This week</h2><span class="muted small">${week.filter((d) => d.active).length} of 7 days</span></div>
-            <div class="week-dots" role="list">${week.map((d, i) => html`<span role="listitem" class="d ${d.active ? 'on' : ''} ${i === 6 ? 'today' : ''}" title="${U.fmtDate(d.t)}: ${d.reviews} reviews">${'SMTWTFS'[new Date(d.t).getDay()]}</span>`)}</div>
+            <div class="week-dots" role="list">${week.map((d, i) => html`<span role="listitem" class="d ${d.active ? 'on' : ''} ${i === 6 ? 'today' : ''}" title="${U.fmtDate(U.studyDayStart(d.t))}: ${d.reviews} reviews">${'SMTWTFS'[new Date(U.studyDayStart(d.t)).getDay()]}</span>`)}</div>
             <p class="small muted mt1 mb0">Short daily sessions beat one long cram. Missing a day costs nothing — just come back.</p>
           </section>
           <section class="card" aria-labelledby="weak-h">

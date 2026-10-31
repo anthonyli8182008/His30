@@ -165,10 +165,15 @@
       </section>
     `);
 
+    // Save every guess field together, so moving quickly between fields never drops one.
+    const saveGuesses = () => saveReading(r.id, (x) => {
+      x.pre = x.pre || {};
+      main.querySelectorAll('[data-pre]').forEach((el) => { x.pre[el.dataset.pre] = el.value; });
+      const tt = main.querySelector('#thesis-try');
+      if (tt) x.thesisTry = tt.value;
+    });
     main.addEventListener('input', U.debounce((e) => {
-      const pre = e.target.closest('[data-pre]');
-      if (pre) saveReading(r.id, (x) => { x.pre = x.pre || {}; x.pre[pre.dataset.pre] = pre.value; });
-      if (e.target.id === 'thesis-try') saveReading(r.id, (x) => { x.thesisTry = e.target.value; });
+      if (e.target.closest('[data-pre]') || e.target.id === 'thesis-try') saveGuesses();
     }, 400));
     main.addEventListener('click', (e) => {
       const rv = e.target.closest('[data-reveal]');
@@ -216,11 +221,17 @@
     timer = new ui.Timer(300, {
       onTick: (left) => { pill.innerHTML = String(html`${ui.icon('timer')} ${U.fmtDuration(left)}`); pill.classList.toggle('low', left < 30); },
       onDone: () => ui.announce('Five minutes are up. Finish your sentence and check your coverage.'),
-    }).start();
-    ta.addEventListener('input', () => { main.querySelector('#dump-wc').textContent = `${U.words(ta.value)} words`; });
+    });
+    const draft = ui.draftBinder(main, `dump:${r.id}`, ['dump'], timer);
+    if (draft.notice) main.querySelector('.card').insertAdjacentHTML('afterbegin', String(draft.notice));
+    timer.start();
+    const countWords = () => { main.querySelector('#dump-wc').textContent = `${U.words(ta.value)} words`; };
+    ta.addEventListener('input', countWords);
+    countWords();
     setTimeout(() => ta.focus(), 50);
     main.querySelector('#dump-done').addEventListener('click', () => {
       timer.stop();
+      draft.clear();
       const res = G.mentionedTerms(ta.value, terms);
       S.logMinutes((Date.now() - started) / 60000);
       saveReading(r.id, (x) => { (x.dumps = x.dumps || []).push({ t: S.now(), ratio: res.ratio, words: U.words(ta.value) }); });
@@ -234,7 +245,7 @@
       </section>`);
       main.querySelector('#dump-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    return () => timer && timer.stop();
+    return () => { draft.save(); if (timer) timer.stop(); };
   };
 
   // "More" page (mobile navigation hub)

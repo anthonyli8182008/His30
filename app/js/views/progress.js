@@ -55,8 +55,8 @@
       </section>
 
       <div class="grid-2" style="margin-top:1rem">
-        <section class="card"><h2>Reviews, last 14 days</h2>${bars(reviews14, last14.map((t) => 'SMTWTFS'[new Date(t).getDay()]), { title: 'Reviews per day' })}</section>
-        <section class="card"><h2>Due, next 7 days</h2>${bars(forecast, next7.map((t, k) => k === 0 ? 'Now' : 'SMTWTFS'[new Date(t).getDay()]), { title: 'Cards due per day' })}
+        <section class="card"><h2>Reviews, last 14 days</h2>${bars(reviews14, last14.map((t) => 'SMTWTFS'[new Date(U.studyDayStart(t)).getDay()]), { title: 'Reviews per day' })}</section>
+        <section class="card"><h2>Due, next 7 days</h2>${bars(forecast, next7.map((t, k) => k === 0 ? 'Now' : 'SMTWTFS'[new Date(U.studyDayStart(t)).getDay()]), { title: 'Cards due per day' })}
           <p class="small muted mt1 mb0">Short daily sessions keep this flat. Skipped days pile up.</p></section>
       </div>
 

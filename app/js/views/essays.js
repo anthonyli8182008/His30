@@ -97,7 +97,12 @@
       onTick: (left) => { tp.innerHTML = String(html`${ui.icon('timer')} ${U.fmtDuration(left)}`); tp.classList.toggle('low', left < 60); },
       onDone: () => { overtime = true; tp.innerHTML = String(html`${ui.icon('timer')} Time — overtime`); ui.announce('Time is up.'); },
       milestones: mode === 'full' ? [{ at: 35 * 60, say: '5 minutes gone — you should have a plan and start writing now.', toast: true }, { at: 300, say: 'Five minutes left: write your conclusion.', toast: true }] : [{ at: 60, say: 'One minute left.' }],
-    }).start();
+    });
+    const fieldIds = mode === 'plan' ? ['p-thesis', 'p-c1', 'p-c2', 'p-c3', 'p-counter'] : ['essay'];
+    const draft = ui.draftBinder(main, `essay:${e.id}:${mode}`, fieldIds, timer);
+    if (draft.notice) main.querySelector('.sticky-bar').insertAdjacentHTML('afterend', String(draft.notice));
+    if (draft.restored && timer.left <= 0) overtime = true;
+    timer.start();
     const textOf = () => (mode === 'plan'
       ? ['p-thesis', 'p-c1', 'p-c2', 'p-c3', 'p-counter'].map((id) => main.querySelector('#' + id).value).join('\n\n')
       : main.querySelector('#essay').value);
@@ -106,12 +111,14 @@
       const text = textOf();
       if (U.words(text) < 10) { ui.toast('Write something first — even a rough plan.', 'danger'); return; }
       timer.stop();
+      draft.clear();
       const sec = Math.round((Date.now() - started) / 1000);
       S.logMinutes(sec / 60);
       result(main, e, mode, text, sec, overtime);
     });
+    main.querySelector('#wc').textContent = `${U.words(textOf())} words`;
     setTimeout(() => { const f = main.querySelector('textarea'); if (f) f.focus(); }, 50);
-    return () => timer.stop();
+    return () => { draft.save(); timer.stop(); };
   };
 
   function result(main, e, mode, text, sec, overtime) {
@@ -120,6 +127,7 @@
     const used = chk.terms.hits;
     const unused = C.sortTerms(chk.terms.misses).slice(0, 14);
     const scores = {};
+    let saved = false; // record the attempt once
     ui.setHTML(main, html`
       ${ui.pageHeader({ kicker: `${mode === 'plan' ? '5-minute plan' : 'Full essay'} · ${U.fmtDuration(sec)}${overtime ? ' (overtime)' : ''}`, title: 'Compare with the model' })}
       <div class="split">
@@ -158,9 +166,9 @@
         scores[s.dataset.r] = s.value === '' ? null : +s.value;
         const all = RUBRIC.every((r) => scores[r.id] != null);
         main.querySelector('#total').textContent = `${U.sum(Object.values(scores).filter((x) => x != null))} / 50`;
-        main.querySelector('#save').disabled = !all;
+        main.querySelector('#save').disabled = saved || !all;
       });
-      main.querySelector('#save').addEventListener('click', (ev) => { ev.target.disabled = true; save(U.sum(Object.values(scores)), 50); });
+      main.querySelector('#save').addEventListener('click', (ev) => { if (saved) return; saved = true; ev.target.disabled = true; ev.target.textContent = 'Saved'; save(U.sum(Object.values(scores)), 50); });
     } else {
       main.querySelector('[data-plan]').parentElement.addEventListener('click', (ev) => {
         const b = ev.target.closest('[data-plan]'); if (!b) return;

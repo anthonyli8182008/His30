@@ -162,12 +162,22 @@
     });
   }
   doc.addEventListener('keydown', (e) => {
-    // Ctrl+K / ⌘K opens search from anywhere (even inside a text field, like most apps).
-    if (e.key && e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey) && !e.altKey) { e.preventDefault(); R.go('#/search'); return; }
+    // Never steal keys from text fields: Ctrl+K deletes to end of line on macOS, and leaving a page
+    // mid-essay must be a deliberate act.
     const tag = (e.target && e.target.tagName) || '';
-    if (/INPUT|TEXTAREA|SELECT/.test(tag) || e.target.isContentEditable || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(tag) || (e.target && e.target.isContentEditable)) return;
+    if (e.key && e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey) && !e.altKey) { e.preventDefault(); R.go('#/search'); return; }
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === '/') { e.preventDefault(); R.go('#/search'); }
     else if (e.key === '?') { e.preventDefault(); showShortcuts(); }
+  });
+  // Skip link: move focus to the main content without changing the route.
+  doc.addEventListener('click', (e) => {
+    const skip = e.target.closest && e.target.closest('.skip');
+    if (!skip) return;
+    e.preventDefault();
+    const main = doc.getElementById('main');
+    if (main) { main.setAttribute('tabindex', '-1'); main.focus(); }
   });
   doc.addEventListener('click', (e) => {
     const a = e.target.closest('[data-shortcuts]');
@@ -203,6 +213,12 @@
   }
 
   // ---------- go ----------
+  if (!C.exams.length || !C.hasContent) {
+    // Without compiled content there is nothing to study; explain instead of showing a blank page.
+    ui.setHTML(doc.getElementById('main'), html`<div class="empty"><h1>Study content is missing</h1>
+      <p>The file <code>app/data/content.js</code> was not found or is empty. From the repository folder run <code>npm run build</code>, then reload this page.</p></div>`);
+    return;
+  }
   renderNav();
   renderExamSelect();
   R.start();

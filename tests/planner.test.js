@@ -36,11 +36,20 @@ test('exam today yields only exam-day tasks; past exams yield a warning', () => 
   assert.deepEqual(today.days.map((d) => d.role), ['exam']);
   const past = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 5), examTime: at(2026, 11, 4) }));
   assert.equal(past.days.length, 0);
-  assert.ok(past.warnings[0].includes('past'));
+  assert.ok(past.warnings[0].includes('over'));
+  const sameDayAfter = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 4, 13), examTime: at(2026, 11, 4, 10), examOver: true }));
+  assert.equal(sameDayAfter.days.length, 0);
 });
 
-test('long horizons are capped at 15 days with a note', () => {
-  const p = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 5), examTime: at(2026, 12, 14) }));
+test('long horizons show 15 days but plan capacity over every day until the exam', () => {
+  const p = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 5), examTime: at(2026, 12, 14), dailyMinutes: 60, newByImportance: { 3: 300, 2: 400, 1: 355 } }));
   assert.equal(p.days.length, 15);
   assert.ok(p.warnings.some((w) => w.includes('next 15 days')));
+  assert.ok(p.capacity > 500, `capacity ${p.capacity} should reflect ~37 learning days`);
+});
+
+test('study days roll over at 4am: 1am Tuesday still plans Monday', () => {
+  const p = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 3, 1), examTime: at(2026, 11, 4, 10) }));
+  assert.equal(p.days[0].key, '2026-11-02');
+  assert.equal(p.daysLeft, 2);
 });

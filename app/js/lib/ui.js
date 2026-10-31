@@ -199,6 +199,8 @@
     }
     start() {
       if (this.running) return this;
+      // Milestones already passed (e.g. when resuming a restored draft) should not fire again.
+      for (const m of this.milestones) if (this.left <= m.at) m.done = true;
       this.running = true; this.last = Date.now();
       this.id = setInterval(() => this._tick(), 250);
       this._emit();
@@ -218,6 +220,43 @@
     resume() { this.start(); }
     stop() { this.running = false; clearInterval(this.id); }
     get elapsed() { return this.total - this.left; }
+  }
+
+  // ---------- drafts: autosave unsubmitted writing so navigating away never loses it ----------
+  /**
+   * Binds text fields (by element id) inside `main` to store.state.drafts[key]. Restores a saved draft
+   * (and the time already used, if a timer is given), saves on input, and on navigation away.
+   * Call .clear() when the work is submitted.
+   */
+  function draftBinder(main, key, ids, timer, meta) {
+    const store = H30.store;
+    const el = (id) => main.querySelector('#' + id);
+    const fields = () => { const o = {}; ids.forEach((id) => { o[id] = (el(id) || {}).value || ''; }); return o; };
+    const hasText = () => ids.some((id) => ((el(id) || {}).value || '').trim());
+    let cleared = false;
+    function save() {
+      if (cleared || !hasText()) return;
+      store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), elapsed: timer ? Math.round(timer.elapsed) : 0, fields: fields(), meta: meta || null }; });
+    }
+    function clear() { cleared = true; store.update((s) => { if (s.drafts) delete s.drafts[key]; }); }
+    const d = (store.state.drafts || {})[key];
+    let restored = null;
+    if (d && d.fields) {
+      ids.forEach((id) => { if (el(id) && d.fields[id] != null) el(id).value = d.fields[id]; });
+      if (timer && d.elapsed) timer.left = Math.max(0, timer.total - d.elapsed);
+      restored = d;
+    }
+    const deb = U.debounce(save, 500);
+    main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) deb(); });
+    const notice = restored ? html`<div class="callout" style="margin-bottom:1rem" id="draft-note">${icon('info')}<div>Restored your unsaved draft from ${U.fmtDate(restored.t, { weekday: false })}, ${U.fmtTime(restored.t)}.
+      <button class="btn btn-sm btn-ghost" id="discard-draft">Discard draft</button></div></div>` : '';
+    main.addEventListener('click', (e) => {
+      if (!e.target.closest('#discard-draft')) return;
+      clear(); // also blocks this binder's save-on-leave, so the draft cannot come back
+      ids.forEach((id) => { if (el(id)) el(id).value = ''; });
+      H30.router.refresh();
+    });
+    return { restored, notice, save, clear };
   }
 
   // ---------- keyboard shortcuts (auto-cleared on navigation) ----------
@@ -254,6 +293,6 @@
 
   H30.ui = {
     icon, stars, pageHeader, progressBar, ring, xyz, xyzText, termLink, pdfLink, sourceLine, emptyState,
-    toast, announce, modal, confirm: confirmDialog, Timer, bindKeys, clearKeys, segmented, setHTML, $, $$,
+    toast, announce, modal, confirm: confirmDialog, Timer, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
   };
 })(typeof self !== 'undefined' ? self : this);

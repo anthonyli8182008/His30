@@ -177,14 +177,14 @@
         const score = (it.name.includes(q) ? 10 : 0) + (it.name.startsWith(q) ? 5 : 0) + it.w;
         return { it, score };
       }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 40);
+      // Highlight on the raw text, escaping each piece separately (never split an HTML entity).
       const mark = (s) => {
-        let out2 = U.esc(s);
-        const raw = input.value.trim();
-        if (raw.length >= 2) {
-          const re = new RegExp(`(${raw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'ig');
-          out2 = out2.replace(re, '<mark>$1</mark>');
-        }
-        return U.raw(out2);
+        const q = input.value.trim();
+        if (q.length < 2) return U.esc(s);
+        const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'ig');
+        let out2 = ''; let last = 0; let m;
+        while ((m = re.exec(s)) && m[0]) { out2 += U.esc(s.slice(last, m.index)) + '<mark>' + U.esc(m[0]) + '</mark>'; last = m.index + m[0].length; }
+        return U.raw(out2 + U.esc(s.slice(last)));
       };
       ui.setHTML(out, hits.length ? hits.map(({ it }) => html`<a href="${it.href}"><div class="kind">${it.kind}</div><strong>${mark(it.title)}</strong><div class="small muted">${mark(it.sub.slice(0, 180))}${it.sub.length > 180 ? '…' : ''}</div></a>`)
         : html`<p class="muted">No results for “${input.value}”.</p>`);

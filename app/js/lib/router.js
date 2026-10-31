@@ -1,6 +1,8 @@
 /*
  * router.js — hash-based router (works from file:// and any static host).
  * Views are functions (main, ctx) => optional cleanup(). ctx = { params, query, path }.
+ * Only hashes that start with "#/" are routes; others (e.g. the skip link's "#main") are left to the
+ * browser so in-page anchors never navigate away from — and discard — the current view.
  */
 (function (root) {
   'use strict';
@@ -16,11 +18,14 @@
   }
   function add(pattern, view, meta = {}) { routes.push(Object.assign({ pattern, view }, compile(pattern), meta)); }
 
+  const isRoute = (hash) => !hash || hash === '#' || hash.startsWith('#/');
+  const safeDecode = (s) => { try { return decodeURIComponent(s); } catch (e) { return s; } };
+
   function parse(hash) {
     const h = (hash || '').replace(/^#/, '') || '/today';
     const [path, qs] = h.split('?');
     const query = {};
-    new URLSearchParams(qs || '').forEach((v, k) => { query[k] = v; });
+    try { new URLSearchParams(qs || '').forEach((v, k) => { query[k] = v; }); } catch (e) { /* ignore malformed query */ }
     return { path: path || '/today', query };
   }
 
@@ -30,7 +35,7 @@
       const m = r.re.exec(path);
       if (m) {
         const params = {};
-        r.keys.forEach((k, i) => { params[k] = decodeURIComponent(m[i + 1]); });
+        r.keys.forEach((k, i) => { params[k] = safeDecode(m[i + 1]); });
         return { route: r, ctx: { params, query, path } };
       }
     }
@@ -45,7 +50,9 @@
     const old = root.document.getElementById('main');
     const main = old.cloneNode(false);
     old.replaceWith(main);
-    const found = resolve() || { route: routes.find((r) => r.pattern === '/today'), ctx: { params: {}, query: {}, path: '/today' } };
+    let found;
+    try { found = resolve(); } catch (e) { console.error(e); found = null; }
+    found = found || { route: routes.find((r) => r.pattern === '/today'), ctx: { params: {}, query: {}, path: '/today' } };
     current = found;
     const { route, ctx } = found;
     main.innerHTML = '';
@@ -74,15 +81,30 @@
   }
   render.count = 0;
 
+  function onHashChange() { if (isRoute(root.location.hash)) render(); }
+
   function go(hash) {
     if (root.location.hash === hash) render(); else root.location.hash = hash;
+  }
+
+  // A link to the page you are already on (e.g. "End session", "Quit quiz", "Another round") would not
+  // fire hashchange; re-render explicitly so such links always do something.
+  function onClick(e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href^="#/"]');
+    if (!a || a.target === '_blank') return;
+    if (a.getAttribute('href') === root.location.hash) { e.preventDefault(); render(); }
   }
 
   H30.router = {
     add,
     go,
     refresh: render,
-    start() { root.addEventListener('hashchange', render); render(); },
+    start() {
+      root.addEventListener('hashchange', onHashChange);
+      root.document.addEventListener('click', onClick);
+      render();
+    },
     get current() { return current; },
     setCleanup(fn) { cleanup = fn; },
   };

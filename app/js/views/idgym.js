@@ -72,7 +72,11 @@
     const t = C.term(params.id);
     if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', action: html`<a class="btn" href="#/idgym">ID Gym</a>` })); return; }
     const level = U.clamp(+(query.level || S.recommendLevel(t.id)), 1, 3);
-    const sigIndex = (t.significance || []).length ? Math.floor(Math.random() * t.significance.length) : 0;
+    // A restored draft keeps the significance statement (X) it was written against.
+    const draftKey = `id:${t.id}:${level}`;
+    const prior = (store.state.drafts || {})[draftKey];
+    const nSig = (t.significance || []).length;
+    const sigIndex = prior && prior.meta && prior.meta.sig < nSig ? prior.meta.sig : nSig ? Math.floor(Math.random() * nSig) : 0;
     const sig = (t.significance || [])[sigIndex];
     let timer = null;
     const started = Date.now();
@@ -119,12 +123,15 @@
           ${movesHTML()}
           <div class="btn-row" style="margin-top:1rem"><button class="btn btn-primary" id="submit">${ui.icon('check')} Check my answer</button></div>
         </section>`);
+      const draft2 = ui.draftBinder(main, draftKey, ['f-id', 'f-y', 'f-z'], null, { sig: sigIndex });
+      if (draft2.notice) main.querySelector('section.card').insertAdjacentHTML('afterbegin', String(draft2.notice));
       main.querySelector('#submit').addEventListener('click', () => {
         const text = `${main.querySelector('#f-id').value.trim()} By looking at ${sig ? U.plain(sig.x) : ''}, we can see that ${main.querySelector('#f-y').value.trim()}, which is significant because ${main.querySelector('#f-z').value.trim()}.`;
+        draft2.clear();
         feedback(main, t, text, 2, Math.round((Date.now() - started) / 1000), sigIndex);
       });
       setTimeout(() => main.querySelector('#f-id').focus(), 50);
-      return;
+      return () => draft2.save();
     }
 
     // Level 3 — cold and timed
@@ -144,20 +151,28 @@
       onTick: (left) => { tp.innerHTML = String(html`${ui.icon('timer')} ${U.fmtDuration(left)}`); tp.classList.toggle('low', left < 60); },
       onDone: () => { overtime = true; tp.innerHTML = String(html`${ui.icon('timer')} Time — overtime`); ui.announce('Eight minutes are up. On the exam you would move on now.'); },
       milestones: [{ at: 120, say: 'Two minutes left — make sure your Z is written.' }],
-    }).start();
-    ta.addEventListener('input', () => { main.querySelector('#wc').textContent = `${U.words(ta.value)} words`; });
+    });
+    const draft3 = ui.draftBinder(main, draftKey, ['answer'], timer, { sig: sigIndex });
+    if (draft3.notice) main.querySelector('section.card').insertAdjacentHTML('afterbegin', String(draft3.notice));
+    if (draft3.restored && timer.left <= 0) overtime = true;
+    timer.start();
+    const countWords = () => { main.querySelector('#wc').textContent = `${U.words(ta.value)} words`; };
+    ta.addEventListener('input', countWords);
+    countWords();
     setTimeout(() => ta.focus(), 50);
     main.querySelector('#submit').addEventListener('click', () => {
       if (U.words(ta.value) < 5) { ui.toast('Write your answer first — even a rough attempt helps you learn.', 'danger'); return; }
       timer.stop();
-      feedback(main, t, ta.value, 3, Math.round((Date.now() - started) / 1000), sigIndex, overtime);
+      draft3.clear();
+      feedback(main, t, ta.value, 3, Math.round(timer.elapsed), sigIndex, overtime);
     });
-    return () => timer && timer.stop();
+    return () => { draft3.save(); if (timer) timer.stop(); };
   };
 
   function feedback(main, t, text, level, sec, sigIndex, overtime) {
     const chk = G.checkId(text, t);
     const scores = {};
+    let saved = false; // one attempt is recorded once, even if rubric buttons are clicked again
     ui.setHTML(main, html`
       ${ui.pageHeader({ kicker: `ID Gym · Level ${level} · ${U.fmtDuration(sec)}${overtime ? ' (overtime)' : ''}`, title: html`Feedback: ${U.md(t.term)}` })}
       <div class="split">
@@ -193,9 +208,11 @@
       b.parentElement.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
       const done = RUBRIC.every((r) => scores[r.id] != null);
       main.querySelector('#total').textContent = `${U.sum(Object.values(scores))} / 10`;
-      main.querySelector('#save').disabled = !done;
+      main.querySelector('#save').disabled = saved || !done;
     });
     main.querySelector('#save').addEventListener('click', () => {
+      if (saved) return;
+      saved = true;
       const score = U.sum(Object.values(scores));
       S.recordId(t.id, { level, score, max: 10, sec, words: chk.words, cov: Math.round(chk.coverage.ratio * 100) / 100, text: text.slice(0, 2000), overtime: !!overtime });
       S.logMinutes(sec / 60);

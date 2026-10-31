@@ -32,20 +32,28 @@
     return U.parseLocal(override || exam.date);
   }
   const examDateIsEstimate = (exam) => !store.state.settings.examDates[exam.id] && !!exam.dateEstimated;
+  // An exam lasts 90 minutes; once it has ended it is "past" even if it is still the same day.
+  const EXAM_MS = 90 * 60 * 1000;
+  function examPast(exam) {
+    const t = examTime(exam);
+    return t != null && now() > t + EXAM_MS;
+  }
   function activeExam() {
     const sel = store.state.settings.examId;
     if (sel && sel !== 'auto' && C.exam(sel)) return C.exam(sel);
-    const t = now();
     const upcoming = C.exams
       .map((e) => ({ e, t: examTime(e) }))
-      .filter((x) => x.t && U.calendarDaysBetween(t, x.t) >= 0)
+      .filter((x) => x.t && !examPast(x.e))
       .sort((a, b) => a.t - b.t);
     return upcoming.length ? upcoming[0].e : C.exams[C.exams.length - 1];
   }
   const scopeWeeks = (exam = activeExam()) => C.examWeeks(exam, store.state.settings.finalScope);
+  /** Whole study days until the exam: 0 = exam day, negative = the exam is over. */
   function daysUntil(exam = activeExam()) {
     const t = examTime(exam);
-    return t == null ? null : U.calendarDaysBetween(now(), t);
+    if (t == null) return null;
+    if (examPast(exam)) return Math.min(-1, U.calendarDaysBetween(U.studyDayStart(now()), t));
+    return U.calendarDaysBetween(U.studyDayStart(now()), t);
   }
 
   // ---------- cards ----------
@@ -116,9 +124,12 @@
   // ---------- readiness ----------
   function termReadiness(termId, exam = activeExam()) {
     const et = Math.max(examTime(exam) || now(), now());
-    const ids = [`id:${termId}`, `sig:${termId}`].filter((id) => store.state.settings.cardTypes[id.split(':')[0]] !== false);
+    // Readiness = the weakest of the term's identification and significance cards (whichever card
+    // types are enabled; if both are switched off, both still count).
+    let ids = [`id:${termId}`, `sig:${termId}`].filter((id) => store.state.settings.cardTypes[id.split(':')[0]] !== false);
+    if (!ids.length) ids = [`id:${termId}`, `sig:${termId}`];
     const states = ids.map(cardState).filter((s) => s && s.state !== 'new');
-    if (!states.length || isNew(`id:${termId}`)) return { studied: false, r: 0, ready: false };
+    if (!states.length || (ids.includes(`id:${termId}`) && isNew(`id:${termId}`))) return { studied: false, r: 0, ready: false };
     const r = Math.min(...states.map((s) => F.retrievabilityAt(s, et)));
     return { studied: true, r, ready: r >= READY };
   }
@@ -196,7 +207,12 @@
     const days = daysUntil(exam);
     const mocks = store.state.mocks.filter((m) => m.examId === exam.id && m.finished);
     if (!C.hasContent) return { title: 'Content not built yet', detail: 'Run npm run build to compile the study content.', route: '#/settings', minutes: 0 };
-    if (days != null && days <= 1 && boostCards(exam).length > 0) {
+    if (days != null && days < 0) {
+      // The exam is over: keep reviewing (long-term retention), but don't plan new learning for it.
+      if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: `${exam.name} is over — choose the next exam in the “Studying for” menu, or keep reviewing to retain what you learned.`, route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
+      return { title: `${exam.name} is over`, detail: 'Choose the next exam in the “Studying for” menu, or browse the terms and themes.', route: '#/terms', minutes: 0 };
+    }
+    if (days != null && days >= 0 && days <= 1 && boostCards(exam).length > 0) {
       const n = Math.min(30, boostCards(exam).length);
       return { title: `Exam boost: ${n} cards most at risk`, detail: 'Lowest predicted recall on exam day first.', route: '#/review?mode=boost', minutes: Math.round(n * 0.4) };
     }
@@ -213,7 +229,7 @@
   }
 
   H30.study = {
-    READY, now, examTime, examDateIsEstimate, activeExam, scopeWeeks, daysUntil,
+    READY, now, examTime, examDateIsEstimate, examPast, activeExam, scopeWeeks, daysUntil,
     cardState, isNew, scopeCards, dueCards, dueAllCount, newCards, boostCards, grade, logMinutes, flagForReview,
     termReadiness, readinessFor, scopeTerms, examReadiness, weekReadiness,
     idAttempts, idBest, recommendLevel, recordId, weakTerms,

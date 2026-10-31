@@ -174,7 +174,7 @@
         </div>
         <article class="card" style="padding:1.4rem">
           <div class="fc-meta"><span class="badge info">${q.kind}</span>${q.source && C.reading(q.source.reading) ? html`<span>Week ${C.reading(q.source.reading).week} · ${C.reading(q.source.reading).authorShort}</span>` : ''}</div>
-          <h1 style="font-size:1.25rem" class="prose">${U.md(lead)}</h1>
+          <h1 style="font-size:1.25rem" class="prose" tabindex="-1" id="qhead">${U.md(lead)}</h1>
           ${rest.length ? html`<p class="prose" style="font-size:1.1rem">${U.md(rest.join('\n\n'))}</p>` : ''}
           <div class="choices" role="group" aria-label="Answer choices">${q.choices.map((c, k) => html`<button class="choice" data-k="${k}"><span class="letter">${LETTERS[k]}</span><span>${U.md(c)}</span></button>`)}</div>
           <div id="conf"></div>
@@ -182,6 +182,9 @@
         </article>
       `);
       main.querySelector('.choices').addEventListener('click', (e) => { const b = e.target.closest('[data-k]'); if (b) pick(+b.dataset.k); });
+      // Move focus to the new question so keyboard and screen-reader users don't land on <body>.
+      main.querySelector('#qhead').focus({ preventScroll: true });
+      window.scrollTo(0, 0);
     }
     function pick(k) {
       if (answered) return;

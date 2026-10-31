@@ -33,8 +33,6 @@
 
   V.plan = function (main) {
     const st = store.state;
-    const exam = S.activeExam();
-    const plan = V.planFor(exam);
     const g = gradeCalc(st.grades);
     ui.setHTML(main, html`
       ${ui.pageHeader({ title: 'Plan & grades', sub: 'A day-by-day plan to your next exam, built on spacing and retrieval — plus exactly what you need on each exam for an A+.' })}
@@ -50,18 +48,7 @@
         <label class="field" style="max-width:16rem"><span>Daily study budget (minutes)</span><input type="number" id="mins" min="15" max="300" step="5" value="${st.settings.dailyMinutes}"></label>
       </section>
 
-      <section class="card" style="margin-top:1rem">
-        <div class="card-head"><h2>Your plan for ${exam.name}</h2>${plan && plan.daysLeft >= 0 ? html`<span class="badge info">${plan.daysLeft} day${plan.daysLeft === 1 ? '' : 's'} left</span>` : ''}</div>
-        ${plan ? html`
-          ${plan.warnings.map((w) => html`<div class="callout warn" style="margin-bottom:.8rem">${ui.icon('info')}<div class="small">${w}</div></div>`)}
-          ${plan.days.length ? plan.days.map((d) => html`<details class="disclosure" ${d.isToday ? U.raw('open') : ''}>
-            <summary><span>${d.isToday ? 'Today' : U.fmtDate(d.t)} · <span class="muted" style="font-weight:500">${{ learn: 'Learn & relearn', mock: 'Mock exam day', light: 'Light review + sleep', exam: 'Exam day' }[d.role]}</span></span>
-              <span class="small muted" style="font-weight:500;margin-left:auto">${d.minutes} min${d.overBudget ? ' ⚠' : ''}</span></summary>
-            <div class="disclosure-body"><ul>${d.tasks.map((t) => html`<li>${t.route ? html`<a href="${t.route}">${t.title}</a>` : t.title}${t.minutes ? html` <span class="small muted">(${t.minutes} min)</span>` : ''}${t.detail ? html`<br><span class="small muted">${t.detail}</span>` : ''}</li>`)}</ul></div>
-          </details>`) : html`<p class="muted">This exam has passed. Pick the next exam in the sidebar.</p>`}
-        ` : html`<p class="muted">Set the exam date above to generate a plan.</p>`}
-        <p class="small muted mt1 mb0">Why this shape? New material is spread across the early days (spacing), every day starts with due reviews (successive relearning), you rehearse the real format two days out (a mock exam), and the last day is light so you sleep well — sleep consolidates memory.</p>
-      </section>
+      <section class="card" style="margin-top:1rem" id="plan-card" aria-live="polite">${planCardHTML()}</section>
 
       <section class="card" style="margin-top:1rem">
         <h2>Grade calculator</h2>
@@ -72,22 +59,46 @@
       </section>
     `);
 
+    // Re-render only the plan card (never the inputs) so typing a date is not interrupted mid-entry.
+    const refreshPlan = () => { ui.setHTML(main.querySelector('#plan-card'), planCardHTML()); H30.renderChrome(); };
     main.addEventListener('change', (e) => {
       const ex = e.target.closest('[data-exam]');
-      if (ex && ex.value) {
+      if (ex && ex.value && U.parseLocal(ex.value)) {
         store.update((s) => { s.settings.examDates[ex.dataset.exam] = ex.value; });
-        H30.renderChrome(); H30.router.refresh();
+        refreshPlan();
       }
-      if (e.target.name === 'finalScope') { store.update((s) => { s.settings.finalScope = e.target.value; }); H30.router.refresh(); }
-      if (e.target.id === 'mins') { store.update((s) => { s.settings.dailyMinutes = U.clamp(+e.target.value || 60, 15, 300); }); H30.router.refresh(); }
+      if (e.target.name === 'finalScope') { store.update((s) => { s.settings.finalScope = e.target.value; }); refreshPlan(); }
+      if (e.target.id === 'mins') {
+        const v = U.clamp(Math.round(+e.target.value) || 60, 15, 300);
+        store.update((s) => { s.settings.dailyMinutes = v; });
+        refreshPlan();
+      }
     });
+    // Save every grade field together (a single shared debounce must not drop the field edited first).
     main.addEventListener('input', U.debounce((e) => {
-      const gi = e.target.closest('[data-grade]');
-      if (!gi) return;
-      store.update((s) => { s.grades[gi.dataset.grade] = gi.value === '' ? null : +gi.value; });
+      if (!e.target.closest('[data-grade]')) return;
+      store.update((s) => {
+        main.querySelectorAll('[data-grade]').forEach((gi) => { s.grades[gi.dataset.grade] = gi.value === '' || !Number.isFinite(+gi.value) ? null : +gi.value; });
+      });
       ui.setHTML(main.querySelector('#gcalc'), calcHTML(gradeCalc(store.state.grades)));
     }, 250));
   };
+
+  function planCardHTML() {
+    const exam = S.activeExam();
+    const plan = V.planFor(exam);
+    return html`
+        <div class="card-head"><h2>Your plan for ${exam.name}</h2>${plan && plan.daysLeft >= 0 ? html`<span class="badge info">${plan.daysLeft} day${plan.daysLeft === 1 ? '' : 's'} left</span>` : ''}</div>
+        ${plan ? html`
+          ${plan.warnings.map((w) => html`<div class="callout warn" style="margin-bottom:.8rem">${ui.icon('info')}<div class="small">${w}</div></div>`)}
+          ${plan.days.map((d) => html`<details class="disclosure" ${d.isToday ? U.raw('open') : ''}>
+            <summary><span>${d.isToday ? 'Today' : U.fmtDate(d.t)} · <span class="muted" style="font-weight:500">${{ learn: 'Learn & relearn', mock: 'Mock exam day', light: 'Light review + sleep', exam: 'Exam day' }[d.role]}</span></span>
+              <span class="small muted" style="font-weight:500;margin-left:auto">${d.minutes} min${d.overBudget ? ' ⚠' : ''}</span></summary>
+            <div class="disclosure-body"><ul>${d.tasks.map((t) => html`<li>${t.route ? html`<a href="${t.route}">${t.title}</a>` : t.title}${t.minutes ? html` <span class="small muted">(${t.minutes} min)</span>` : ''}${t.detail ? html`<br><span class="small muted">${t.detail}</span>` : ''}</li>`)}</ul></div>
+          </details>`)}
+        ` : html`<p class="muted">Set the exam date above to generate a plan.</p>`}
+        <p class="small muted mt1 mb0">Why this shape? New material is spread across the early days (spacing), every day starts with due reviews (successive relearning), you rehearse the real format two days out (a mock exam), and the last day is light so you sleep well — sleep consolidates memory.</p>`;
+  }
 
   function calcHTML(g) {
     if (!g.known.length) return html`<p class="muted mb0">Enter at least one grade to see what you need.</p>`;

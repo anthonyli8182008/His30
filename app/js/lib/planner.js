@@ -32,18 +32,20 @@
    */
   function buildPlan(p) {
     const now = p.now;
-    const daysLeft = U.calendarDaysBetween(now, p.examTime); // 0 = exam is today
+    // Days are "study days" (they roll over at 4 am), matching how progress and checkmarks are stored.
+    const today = U.studyDayStart(now);
+    const daysLeft = p.examOver ? -1 : U.calendarDaysBetween(today, p.examTime); // 0 = exam is today
     const budget = Math.max(15, p.dailyMinutes || 60);
     const nb = Object.assign({ 3: 0, 2: 0, 1: 0 }, p.newByImportance || {});
     const totalNew = nb[3] + nb[2] + nb[1];
     const weeks = p.weeks || [];
     const warnings = [];
 
-    if (daysLeft < 0) return { daysLeft, days: [], warnings: ['This exam is in the past. Choose the next exam in Settings or on the Plan page.'], totalNew };
+    if (daysLeft < 0) return { daysLeft, days: [], warnings: ['This exam is over. Choose the next exam in the “Studying for” menu (top of the screen on phones).'], totalNew };
 
-    // Day roles
+    // Day roles for every day until the exam (capacity uses all of them; only the first HORIZON+1 are shown)
     const roles = [];
-    for (let i = 0; i <= Math.min(daysLeft, HORIZON); i++) {
+    for (let i = 0; i <= Math.min(daysLeft, 400); i++) {
       const left = daysLeft - i;
       let role = 'learn';
       if (left === 0) role = 'exam';
@@ -72,10 +74,14 @@
       const dropped = totalNew - (plannedNew[3] + plannedNew[2] + plannedNew[1]);
       const need3 = minutesFor(nb[3]);
       const need32 = minutesFor(nb[3] + nb[2]);
-      warnings.push(`At ${budget} min/day you can learn about ${capacity} of ${totalNew} new cards well before the exam, so the plan starts with complete IDs ` +
-        `(identification + significance) for the ★★★ terms of every week${plannedNew[2] ? ', then ★★ terms' : ''}, and leaves ${dropped} lower-priority cards for later. ` +
-        (nb[3] > capacity ? `Covering every ★★★ ID would take about ${need3} min/day` : `Covering all ★★★ and ★★ IDs would take about ${need32} min/day`) +
-        ' — raise your daily minutes on the Plan page if you can.');
+      if (plannedNew[3] === nb[3] && plannedNew[2] === nb[2]) {
+        warnings.push(`At ${budget} min/day every ★★★ and ★★ card fits before the exam; ${dropped} ★ supporting-detail cards wait until you have spare time.`);
+      } else {
+        warnings.push(`At ${budget} min/day you can learn about ${capacity} of ${totalNew} new cards well before the exam, so the plan starts with complete IDs ` +
+          `(identification + significance) for the ★★★ terms of every week${plannedNew[2] ? ', then ★★ terms' : ''}, and leaves ${dropped} lower-priority cards for later. ` +
+          (nb[3] > capacity ? `Covering every ★★★ ID would take about ${need3} min/day` : `Covering all ★★★ and ★★ IDs would take about ${need32} min/day`) +
+          ' — raise your daily minutes on the Plan page if you can.');
+      }
     }
     const plannedTotal = plannedNew[3] + plannedNew[2] + plannedNew[1];
     const newPerDay = Math.ceil(plannedTotal / newDays);
@@ -86,8 +92,8 @@
     let remainingNew = plannedTotal;
     let weekIdx = 0;
     let essayCount = 0;
-    roles.forEach((role, i) => {
-      const t = U.addDays(U.startOfDay(now), i);
+    roles.slice(0, HORIZON + 1).forEach((role, i) => {
+      const t = U.addDays(U.startOfDay(today), i);
       const tasks = [];
       const add = (kind, title, minutes, detail, route) => tasks.push({ kind, title, minutes: Math.round(minutes), detail, route });
       const isToday = i === 0;

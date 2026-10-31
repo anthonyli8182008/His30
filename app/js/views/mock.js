@@ -156,6 +156,14 @@
     }, 500);
     main.addEventListener('click', async (e) => {
       if (!e.target.closest('#submit')) return;
+      if ((m.essayText || '').trim() && !m.essayId && m.prompts.length) {
+        if (m.prompts.length === 1) m.essayId = m.prompts[0];
+        else {
+          ui.toast('Tick which essay prompt you answered before submitting.', 'danger', 4000);
+          const r = main.querySelector('input[name="essay"]'); if (r) r.focus();
+          return;
+        }
+      }
       const remaining = left();
       if (remaining > 60 && !(await ui.confirm(`You still have ${U.fmtDuration(remaining)} left. Submit now?`, { ok: 'Submit' }))) return;
       m.submittedAt = Date.now();
@@ -200,7 +208,7 @@
             <div><h3>Model</h3><p class="prose" style="max-width:none;font-size:1rem">${U.md(t.identification)}</p>${(t.significance || []).slice(0, 2).map((s) => ui.xyz(s, { labels: false }))}</div>
           </div>
           <table class="rubric" style="margin-top:.8rem"><tbody>${RUB.map((r) => html`<tr><td><strong>${r.label}</strong> <span class="small muted">/ ${r.max}</span></td>
-            <td><div class="pts" role="group" aria-label="${r.label}">${Array.from({ length: r.max + 1 }, (_, v) => html`<button data-t="${id}" data-r="${r.id}" data-v="${v}" aria-pressed="${(m.scores[id] || {})[r.id] === v}">${v}</button>`)}</div></td></tr>`)}</tbody></table>
+            <td><div class="pts" role="group" aria-label="${r.label}">${Array.from({ length: r.max + 1 }, (_, v) => html`<button data-t="${id}" data-r="${r.id}" data-v="${v}" aria-pressed="${String((m.scores[id] || {})[r.id] === v)}">${v}</button>`)}</div></td></tr>`)}</tbody></table>
         </section>`; })}
       ${m.format !== 'ids' && essay ? html`<section class="card" style="margin-top:1rem">
         <h2>Essay</h2><p class="small muted">${U.md(essay.prompt)}</p>
@@ -208,7 +216,11 @@
           <div><h3>Model plan</h3>${(essay.thesisOptions || []).slice(0, 1).map((t) => html`<p>${U.md(t.thesis)}</p>`)}<ol class="small">${(essay.outline || []).map((p) => html`<li><strong>${U.md(p.claim)}</strong><ul>${(p.evidence || []).map((ev) => html`<li>${U.md(ev)}</li>`)}</ul></li>`)}</ol></div></div>
         <table class="rubric" style="margin-top:.8rem"><tbody>${ERUB.map((r) => html`<tr><td><strong>${r.label}</strong> <span class="small muted">/ ${r.max}</span><div class="small muted">${r.hint}</div></td>
           <td style="width:7rem"><select data-er="${r.id}" aria-label="${r.label}"><option value="">–</option>${Array.from({ length: r.max + 1 }, (_, v) => html`<option value="${v}" ${(m.scores.__essay || {})[r.id] === v ? U.raw('selected') : ''}>${v}</option>`)}</select></td></tr>`)}</tbody></table>
-      </section>` : m.format !== 'ids' ? html`<div class="callout warn" style="margin-top:1rem">${ui.icon('info')}<div>No essay was chosen — that is 50 points on the real exam.</div></div>` : ''}
+      </section>` : m.format !== 'ids' && (m.essayText || '').trim() ? html`<section class="card" style="margin-top:1rem">
+        <h2>Essay</h2><p class="answer-text">${m.essayText}</p>
+        <p class="small">Which prompt did you answer? Choose it to compare with the model and score it.</p>
+        <div class="btn-row">${m.prompts.map((pid) => html`<button class="btn btn-sm" data-pick-essay="${pid}">${U.md(C.essay(pid).title)}</button>`)}</div>
+      </section>` : m.format !== 'ids' ? html`<div class="callout warn" style="margin-top:1rem">${ui.icon('info')}<div>No essay was written — that is 50 points on the real exam.</div></div>` : ''}
       ${skipped.length ? html`<section class="card" style="margin-top:1rem"><h2>The 5 you skipped</h2>
         <p class="small muted">If you skipped a term because you couldn't identify it, that is a gap the real exam could expose.</p>
         <div class="chips">${skipped.map((id) => html`<a class="chip" href="#/terms/${id}">${U.md(C.term(id).term)}</a>`)}</div>
@@ -229,14 +241,25 @@
         b.parentElement.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
         updateTotal();
       }
+      const pick = e.target.closest('[data-pick-essay]');
+      if (pick) { m.essayId = pick.dataset.pickEssay; store.update(() => {}); H30.router.refresh(); return; }
       if (e.target.closest('#finish')) {
         const t = totals();
+        const firstSave = !m.finished;
         m.idTotal = t.idTotal; m.essayTotal = m.format === 'ids' ? 0 : t.essayTotal; m.total = m.idTotal + m.essayTotal; m.finished = true;
-        store.update(() => {});
+        store.update((st) => {
+          // Re-saving updates the attempts this mock already recorded instead of adding new ones.
+          for (const id of m.chosen) {
+            const score = U.sum(Object.values(m.scores[id] || {}));
+            const list = (st.idgym[id] = st.idgym[id] || []);
+            const prev = list.find((x) => x.mock === m.id);
+            if (prev) prev.score = score;
+            else list.push({ t: S.now(), level: 3, score, max: 10, sec: 0, mock: m.id });
+          }
+        });
         const weak = m.chosen.filter((id) => U.sum(Object.values(m.scores[id] || {})) < 7).concat(skipped);
         S.flagForReview(weak);
-        S.logMinutes((m.durationUsed || 0) / 60);
-        m.chosen.forEach((id) => S.recordId(id, { level: 3, score: U.sum(Object.values(m.scores[id])), max: 10, sec: 0, mock: m.id }));
+        if (firstSave) S.logMinutes((m.durationUsed || 0) / 60);
         ui.toast(`Saved: ${m.total}/${m.format === 'ids' ? 50 : 100}. Weak and skipped terms are due for review.`, 'good', 3500);
         H30.router.refresh();
       }

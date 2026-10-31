@@ -92,6 +92,7 @@
 
   V.review = function (main, { query }) {
     const exam = S.activeExam();
+    if (query.menu) { startScreen(main, exam); return; }
     if (!query.mode && !query.week && !query.reading && !query.terms) query.mode = 'due';
     const { title, cards } = buildQueue(query);
     if (!cards.length) { startScreen(main, exam); return; }
@@ -147,7 +148,7 @@
         : html`<span class="badge info">${KIND[card.kind].label}</span>${isNewCard ? html`<span class="badge warn">New</span>` : ''}<span>Week ${r.week} · ${r.authorShort}</span>`;
       ui.setHTML(main, html`
         <div class="session-top">
-          <a class="icon-btn" href="#/review" aria-label="End session">${ui.icon('x')}</a>
+          <a class="icon-btn" href="#/review?menu=1" aria-label="End session">${ui.icon('x')}</a>
           ${ui.progressBar(done / total, { label: 'Session progress' })}
           <span class="small muted" aria-live="polite">${queue.length - i} left</span>
         </div>
@@ -160,13 +161,15 @@
             <textarea id="fc-type" rows="3" placeholder="Type your answer (optional) — Ctrl/⌘+Enter to reveal"></textarea>` : ''}
           <div id="fc-back"></div>
           <div class="fc-actions" id="fc-actions">
-            <button class="btn btn-primary btn-lg btn-block" id="show">${ui.icon('eye')} Show answer <kbd>Space</kbd></button>
+            <button class="btn btn-primary btn-lg btn-block" id="show" autofocus>${ui.icon('eye')} Show answer <kbd>Space</kbd></button>
             <div class="row between" style="margin-top:.5rem"><button class="btn btn-ghost btn-sm" id="skip">Skip for now</button>
               <span class="tiny muted">${isNewCard ? 'First time: reveal, then rate honestly.' : ''}</span></div>
           </div>
         </article>
       `);
       main.querySelector('#show').addEventListener('click', reveal);
+      // Keep keyboard focus on the card's main action after every re-render.
+      main.querySelector('#show').focus({ preventScroll: true });
       main.querySelector('#skip').addEventListener('click', () => { queue.push(queue.splice(i, 1)[0]); render(); });
       const ta = main.querySelector('#fc-type');
       if (ta) ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); reveal(); } });

@@ -39,6 +39,7 @@
     plan: {},                   // dayKey -> {intention, done: {taskIdx: true}}
     activity: {},               // dayKey -> {reviews, minutes}
     grades: { reading: null, participation: null, mt1: null, mt2: null, final: null },
+    drafts: {},                 // autosaved unsubmitted writing: key -> {t, elapsed, fields}
     flags: {},                  // one-off UI flags (welcome seen, etc.)
     lastBackup: 0,
   });
@@ -82,15 +83,24 @@
     return state;
   }
 
+  /*
+   * Several tabs can be open at once (e.g. a term page opened from a flashcard). To never let one tab
+   * overwrite another's progress: (1) a tab only writes when it has unsaved changes ("dirty");
+   * (2) a clean tab adopts whatever another tab saved; (3) if both have unsaved changes, the other
+   * tab's data is merged into ours before we write.
+   */
+  let dirty = false;
+
   function writeNow() {
     clearTimeout(saveTimer);
     saveTimer = null;
-    if (!persistent) return false;
+    if (!persistent || !dirty) return false;
     try {
       // Keep logs bounded so storage never fills up.
       if (state.log.length > 6000) state.log = state.log.slice(-6000);
       if (state.calib.length > 3000) state.calib = state.calib.slice(-3000);
       root.localStorage.setItem(KEY, JSON.stringify(state));
+      dirty = false;
       return true;
     } catch (e) {
       console.error('Saving failed', e);
@@ -99,10 +109,70 @@
     }
   }
 
+  function notify() { listeners.forEach((fn) => { try { fn(state); } catch (e) { console.error(e); } }); }
+
   function save() {
+    dirty = true;
     clearTimeout(saveTimer);
     saveTimer = setTimeout(writeNow, 250);
-    listeners.forEach((fn) => { try { fn(state); } catch (e) { console.error(e); } });
+    notify();
+  }
+
+  // ---- merging another tab's saved state into ours (used only when both have unsaved changes) ----
+  const unionBy = (a, b, key) => {
+    const seen = new Map();
+    for (const x of (a || []).concat(b || [])) if (x && !seen.has(key(x))) seen.set(key(x), x);
+    return Array.from(seen.values());
+  };
+  function merge(cur, inc) {
+    const out = cur;
+    for (const [id, c] of Object.entries(inc.cards || {})) {
+      if (!out.cards[id] || (c.last || 0) > (out.cards[id].last || 0)) out.cards[id] = c;
+    }
+    out.log = unionBy(out.log, inc.log, (x) => `${x.t}|${x.c}|${x.g}`).sort((a, b) => a.t - b.t);
+    out.calib = unionBy(out.calib, inc.calib, (x) => `${x.t}|${x.conf}|${x.ok}`).sort((a, b) => a.t - b.t);
+    for (const [id, q] of Object.entries(inc.quiz || {})) {
+      const mine = out.quiz[id];
+      if (!mine || q.n > mine.n || (q.n === mine.n && (q.last || 0) > (mine.last || 0))) out.quiz[id] = q;
+    }
+    for (const field of ['idgym', 'essays']) {
+      for (const [id, list] of Object.entries(inc[field] || {})) out[field][id] = unionBy(out[field][id], list, (x) => `${x.t}`).sort((a, b) => a.t - b.t);
+    }
+    const mocks = new Map(out.mocks.map((m) => [m.id, m]));
+    for (const m of inc.mocks || []) {
+      const mine = mocks.get(m.id);
+      if (!mine || (m.finished && !mine.finished) || (m.submittedAt && !mine.submittedAt)) mocks.set(m.id, m);
+    }
+    out.mocks = Array.from(mocks.values()).sort((a, b) => a.startedAt - b.startedAt);
+    for (const [id, r] of Object.entries(inc.readings || {})) {
+      const mine = out.readings[id] || {};
+      out.readings[id] = Object.assign({}, r, mine, {
+        pre: Object.assign({}, r.pre, mine.pre),
+        checks: Object.assign({}, r.checks, mine.checks),
+        dumps: unionBy(mine.dumps, r.dumps, (x) => `${x.t}`),
+      });
+    }
+    for (const [k, d] of Object.entries(inc.plan || {})) {
+      const mine = out.plan[k] || {};
+      out.plan[k] = { intention: mine.intention || d.intention, done: Object.assign({}, d.done, mine.done) };
+    }
+    for (const [k, a] of Object.entries(inc.activity || {})) {
+      const mine = out.activity[k] || { reviews: 0, minutes: 0 };
+      out.activity[k] = { reviews: Math.max(mine.reviews || 0, a.reviews || 0), minutes: Math.max(mine.minutes || 0, a.minutes || 0) };
+    }
+    for (const [k, v] of Object.entries(inc.grades || {})) if (out.grades[k] == null && v != null) out.grades[k] = v;
+    for (const [k, v] of Object.entries(inc.drafts || {})) if (!out.drafts[k] || (v.t || 0) > (out.drafts[k].t || 0)) out.drafts[k] = v;
+    out.flags = Object.assign({}, inc.flags, out.flags);
+    out.lastBackup = Math.max(out.lastBackup || 0, inc.lastBackup || 0);
+    return out;
+  }
+
+  function onStorage(e) {
+    if (e.key !== KEY || e.storageArea !== root.localStorage) return;
+    if (e.newValue == null) { if (!dirty) { state = defaults(); notify(); } return; } // reset in another tab
+    let incoming;
+    try { incoming = hydrate(JSON.parse(e.newValue)); } catch (err) { return; }
+    if (dirty) { state = merge(state, incoming); save(); } else { state = incoming; notify(); }
   }
 
   function update(fn) { fn(state); save(); }
@@ -116,20 +186,24 @@
     const data = parsed && parsed.app === 'his30-study' ? parsed.data : parsed;
     if (!data || typeof data !== 'object' || !data.settings || !data.cards) throw new Error('This file is not a His30 Study backup.');
     state = hydrate(data);
+    dirty = true;
     writeNow();
-    listeners.forEach((fn) => fn(state));
+    notify();
     return state;
   }
 
   function reset() {
     state = defaults();
+    dirty = true;
     writeNow();
-    listeners.forEach((fn) => fn(state));
+    notify();
   }
 
   // Flush pending writes when the tab is hidden/closed (mobile browsers kill tabs aggressively).
+  // writeNow() is a no-op unless this tab has unsaved changes, so a stale tab can't clobber newer data.
   if (root.addEventListener) {
     root.addEventListener('pagehide', writeNow);
+    root.addEventListener('storage', onStorage);
     root.document && root.document.addEventListener('visibilitychange', () => { if (root.document.visibilityState === 'hidden') writeNow(); });
   }
 
@@ -140,6 +214,8 @@
     flush: writeNow,
     update,
     get state() { return state; },
+    get dirty() { return dirty; },
+    merge,
     get persistent() { return persistent; },
     exportJSON,
     importJSON,
