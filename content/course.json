@@ -1,0 +1,682 @@
+{
+  "title": "History 30: Science and Society",
+  "subtitle": "From the Greek cosmos to the Enlightenment",
+  "term": "Fall 2026",
+  "note": "Unofficial study companion built from the course syllabus, exam format and assigned readings.",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Introduction",
+      "lectures": [
+        {
+          "date": "2026-08-26",
+          "title": "Introduction to the Course"
+        }
+      ],
+      "readings": [],
+      "note": "Reading: the syllabus."
+    },
+    {
+      "week": 2,
+      "title": "The Study of History",
+      "lectures": [
+        {
+          "date": "2026-08-31",
+          "title": "What is History?"
+        },
+        {
+          "date": "2026-09-02",
+          "title": "What is Science?"
+        }
+      ],
+      "readings": [
+        "w2-arnold",
+        "w2-sismondo"
+      ]
+    },
+    {
+      "week": 3,
+      "title": "The Study of Science",
+      "lectures": [
+        {
+          "date": "2026-09-07",
+          "title": "No class"
+        },
+        {
+          "date": "2026-09-10",
+          "title": "How Does Science Change?"
+        }
+      ],
+      "readings": [
+        "w3-cbc"
+      ]
+    },
+    {
+      "week": 4,
+      "title": "The Greek Cosmos",
+      "lectures": [
+        {
+          "date": "2026-09-14",
+          "title": "The Pre-Socratics"
+        },
+        {
+          "date": "2026-09-16",
+          "title": "Plato and Aristotle"
+        }
+      ],
+      "readings": [
+        "w4-lindberg"
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Roman and Islamic Science",
+      "lectures": [
+        {
+          "date": "2026-09-21",
+          "title": "Science in Ancient Rome"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "The Rise of Islamic Science"
+        }
+      ],
+      "readings": [
+        "w5-lindberg"
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Midterm 1",
+      "lectures": [
+        {
+          "date": "2026-09-28",
+          "title": "No class"
+        },
+        {
+          "date": "2026-09-30",
+          "title": "Midterm 1"
+        }
+      ],
+      "readings": [],
+      "note": "No sections this week."
+    },
+    {
+      "week": 7,
+      "title": "The Medieval Cosmos",
+      "lectures": [
+        {
+          "date": "2026-10-05",
+          "title": "Medieval Europe"
+        },
+        {
+          "date": "2026-10-07",
+          "title": "Medieval Cosmology and Theology"
+        }
+      ],
+      "readings": [
+        "w7-lindberg"
+      ]
+    },
+    {
+      "week": 8,
+      "title": "Art and Science in the Renaissance",
+      "lectures": [
+        {
+          "date": "2026-10-12",
+          "title": "The Renaissance"
+        },
+        {
+          "date": "2026-10-14",
+          "title": "Renaissance Art, Science, and Engineering"
+        }
+      ],
+      "readings": [
+        "w8-kemp"
+      ]
+    },
+    {
+      "week": 9,
+      "title": "Revolutionizing the Cosmos",
+      "lectures": [
+        {
+          "date": "2026-10-19",
+          "title": "Copernicus, Brahe, and Kepler"
+        },
+        {
+          "date": "2026-10-21",
+          "title": "Galileo's Discoveries"
+        }
+      ],
+      "readings": [
+        "w9-kuhn-a",
+        "w9-kuhn-b"
+      ]
+    },
+    {
+      "week": 10,
+      "title": "The New Science and the Church",
+      "lectures": [
+        {
+          "date": "2026-10-26",
+          "title": "Galileo's New Physics"
+        },
+        {
+          "date": "2026-10-28",
+          "title": "The Trial of Galileo"
+        }
+      ],
+      "readings": [
+        "w10-dear",
+        "w10-shapin",
+        "w10-biagioli"
+      ]
+    },
+    {
+      "week": 11,
+      "title": "Midterm 2",
+      "lectures": [
+        {
+          "date": "2026-11-02",
+          "title": "No class"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "Midterm 2"
+        }
+      ],
+      "readings": [],
+      "note": "No sections this week."
+    },
+    {
+      "week": 12,
+      "title": "The Ways of the Moderns",
+      "lectures": [
+        {
+          "date": "2026-11-09",
+          "title": "Numbers and Experiments"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "No class"
+        }
+      ],
+      "readings": [
+        "w12-dear"
+      ]
+    },
+    {
+      "week": 13,
+      "title": "The New Science and Magic",
+      "lectures": [
+        {
+          "date": "2026-11-16",
+          "title": "The New Science and Natural Magic"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Isaac Newton and the Royal Society"
+        }
+      ],
+      "readings": [
+        "w13-henry",
+        "w13-iliffe"
+      ]
+    },
+    {
+      "week": 14,
+      "title": "Thanksgiving",
+      "lectures": [
+        {
+          "date": "2026-11-23",
+          "title": "No class"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "No class"
+        }
+      ],
+      "readings": [],
+      "note": "No sections this week."
+    },
+    {
+      "week": 15,
+      "title": "Triumph of the New Science",
+      "lectures": [
+        {
+          "date": "2026-11-30",
+          "title": "Lessons from the History of Science"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Beyond the Scientific Revolution"
+        }
+      ],
+      "readings": [
+        "w15-findlen"
+      ]
+    }
+  ],
+  "exams": [
+    {
+      "id": "mt1",
+      "name": "Midterm 1",
+      "short": "MT1",
+      "date": "2026-09-30T10:00",
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weight": 15
+    },
+    {
+      "id": "mt2",
+      "name": "Midterm 2",
+      "short": "MT2",
+      "date": "2026-11-04T10:00",
+      "weeks": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "weight": 20
+    },
+    {
+      "id": "final",
+      "name": "Final Exam",
+      "short": "Final",
+      "date": "2026-12-14T08:00",
+      "dateEstimated": true,
+      "weeks": [
+        12,
+        13,
+        15
+      ],
+      "cumulativeWeeks": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15
+      ],
+      "weight": 25,
+      "note": "The syllabus does not give the final's date or say whether it is cumulative. The date shown is an estimate (the first day of Berkeley's finals week) — set the real date on the Plan page once it is announced."
+    }
+  ],
+  "grading": [
+    {
+      "id": "reading",
+      "label": "Weekly reading responses",
+      "weight": 20
+    },
+    {
+      "id": "participation",
+      "label": "Section participation",
+      "weight": 20
+    },
+    {
+      "id": "mt1",
+      "label": "Midterm 1",
+      "weight": 15
+    },
+    {
+      "id": "mt2",
+      "label": "Midterm 2",
+      "weight": 20
+    },
+    {
+      "id": "final",
+      "label": "Final exam",
+      "weight": 25
+    }
+  ],
+  "letterGrades": [
+    {
+      "letter": "A+",
+      "min": 96.5
+    },
+    {
+      "letter": "A",
+      "min": 92.5
+    },
+    {
+      "letter": "A-",
+      "min": 89.5
+    },
+    {
+      "letter": "B+",
+      "min": 86.5
+    },
+    {
+      "letter": "B",
+      "min": 82.5
+    },
+    {
+      "letter": "B-",
+      "min": 79.5
+    },
+    {
+      "letter": "C+",
+      "min": 76.5
+    },
+    {
+      "letter": "C",
+      "min": 72.5
+    },
+    {
+      "letter": "C-",
+      "min": 69.5
+    }
+  ],
+  "books": {
+    "arnold": {
+      "file": "Arnold - History A Very Short Introduction.pdf",
+      "map": {
+        "kind": "offset",
+        "k": 0
+      },
+      "pdfPages": 34
+    },
+    "sismondo": {
+      "file": "Sismondo - An Introduction to STS.pdf",
+      "map": {
+        "kind": "offset",
+        "k": 13
+      },
+      "pdfPages": 257
+    },
+    "lindberg": {
+      "file": "Lindberg - The Beginnings of Western Science.pdf",
+      "map": {
+        "kind": "offset",
+        "k": 17
+      },
+      "pdfPages": 506
+    },
+    "kemp": {
+      "file": "Kemp - Leonardo.pdf",
+      "map": {
+        "kind": "spread",
+        "k": -28
+      },
+      "pdfPages": 161
+    },
+    "kuhn": {
+      "file": "Kuhn - The Copernican Revolution.pdf",
+      "map": {
+        "kind": "spread",
+        "k": -20
+      },
+      "pdfPages": 158
+    },
+    "dear": {
+      "file": "Dear - Revolutionizing the Sciences.pdf",
+      "map": {
+        "kind": "spread",
+        "k": -8
+      },
+      "pdfPages": 105
+    },
+    "shapin": {
+      "file": "Shapin - The Scientific Revolution.pdf",
+      "map": {
+        "kind": "spread",
+        "k": -14
+      },
+      "pdfPages": 116
+    },
+    "biagioli": {
+      "file": "Biagioli - Galileo.pdf",
+      "map": {
+        "kind": "spread",
+        "k": 58
+      },
+      "pdfPages": 6
+    },
+    "henry": {
+      "file": "Henry - The Scientific Revolution.pdf",
+      "map": {
+        "kind": "spread",
+        "k": -12
+      },
+      "pdfPages": 86
+    },
+    "iliffe": {
+      "file": "Iliffe - Newton A Very Short Introduction (1).pdf",
+      "map": {
+        "kind": "offset",
+        "k": 17
+      },
+      "pdfPages": 161
+    },
+    "findlen": {
+      "file": "Findlen - The Strategies of Bassi.pdf",
+      "map": {
+        "kind": "offset",
+        "k": -440
+      },
+      "pdfPages": 29
+    }
+  },
+  "assignments": {
+    "w2-arnold": {
+      "book": "arnold",
+      "authorShort": "Arnold",
+      "shortTitle": "History: A Very Short Introduction"
+    },
+    "w2-sismondo": {
+      "book": "sismondo",
+      "authorShort": "Sismondo",
+      "shortTitle": "Introduction to STS"
+    },
+    "w3-cbc": {
+      "book": null,
+      "authorShort": "CBC Ideas",
+      "shortTitle": "How to Think About Science, Part 1"
+    },
+    "w4-lindberg": {
+      "book": "lindberg",
+      "authorShort": "Lindberg",
+      "shortTitle": "Beginnings of Western Science"
+    },
+    "w5-lindberg": {
+      "book": "lindberg",
+      "authorShort": "Lindberg",
+      "shortTitle": "Beginnings of Western Science"
+    },
+    "w7-lindberg": {
+      "book": "lindberg",
+      "authorShort": "Lindberg",
+      "shortTitle": "Beginnings of Western Science"
+    },
+    "w8-kemp": {
+      "book": "kemp",
+      "authorShort": "Kemp",
+      "shortTitle": "Leonardo"
+    },
+    "w9-kuhn-a": {
+      "book": "kuhn",
+      "authorShort": "Kuhn",
+      "shortTitle": "The Copernican Revolution"
+    },
+    "w9-kuhn-b": {
+      "book": "kuhn",
+      "authorShort": "Kuhn",
+      "shortTitle": "The Copernican Revolution"
+    },
+    "w10-dear": {
+      "book": "dear",
+      "authorShort": "Dear",
+      "shortTitle": "Revolutionizing the Sciences"
+    },
+    "w10-shapin": {
+      "book": "shapin",
+      "authorShort": "Shapin",
+      "shortTitle": "The Scientific Revolution"
+    },
+    "w10-biagioli": {
+      "book": "biagioli",
+      "authorShort": "Biagioli",
+      "shortTitle": "Galileo, Courtier"
+    },
+    "w12-dear": {
+      "book": "dear",
+      "authorShort": "Dear",
+      "shortTitle": "Revolutionizing the Sciences"
+    },
+    "w13-henry": {
+      "book": "henry",
+      "authorShort": "Henry",
+      "shortTitle": "The Scientific Revolution"
+    },
+    "w13-iliffe": {
+      "book": "iliffe",
+      "authorShort": "Iliffe",
+      "shortTitle": "Newton: A Very Short Introduction"
+    },
+    "w15-findlen": {
+      "book": "findlen",
+      "authorShort": "Findlen",
+      "shortTitle": "The Strategies of Laura Bassi"
+    }
+  },
+  "aliases": {
+    "galileo": [
+      "Galileo"
+    ],
+    "tycho-brahe": [
+      "Tycho",
+      "Brahe"
+    ],
+    "copernicus": [
+      "Copernicus"
+    ],
+    "kepler": [
+      "Kepler"
+    ],
+    "newton": [
+      "Newton"
+    ],
+    "aristotle": [
+      "Aristotle"
+    ],
+    "ptolemy": [
+      "Ptolemy"
+    ],
+    "leonardo": [
+      "Leonardo",
+      "da Vinci"
+    ],
+    "laura-bassi": [
+      "Bassi",
+      "Laura Bassi"
+    ],
+    "thomas-aquinas": [
+      "Aquinas"
+    ],
+    "albertus-magnus": [
+      "Albert the Great",
+      "Albertus"
+    ],
+    "francis-bacon": [
+      "Bacon"
+    ],
+    "ibn-sina": [
+      "Avicenna"
+    ],
+    "ibn-rushd": [
+      "Averroes"
+    ],
+    "ibn-al-haytham": [
+      "Alhazen"
+    ],
+    "al-razi": [
+      "Rhazes"
+    ]
+  },
+  "moves": [
+    {
+      "id": "continuity",
+      "title": "Continuity, not rupture",
+      "story": "A sudden break with the past",
+      "twist": "The “revolutionary” kept most of the old system, or built on medieval/ancient foundations.",
+      "example": "Copernicus kept crystalline spheres, perfect circles and epicycles (Kuhn)."
+    },
+    {
+      "id": "not-better",
+      "title": "Not better — yet",
+      "story": "The new idea won because it was more accurate or simpler",
+      "twist": "At first it was no more accurate or simpler; other reasons drove adoption.",
+      "example": "The Copernican system was not much simpler or more accurate than Ptolemy's (Kuhn)."
+    },
+    {
+      "id": "values",
+      "title": "Values and motives",
+      "story": "Evidence alone decided",
+      "twist": "Aesthetic, religious or philosophical values (harmony, God's design) drove the choice.",
+      "example": "Copernicus's and Kepler's commitment to harmony and Neoplatonic order."
+    },
+    {
+      "id": "social",
+      "title": "Social context",
+      "story": "Pure reason or individual genius",
+      "twist": "Patronage, status, institutions and audiences shaped what counted as knowledge.",
+      "example": "Galileo named Jupiter's moons the “Medicean Stars” to win a court post (Biagioli)."
+    },
+    {
+      "id": "religion",
+      "title": "Religion as a resource",
+      "story": "Religion versus science",
+      "twist": "Theology motivated, structured or even liberated inquiry; conflicts were local and political.",
+      "example": "The Condemnation of 1277 pushed thinkers to imagine alternatives to Aristotle (Lindberg)."
+    },
+    {
+      "id": "occult",
+      "title": "“Irrational” roots",
+      "story": "Science replaced magic and superstition",
+      "twist": "Magic, alchemy and the occult fed empiricism and new concepts like attractive forces.",
+      "example": "Newton's alchemy and the occult qualities behind gravity (Henry; Iliffe)."
+    },
+    {
+      "id": "practice",
+      "title": "Practice matters",
+      "story": "Theory leads, practice follows",
+      "twist": "Craft, drawing, instruments and engineering produced knowledge of their own.",
+      "example": "Leonardo's anatomical and mechanical drawing as investigation (Kemp)."
+    },
+    {
+      "id": "categories",
+      "title": "Check the category",
+      "story": "“Science” and “scientist” are timeless",
+      "twist": "The categories themselves are anachronistic; actors divided knowledge differently.",
+      "example": "“There was no such thing as the Scientific Revolution” (Shapin); natural philosophy vs. mixed mathematics (Dear)."
+    }
+  ],
+  "redirects": {
+    "eccentric": "epicycle",
+    "deferent": "epicycle",
+    "etienne-tempier": "condemnation-of-1277",
+    "al-mamun": "house-of-wisdom",
+    "quadrivium": "liberal-arts",
+    "cosimo-ii-de-medici": "medici-court",
+    "pythagoras": "pythagoreans",
+    "democritus": "atomists",
+    "augustine": "handmaiden-of-theology",
+    "geocentrism": "two-sphere-universe",
+    "homocentric-spheres": "aristotelian-cosmos",
+    "eudoxus": "aristotelian-cosmos",
+    "socrates": "plato",
+    "scholasticism": "universities",
+    "aristotelian-cosmology": "aristotelian-cosmos"
+  }
+}

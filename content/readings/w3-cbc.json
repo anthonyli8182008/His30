@@ -1,0 +1,967 @@
+{
+  "id": "w3-cbc",
+  "week": 3,
+  "medium": "audio",
+  "author": "David Cayley (host), with Simon Schaffer",
+  "title": "How to Think About Science, Part 1 (CBC Radio *Ideas*)",
+  "chapter": "Episode 1: Simon Schaffer",
+  "pages": "audio",
+  "note": "This episode is not in the readings folder, so this guide cannot cite pages. It summarizes the argument Simon Schaffer is best known for — Shapin & Schaffer, *Leviathan and the Air-Pump* (1985) — which is the core of his interview. Check specific details against your own listening notes and lecture.",
+  "themes": [
+    "experiment-and-evidence",
+    "authority-and-credibility",
+    "historiography",
+    "what-is-science",
+    "patronage-and-institutions"
+  ],
+  "guide": {
+    "oneLiner": "Historian Simon Schaffer explains how experimental facts were made credible in 1660s England, and why the Boyle–Hobbes quarrel over the air-pump was also a quarrel about social order.",
+    "thesis": "Schaffer (with Steven Shapin) argues that the authority of experiment was not self-evident; it had to be built. Robert Boyle's air-pump experiments produced “matters of fact” through a costly machine, witnessed performances and detailed reports that let readers “virtually witness” them. Thomas Hobbes rejected the program: real philosophy must give certain, causal demonstrations, and a self-selected club of experimenters could not guarantee either knowledge or peace. Boyle's way prevailed, but not simply because the evidence forced it — his solution to the problem of knowledge fitted a solution to the problem of social order after the English Civil War. The lesson for “how science changes”: facts, methods and communities are made together.",
+    "context": "*How to Think About Science* was a 24-part CBC Radio *Ideas* series produced and hosted by David Cayley, interviewing leading historians, philosophers and sociologists of science. Part 1 features Simon Schaffer, a historian of science at Cambridge. It was assigned for the Week 3 lecture “How Does Science Change?”, alongside Sismondo's account of Kuhn.",
+    "sections": [
+      {
+        "title": "The problem: why should anyone trust an experiment?",
+        "pages": "audio",
+        "summary": "In the mid-seventeenth century, deliberately contrived experiments were a new and contested way to make knowledge. Natural philosophers trained in Aristotle valued demonstration from causes and everyday experience, not artificial machines.",
+        "points": [
+          "Experiment was one option among several, not yet “the scientific method”.",
+          "Schaffer treats this as a historical question: how did experiment become authoritative?"
+        ]
+      },
+      {
+        "title": "Boyle's air-pump",
+        "pages": "audio",
+        "summary": "Robert Boyle, with the help of Robert Hooke, built an air-pump (1659) to evacuate a glass receiver and study the “spring” of the air. He published *New Experiments Physico-Mechanical, Touching the Spring of the Air* (1660).",
+        "points": [
+          "The pump was rare, expensive and hard to operate; it leaked.",
+          "Few people could see it work, so replication and trust were real problems."
+        ]
+      },
+      {
+        "title": "Three technologies for making matters of fact",
+        "pages": "audio",
+        "summary": "Shapin and Schaffer identify material, literary and social technologies that turned experimental results into accepted facts.",
+        "points": [
+          "Material: the pump itself.",
+          "Literary: long, circumstantial reports and engravings that produce “virtual witnessing”.",
+          "Social: conventions for the experimental community — reliable (gentlemanly) witnesses, civility, and keeping disputes about causes separate from agreed facts."
+        ]
+      },
+      {
+        "title": "Hobbes's objections",
+        "pages": "audio",
+        "summary": "Thomas Hobbes, author of *Leviathan* (1651), attacked the experimental program (e.g. *Dialogus Physicus*, 1661).",
+        "points": [
+          "Knowledge should be certain and demonstrative, like geometry, not probable.",
+          "A leaky machine cannot settle whether a vacuum exists (Hobbes denied the vacuum).",
+          "A private club deciding what counts as fact invites faction — dangerous after a civil war."
+        ]
+      },
+      {
+        "title": "Knowledge and social order",
+        "pages": "audio",
+        "summary": "The dispute played out just after the English Civil War and the Restoration of 1660, the year the Royal Society was founded. How to make knowledge and how to keep the peace were connected questions.",
+        "points": [
+          "“Solutions to the problem of knowledge are solutions to the problem of social order.”",
+          "The Royal Society's motto, *Nullius in verba* (“take nobody's word for it”), sat alongside heavy reliance on trusted testimony."
+        ]
+      },
+      {
+        "title": "Lessons for how science changes",
+        "pages": "audio",
+        "summary": "Treating winners and losers symmetrically shows that scientific change involves persuasion, institutions and trust, not only new evidence.",
+        "points": [
+          "Facts have histories; they are made and maintained by communities.",
+          "This complements Kuhn: paradigms are held by communities, and changing them is a social process."
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "Solutions to the problem of knowledge are solutions to the problem of social order.",
+        "page": "audio",
+        "context": "Shapin & Schaffer, *Leviathan and the Air-Pump* (1985) — the argument Schaffer discusses in the episode.",
+        "whyItMatters": "Use it to show that how a community decides what counts as knowledge is also a way of organizing who may speak and what may be disputed."
+      },
+      {
+        "quote": "Knowledge, as much as the state, is the product of human actions. Hobbes was right.",
+        "page": "audio",
+        "context": "Closing lines of *Leviathan and the Air-Pump* (1985).",
+        "whyItMatters": "A provocative statement of the constructivist view; useful for essays on what counts as science and how scientific authority is made."
+      }
+    ],
+    "beforeYouRead": [
+      "Why might a seventeenth-century philosopher distrust results produced by a machine?",
+      "What would it take for you to believe a scientific fact you did not witness yourself?",
+      "Who was Thomas Hobbes, and what was *Leviathan* (1651) about?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What three “technologies” did Boyle use to make matters of fact?",
+        "a": "Material (the air-pump), literary (detailed reports and images that let readers virtually witness), and social (rules for the experimental community: reliable witnesses, civility, separating agreed facts from disputable causes).",
+        "pages": "audio"
+      },
+      {
+        "q": "Why did Hobbes reject Boyle's experimental program?",
+        "a": "He held that philosophy must give certain demonstrations from causes, like geometry; experiments with a leaky pump give only contestable, probable results; and a self-selected experimental club breeds faction, threatening civil peace.",
+        "pages": "audio"
+      },
+      {
+        "q": "What is “virtual witnessing”?",
+        "a": "Writing such vivid, circumstantial reports (with engravings) that readers can accept an experiment as if they had seen it, multiplying witnesses far beyond the room.",
+        "pages": "audio"
+      },
+      {
+        "q": "What does it mean that solutions to the problem of knowledge are solutions to the problem of social order?",
+        "a": "Deciding what counts as knowledge — who may testify, what may be disputed — also organizes social relations; Boyle's experimental community modeled a peaceful order after the Civil War.",
+        "pages": "audio"
+      },
+      {
+        "q": "How does the Boyle–Hobbes case answer the lecture question “How does science change?”",
+        "a": "New ways of knowing win through persuasion, institutions and trust as well as evidence; the experimental method had to be made credible before it could become “the” method.",
+        "pages": "audio"
+      }
+    ],
+    "bigPicture": [
+      "Pairs with Sismondo's Kuhn: both treat science as the activity of communities whose standards change historically.",
+      "Sets up Shapin's *The Scientific Revolution* (Week 10), which shares this social approach to knowledge.",
+      "Connects to Week 13: the Royal Society, Boyle and Newton, and to Dear's contrast between everyday experience and contrived experiment.",
+      "A model of symmetrical, non-Whig history: the “loser” (Hobbes) is taken seriously."
+    ],
+    "examAngles": [
+      "IDs: air-pump, matter of fact, virtual witnessing, Boyle, Hobbes, Royal Society.",
+      "Essay evidence that experiment's authority was constructed, not self-evident.",
+      "Essay evidence for science–politics entanglement and for credibility as a social achievement."
+    ]
+  },
+  "terms": [
+    {
+      "id": "air-pump",
+      "term": "Boyle's air-pump",
+      "aka": [
+        "air pump",
+        "pneumatic engine"
+      ],
+      "category": "object",
+      "when": "1659",
+      "year": 1659,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "The air-pump was a machine built by Robert Boyle with Robert Hooke's help (1659) to pump air out of a glass receiver; Boyle used it for experiments on the “spring” of the air reported in *New Experiments Physico-Mechanical* (1660).",
+      "significance": [
+        {
+          "x": "how rare, expensive and leaky the air-pump was",
+          "y": "results from the era's showpiece instrument could not simply be checked by anyone, so accepting them depended on trusting a few operators and witnesses",
+          "z": "instruments do not just reveal nature — getting others to accept what they show is a social achievement, a key point about how science changes",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Built 1658–59 by Boyle with Robert Hooke",
+        "Evacuated a glass receiver to study air pressure (“spring of the air”)",
+        "Reported in *New Experiments Physico-Mechanical* (1660)",
+        "Few working pumps existed; they leaked",
+        "Center of the Boyle–Hobbes dispute"
+      ],
+      "keywords": [
+        [
+          "boyle"
+        ],
+        [
+          "hooke"
+        ],
+        [
+          "1659",
+          "1660",
+          "1660s"
+        ],
+        [
+          "vacuum",
+          "evacuate",
+          "spring of the air",
+          "air pressure"
+        ],
+        [
+          "hobbes"
+        ],
+        [
+          "witness",
+          "witnesses",
+          "witnessing"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "hobbes",
+        "matter-of-fact",
+        "virtual-witnessing",
+        "leviathan-and-the-air-pump"
+      ],
+      "pitfalls": [
+        "Don't present the pump as proving the vacuum beyond dispute — whether it produced a true vacuum was exactly what Hobbes contested."
+      ],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "boyle",
+      "term": "Robert Boyle",
+      "aka": [
+        "Boyle"
+      ],
+      "category": "person",
+      "when": "1627–1691",
+      "year": 1627,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "authority-and-credibility",
+        "patronage-and-institutions"
+      ],
+      "identification": "Robert Boyle (1627–1691) was an Anglo-Irish natural philosopher and founding fellow of the Royal Society who championed experimental philosophy, most famously through air-pump experiments in the 1660s.",
+      "significance": [
+        {
+          "x": "Boyle's rules for experimental witnessing, reporting and civil disagreement",
+          "y": "he answered Hobbes less by refuting him than by building a community that agreed what could and could not be disputed",
+          "z": "the authority of experiment was constructed together with a social order, linking knowledge-making to Restoration politics",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Founding fellow of the Royal Society (1660)",
+        "Air-pump built with Robert Hooke (1659)",
+        "*New Experiments Physico-Mechanical* (1660)",
+        "Champion of “matters of fact” and experimental philosophy",
+        "Gentleman status lent credibility to his testimony"
+      ],
+      "keywords": [
+        [
+          "air-pump",
+          "air pump"
+        ],
+        [
+          "royal society"
+        ],
+        [
+          "matter of fact",
+          "matters of fact"
+        ],
+        [
+          "experiment",
+          "experimental"
+        ],
+        [
+          "hobbes"
+        ],
+        [
+          "witness",
+          "witnessing"
+        ]
+      ],
+      "related": [
+        "air-pump",
+        "hobbes",
+        "matter-of-fact",
+        "virtual-witnessing",
+        "royal-society",
+        "experimental-philosophy"
+      ],
+      "pitfalls": [
+        "Avoid calling Boyle simply “the winner because he was right” — that is Whig history; the point is how his way became authoritative."
+      ],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "hobbes",
+      "term": "Thomas Hobbes",
+      "aka": [
+        "Hobbes"
+      ],
+      "category": "person",
+      "when": "1588–1679",
+      "year": 1588,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "authority-and-credibility",
+        "historiography"
+      ],
+      "identification": "Thomas Hobbes (1588–1679) was an English philosopher, author of *Leviathan* (1651), who attacked Boyle's air-pump experiments and the experimental program in the 1660s (e.g. *Dialogus Physicus*, 1661).",
+      "significance": [
+        {
+          "x": "Hobbes's objections to experimental philosophy",
+          "y": "the “loser” had serious arguments: experiments give only probable, contestable results, and a self-appointed club of experimenters invites faction",
+          "z": "taking the loser seriously avoids Whig history and shows experiment had to win an argument rather than simply reveal the truth",
+          "pages": "audio"
+        },
+        {
+          "x": "Hobbes's political philosophy in *Leviathan*",
+          "y": "his rejection of the experimental community grew from the same fear of civil disorder as his politics",
+          "z": "it shows that arguments about knowledge and arguments about political order were the same arguments in post–Civil War England",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "*Leviathan* (1651)",
+        "Denied the vacuum (a plenist)",
+        "Wanted certain, demonstrative knowledge like geometry",
+        "Feared faction after the English Civil War",
+        "Critique of Boyle: *Dialogus Physicus* (1661)"
+      ],
+      "keywords": [
+        [
+          "leviathan"
+        ],
+        [
+          "1651"
+        ],
+        [
+          "boyle"
+        ],
+        [
+          "certain",
+          "certainty",
+          "demonstration",
+          "geometry"
+        ],
+        [
+          "vacuum",
+          "plenum"
+        ],
+        [
+          "civil war",
+          "social order",
+          "faction"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "air-pump",
+        "leviathan-and-the-air-pump",
+        "knowledge-and-social-order"
+      ],
+      "pitfalls": [
+        "Hobbes was not anti-science; he had his own natural philosophy and objected to a particular way of making knowledge."
+      ],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "matter-of-fact",
+      "term": "Matter of fact",
+      "aka": [
+        "matters of fact",
+        "experimental fact"
+      ],
+      "category": "concept",
+      "when": "1660s",
+      "year": 1660,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "authority-and-credibility",
+        "what-is-science"
+      ],
+      "identification": "In Boyle's experimental philosophy (1660s), a “matter of fact” was an observed experimental result, attested by witnesses, treated as the secure foundation of knowledge and kept separate from disputable theories about causes.",
+      "significance": [
+        {
+          "x": "how Boyle's community separated agreed facts from speculation about causes",
+          "y": "facts counted as secure partly because the community agreed to dispute causes but not facts",
+          "z": "even the most basic unit of scientific knowledge — the fact — was socially manufactured and protected",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Produced by the air-pump, written reports and witnesses",
+        "Separated from hypotheses about causes",
+        "Basis of agreement in the experimental community",
+        "Contested by Hobbes, who wanted causal demonstration"
+      ],
+      "keywords": [
+        [
+          "boyle"
+        ],
+        [
+          "witness",
+          "witnesses",
+          "witnessed"
+        ],
+        [
+          "cause",
+          "causes",
+          "hypothes"
+        ],
+        [
+          "air-pump",
+          "air pump",
+          "experiment"
+        ],
+        [
+          "agreement",
+          "consensus",
+          "community"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "virtual-witnessing",
+        "air-pump",
+        "experimental-philosophy"
+      ],
+      "pitfalls": [
+        "Don't treat facts as simply “given” by nature — the course point is how they were made credible."
+      ],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "virtual-witnessing",
+      "term": "Virtual witnessing",
+      "aka": [
+        "virtual witness"
+      ],
+      "category": "concept",
+      "when": "1660s",
+      "year": 1660,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "Shapin and Schaffer's term for Boyle's literary technique of writing long, circumstantial experimental reports, with engravings, so that readers could imagine the experiment as if present and accept its result.",
+      "significance": [
+        {
+          "x": "Boyle's detailed reports and engravings of air-pump trials",
+          "y": "Boyle wrote to turn readers into witnesses, multiplying the audience for experiments almost nobody could see in person",
+          "z": "credibility in experimental science depended on writing and trust as much as on what happened in the laboratory",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "One of three “technologies”: material, literary, social",
+        "Long, detailed, circumstantial prose",
+        "Engravings of the apparatus",
+        "Reports even described failed trials, to signal honesty"
+      ],
+      "keywords": [
+        [
+          "boyle"
+        ],
+        [
+          "report",
+          "reports",
+          "writing",
+          "literary"
+        ],
+        [
+          "engraving",
+          "image",
+          "images",
+          "illustration"
+        ],
+        [
+          "reader",
+          "readers"
+        ],
+        [
+          "witness",
+          "witnesses"
+        ]
+      ],
+      "related": [
+        "matter-of-fact",
+        "boyle",
+        "air-pump",
+        "leviathan-and-the-air-pump"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "leviathan-and-the-air-pump",
+      "term": "*Leviathan and the Air-Pump*",
+      "aka": [
+        "Leviathan and the Air Pump"
+      ],
+      "category": "text",
+      "when": "1985",
+      "year": 1985,
+      "importance": 2,
+      "themes": [
+        "historiography",
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "*Leviathan and the Air-Pump: Hobbes, Boyle, and the Experimental Life* (1985) by Steven Shapin and Simon Schaffer is a landmark study of the 1660s dispute between Hobbes and Boyle over experimental knowledge.",
+      "significance": [
+        {
+          "x": "Shapin and Schaffer's decision to treat Boyle and Hobbes symmetrically",
+          "y": "they argue the experimental way of life won for social and political reasons, not because its superiority was self-evident",
+          "z": "it became a founding text for studying science as a social practice and models the non-Whig history this course asks for",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Published 1985",
+        "By Steven Shapin and Simon Schaffer",
+        "Studies Boyle's air-pump and Hobbes's critique",
+        "Famous line: solutions to the problem of knowledge are solutions to the problem of social order"
+      ],
+      "keywords": [
+        [
+          "shapin"
+        ],
+        [
+          "schaffer"
+        ],
+        [
+          "1985"
+        ],
+        [
+          "boyle"
+        ],
+        [
+          "hobbes"
+        ],
+        [
+          "social order"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "hobbes",
+        "air-pump",
+        "simon-schaffer",
+        "knowledge-and-social-order"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-social-order",
+      "term": "Knowledge and social order",
+      "aka": [
+        "problem of knowledge and problem of social order"
+      ],
+      "category": "concept",
+      "when": "1660s",
+      "year": 1660,
+      "importance": 2,
+      "themes": [
+        "authority-and-credibility",
+        "historiography",
+        "patronage-and-institutions"
+      ],
+      "identification": "Shapin and Schaffer's thesis that “solutions to the problem of knowledge are solutions to the problem of social order”: in Restoration England, deciding how to make knowledge was tied to deciding how to keep the peace.",
+      "significance": [
+        {
+          "x": "the timing of the Boyle–Hobbes dispute right after the English Civil War and the Restoration of 1660",
+          "y": "arguments about vacuums and air pressure were at the same time arguments about how to prevent civil strife",
+          "z": "epistemology and politics were entangled, which is central to explaining how and why science changes",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "English Civil War 1642–1651",
+        "Restoration of the monarchy 1660",
+        "Royal Society founded 1660",
+        "Hobbes feared faction; Boyle modeled civil disagreement"
+      ],
+      "keywords": [
+        [
+          "social order"
+        ],
+        [
+          "civil war"
+        ],
+        [
+          "restoration",
+          "1660"
+        ],
+        [
+          "boyle"
+        ],
+        [
+          "hobbes"
+        ],
+        [
+          "politic",
+          "political"
+        ]
+      ],
+      "related": [
+        "leviathan-and-the-air-pump",
+        "hobbes",
+        "boyle",
+        "royal-society"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "royal-society",
+      "term": "Royal Society",
+      "aka": [
+        "Royal Society of London"
+      ],
+      "category": "institution",
+      "when": "founded 1660",
+      "year": 1660,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility",
+        "experiment-and-evidence"
+      ],
+      "identification": "The Royal Society of London, founded in 1660 and chartered by Charles II in 1662, was an association of gentlemen and natural philosophers devoted to experimental philosophy; its motto is *Nullius in verba* (“take nobody's word for it”).",
+      "significance": [
+        {
+          "x": "the Royal Society's motto *Nullius in verba* alongside its reliance on gentlemen's testimony",
+          "y": "a society that claimed to trust nobody's word depended heavily on trusting the right people's word",
+          "z": "credibility in early modern science rested on social status and institutional membership",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Founded 1660; royal charter 1662",
+        "Motto: *Nullius in verba*",
+        "Boyle a founding fellow",
+        "Hub of experimental philosophy"
+      ],
+      "keywords": [
+        [
+          "1660",
+          "1662"
+        ],
+        [
+          "nullius in verba",
+          "nobody's word",
+          "no one's word"
+        ],
+        [
+          "boyle"
+        ],
+        [
+          "experiment",
+          "experimental"
+        ],
+        [
+          "charles ii",
+          "charter"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "experimental-philosophy",
+        "knowledge-and-social-order"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "experimental-philosophy",
+      "term": "Experimental philosophy",
+      "aka": [
+        "experimental program"
+      ],
+      "category": "method",
+      "when": "1660s",
+      "year": 1660,
+      "importance": 2,
+      "themes": [
+        "experiment-and-evidence",
+        "what-is-science"
+      ],
+      "identification": "The seventeenth-century program, championed by Boyle and the Royal Society, of building natural knowledge from contrived, witnessed experiments and agreed matters of fact rather than from demonstrative reasoning alone.",
+      "significance": [
+        {
+          "x": "the experimental philosophy as a new “form of life” in the 1660s",
+          "y": "experiment was not yet the obvious method of science; it competed with demonstrative natural philosophy and needed defenders",
+          "z": "what counts as scientific method changes historically",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Championed by Boyle and the Royal Society",
+        "Relied on instruments, witnesses and reports",
+        "Opposed by Hobbes",
+        "Separated facts from causes"
+      ],
+      "keywords": [
+        [
+          "boyle"
+        ],
+        [
+          "royal society"
+        ],
+        [
+          "experiment",
+          "experiments"
+        ],
+        [
+          "matter of fact",
+          "matters of fact",
+          "facts"
+        ],
+        [
+          "hobbes"
+        ]
+      ],
+      "related": [
+        "boyle",
+        "royal-society",
+        "matter-of-fact",
+        "hobbes"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    },
+    {
+      "id": "simon-schaffer",
+      "term": "Simon Schaffer",
+      "aka": [
+        "Schaffer"
+      ],
+      "category": "person",
+      "when": "b. 1955",
+      "year": 1955,
+      "importance": 1,
+      "themes": [
+        "historiography",
+        "what-is-science"
+      ],
+      "identification": "Simon Schaffer is a Cambridge historian of science, co-author with Steven Shapin of *Leviathan and the Air-Pump* (1985), interviewed by David Cayley in Part 1 of CBC Radio's *How to Think About Science*.",
+      "significance": [
+        {
+          "x": "Schaffer's approach to the history of experiment",
+          "y": "he treats facts and methods as historical products made by communities rather than timeless features of nature",
+          "z": "it frames the course question “How does science change?” in social terms, complementing Kuhn's paradigms",
+          "pages": "audio"
+        }
+      ],
+      "keyFacts": [
+        "Historian of science at Cambridge",
+        "Co-author of *Leviathan and the Air-Pump* (1985)",
+        "Interviewed in CBC *Ideas*, *How to Think About Science*, Part 1"
+      ],
+      "keywords": [
+        [
+          "cambridge"
+        ],
+        [
+          "shapin"
+        ],
+        [
+          "leviathan and the air-pump",
+          "leviathan and the air pump"
+        ],
+        [
+          "boyle"
+        ],
+        [
+          "hobbes"
+        ]
+      ],
+      "related": [
+        "leviathan-and-the-air-pump",
+        "boyle",
+        "hobbes"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w3-cbc",
+          "pages": "audio"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w3-cbc-q1",
+      "type": "mcq",
+      "prompt": "According to Shapin and Schaffer, why did Boyle write long, detailed experimental reports with engravings?",
+      "choices": [
+        "To let readers “virtually witness” experiments few could see in person",
+        "To satisfy the Royal Society's rule that reports be at least ten pages",
+        "To hide the pump's design from rival experimenters",
+        "To prove mathematically that a vacuum exists"
+      ],
+      "answer": 0,
+      "explanation": "Virtual witnessing multiplied witnesses beyond the room. The pump was rare and hard to operate, so writing did the work of making results credible; nothing was proven mathematically.",
+      "terms": [
+        "virtual-witnessing",
+        "boyle"
+      ],
+      "pages": "audio"
+    },
+    {
+      "id": "w3-cbc-q2",
+      "type": "mcq",
+      "prompt": "Which objection did Hobbes raise against Boyle's experimental program?",
+      "choices": [
+        "Experiments were too expensive for the Crown to fund",
+        "Experiments contradicted scripture",
+        "Experiments yield only probable, contestable results, and a self-selected club breeds faction",
+        "Experiments ignored ancient authorities like Aristotle"
+      ],
+      "answer": 2,
+      "explanation": "Hobbes wanted certain, demonstrative knowledge like geometry and feared that the experimental community would generate disputes — a political danger after the Civil War. Scripture was not his central objection.",
+      "terms": [
+        "hobbes"
+      ],
+      "pages": "audio"
+    },
+    {
+      "id": "w3-cbc-q3",
+      "type": "mcq",
+      "prompt": "“Solutions to the problem of knowledge are solutions to the problem of social order” means that…",
+      "choices": [
+        "Scientists should be elected by the public",
+        "The state should control all scientific research",
+        "Knowledge is impossible without a monarchy",
+        "How a community decides what counts as knowledge also organizes social relations and authority"
+      ],
+      "answer": 3,
+      "explanation": "The claim links epistemology and politics: rules about who may testify and what may be disputed are also rules for peaceful coexistence. It is not a policy proposal.",
+      "terms": [
+        "knowledge-and-social-order"
+      ],
+      "pages": "audio"
+    },
+    {
+      "id": "w3-cbc-q4",
+      "type": "mcq",
+      "prompt": "What did Boyle's community treat as beyond dispute, and what as open to dispute?",
+      "choices": [
+        "Causes beyond dispute; facts open to dispute",
+        "Witnessed matters of fact beyond dispute; theories about causes open to dispute",
+        "Both facts and causes beyond dispute",
+        "Mathematical proofs beyond dispute; experiments open to dispute"
+      ],
+      "answer": 1,
+      "explanation": "Agreed matters of fact formed the secure foundation; hypotheses about causes could be debated civilly. Hobbes, by contrast, demanded causal demonstration.",
+      "terms": [
+        "matter-of-fact"
+      ],
+      "pages": "audio"
+    },
+    {
+      "id": "w3-cbc-q5",
+      "type": "mcq",
+      "prompt": "Why is Shapin and Schaffer's treatment of Hobbes an example of non-Whig history?",
+      "choices": [
+        "Because they show Hobbes was right about the vacuum",
+        "Because they ignore the losing side",
+        "Because they take the eventual “loser” seriously and explain both sides in the same terms",
+        "Because they judge the past by today's scientific standards"
+      ],
+      "answer": 2,
+      "explanation": "Whig history sorts the past into winners and losers by present standards. Explaining Boyle's success and Hobbes's failure symmetrically avoids that.",
+      "terms": [
+        "leviathan-and-the-air-pump",
+        "hobbes"
+      ],
+      "pages": "audio"
+    },
+    {
+      "id": "w3-cbc-q6",
+      "type": "mcq",
+      "prompt": "The Royal Society's motto *Nullius in verba* fits awkwardly with which historical reality?",
+      "choices": [
+        "The Society depended heavily on trusting the testimony of reputable gentlemen witnesses",
+        "The Society rejected all experiments",
+        "The Society was founded by Hobbes",
+        "The Society met only in secret"
+      ],
+      "answer": 0,
+      "explanation": "“Take nobody's word for it” sat alongside a practice in which the word of the right (gentlemanly) people was essential to establishing facts.",
+      "terms": [
+        "royal-society"
+      ],
+      "pages": "audio"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1651,
+      "date": "1651",
+      "event": "Hobbes publishes *Leviathan*",
+      "termId": "hobbes",
+      "pages": "audio"
+    },
+    {
+      "year": 1659,
+      "date": "1659",
+      "event": "Boyle and Hooke build the air-pump",
+      "termId": "air-pump",
+      "pages": "audio"
+    },
+    {
+      "year": 1660,
+      "date": "1660",
+      "event": "Boyle's *New Experiments Physico-Mechanical*; Restoration; Royal Society founded",
+      "termId": "royal-society",
+      "pages": "audio"
+    },
+    {
+      "year": 1661,
+      "date": "1661",
+      "event": "Hobbes attacks the experimental program in *Dialogus Physicus*",
+      "termId": "hobbes",
+      "pages": "audio"
+    },
+    {
+      "year": 1985,
+      "date": "1985",
+      "event": "Shapin & Schaffer publish *Leviathan and the Air-Pump*",
+      "termId": "leviathan-and-the-air-pump",
+      "pages": "audio"
+    }
+  ]
+}

@@ -1,0 +1,1930 @@
+{
+  "id": "w10-biagioli",
+  "week": 10,
+  "author": "Mario Biagioli",
+  "title": "Galileo as court philosopher",
+  "chapter": "Reading 4.1 in Ch. 4, “Crisis in Italy,” of *Science in Europe, 1500–1800: A Secondary Sources Reader* (excerpted from *Galileo, Courtier*, 1993: Prologue and ch. 6)",
+  "pages": "60–71",
+  "themes": [
+    "patronage-and-institutions",
+    "science-and-religion",
+    "authority-and-credibility",
+    "historiography"
+  ],
+  "guide": {
+    "oneLiner": "Biagioli argues that court patronage was integral to Galileo's science and to his identity as a “philosophical astronomer,” and that his 1633 trial followed the courtly script of “the fall of the favorite.”",
+    "thesis": "Biagioli argues that Galileo's role as a court client was integral to his science, not a backdrop: patronage culture shaped his discourse, motives and choices, and his Copernicanism and courtly self-fashioning “fed on each other.” The court legitimated his new identity as “new philosopher” or “philosophical astronomer,” but also constrained it, since a prince's need to protect his power and image could clash with a client's risky claims. Rome's non-dynastic papal court, run by elderly popes racing against time, made rapid rises and sudden falls normal; Galileo hurried to exploit the “marvelous conjuncture” of Urban VIII's election. Using Matteo Pellegrini's 1624 court treatise as a heuristic, Biagioli reads the 1633 trial as a “fall of the favorite”: a politically weakened Urban cast his intellectual favorite Galileo, and his secretary Ciampoli, as betrayers and sacrificed them with ritual sorrow to appear just and absolute. The trial was thus as much a clash of baroque court dynamics as of “Thomistic theology and modern cosmology.”",
+    "context": "The excerpt joins the Prologue and parts of chapter 6 of Mario Biagioli's *Galileo, Courtier: The Practice of Science in the Culture of Absolutism* (1993), reprinted in a sourcebook section titled “Crisis in Italy.” It is social and cultural history, reading Galileo's science through the codes of baroque court life. Paired with Dear for the Week 10 lectures on Galileo and his trial, it offers an alternative to purely intellectual or “science versus religion” accounts of the Galileo affair.",
+    "sections": [
+      {
+        "title": "Court culture and the legitimation of science",
+        "pages": "60–61",
+        "summary": "Biagioli introduces *Galileo, Courtier*: Galileo's role at the Medici court was integral to his science. Reconstructing courtly codes, he shows how Galileo fashioned the new identity of “philosophical astronomer” and built a courtly audience, while marking the limits of the approach and the tensions between client and prince that later shape his reading of the trial.",
+        "points": [
+          "Galileo spent most of his mature life at the Medici court as mathematician and philosopher of the grand duke of Tuscany; he became a courtier in 1610, aged forty-six (p. 60).",
+          "Not a biography or social history but a “microscopic” study of the daily practices and codes that framed his science (p. 60).",
+          "Astronomy and court career were closely intertwined; mechanics “did not fit the court environment particularly well” (p. 61).",
+          "Galileo was not only “a rational manipulator of the patronage machinery”: patronage informed his discourse, motivations and intellectual choices (p. 61).",
+          "His commitment to Copernicanism and his self-fashioning as court client “fed on each other” (p. 61).",
+          "Tension: the prince's interest in preserving his power and image could collide with Galileo's claims; this frames a reinterpretation of the 1633 trial (p. 61).",
+          "Legacy: Prince Leopold de' Medici's Accademia del Cimento (1657–1667), after Galileo's death in 1642 (p. 61)."
+        ]
+      },
+      {
+        "title": "Framing the trial: the Roman court and its patronage cycles",
+        "pages": "62–64",
+        "summary": "Biagioli proposes reading the trial through “the fall of the favorite,” admitting the documentary gaps. The papal court was uniquely unstable: no dynasty, elderly popes without heirs, and a sweeping redistribution of power at each election, which made Rome both a place of spectacular social mobility and of dangerous false steps.",
+        "points": [
+          "The events of 1633 were as much a clash of baroque court dynamics as of “Thomistic theology and modern cosmology” (p. 62).",
+          "Not “what really happened” but an alternative interpretive framework based on patronage dynamics (p. 62).",
+          "Popes needed no aristocratic birth: Maffeo Barberini, a “socially undistinguished subject of the Medici,” came to rule over his former ruler (p. 62).",
+          "Popes built a “vicarious progeny” through patronage; their careers were “a race against time” (p. 62).",
+          "October 1623: Galileo, about sixty, called Urban's election a “marvelous conjuncture” for legitimating Copernican astronomy (p. 63).",
+          "Rome was “carnevalesque”: mathematicians like Galileo could try to displace philosophers and theologians (p. 63).",
+          "Ciampoli (1624): the papal palace as a “Grand Hotel” one could be thrown out of at any time; new pontificates were awaited as safe moments to change patrons (p. 63).",
+          "Forcing Copernicanism to fit Urban's patronage cycle may have contributed to its failure (p. 64)."
+        ]
+      },
+      {
+        "title": "Pellegrini and “the fall of the favorite”",
+        "pages": "64–65",
+        "summary": "Matteo Pellegrini's 1624 court handbook, written by a Barberini client, analyzes the dangers of favor. Patronage bonds were described as love and kinship; the favorite's fall was a normal, useful mechanism for the prince, and it had to be sudden, absolute and staged as a sorrowful sacrifice to justice after a betrayal.",
+        "points": [
+          "*Che al savio è convenevole il corteggiare* (1624), dedicated to the pope's brother, Cardinal Antonio (p. 64).",
+          "Chapters on “The Instability of Favor,” envy, arrogance and “The Fall of the Favorite” (p. 64).",
+          "“There is not space for two on the throne of favor” (p. 64).",
+          "Routine falls gave lesser courtiers hope; uncertainty of favor was the prince's most powerful tool (p. 65).",
+          "Both a courtier's rise and his fall enhanced the prince's power: “seasonal rejuvenation” of the court (p. 65).",
+          "Falls were sudden and inexorable; whoever defended the victim shared his ruin (p. 65).",
+          "The prince staged a mixture of rage and sorrow, “sacrificing” the favorite to “justice” (p. 65)."
+        ]
+      },
+      {
+        "title": "The fall of Galileo: from the *Dialogue* to the sentence",
+        "pages": "65–67",
+        "summary": "Biagioli narrates the publication of the *Dialogue* and the trial, then argues the sentence is hard to interpret because several accusations, some likely pretexts, were made. Galileo was not Urban's political favorite but was his intellectual one, so the fall-of-the-favorite pattern can serve as a heuristic device.",
+        "points": [
+          "Late spring 1630: draft taken to Rome; Niccolò Riccardi, Master of the Sacred Palace, gave a provisional imprimatur but required changes (p. 65).",
+          "August 1630: Prince Cesi died and the Lincei collapsed; plague hindered shipping; the final review moved to the Florentine Inquisitor (p. 66).",
+          "February 1632: printed in Florence; April 1632: Ciampoli fell from Urban's grace (p. 66).",
+          "Summer 1632: book withdrawn and a special commission formed; then the Inquisition; trial April–June 1633 (p. 66).",
+          "Sentence: “vehemently suspected of heresy”; formal imprisonment and weekly penitential psalms for three years; house arrest at Arcetri until his death in 1642 (p. 66).",
+          "Charges: breaking publication agreements, insulting the pope through Simplicio, violating Bellarmine's 1616 injunction, presenting Copernicus absolutely (p. 66).",
+          "1624: six audiences with Urban and lavish gifts; Galileo was not Urban's political favorite but “certainly was his intellectual one” (p. 67).",
+          "Urban in 1632 was politically weakened and sensitive to charges of leniency toward heretics (p. 67)."
+        ]
+      },
+      {
+        "title": "Betrayal, absoluteness and the trial as ritual sacrifice",
+        "pages": "68–70",
+        "summary": "Urban acted like Pellegrini's prince: he raged at Galileo and Ciampoli for “fraudulently” breaking agreements while professing sorrow at sacrificing a friend to the faith. The Holy Office expected confession, not argument, and the sentence's focus on the 1616 injunction cleared Urban. The trial did not hurt Urban, and Galileo's place was soon filled.",
+        "points": [
+          "Niccolini reported Urban exploding “into great anger” at Galileo (p. 68).",
+          "Urban: Galileo “had been his friend,” but “one was dealing with the interest of the faith”; “Self-interest was turned into purity” (p. 68).",
+          "Ciampoli kept quiet like a “sacrificial lamb”; Niccolini urged Galileo to submit, not argue (p. 68).",
+          "Negotiations happened “under the table”; the trial was “no trial in the modern sense” but “a ritual sacrifice” (p. 69).",
+          "September 1632: told “the Holy Office is not in the habit of hearing defenses” (p. 69).",
+          "The sentence glossed over the publication frauds and stressed the dubious 1616 injunction; Bellarmine was no longer there to contradict (p. 69).",
+          "Cardinal Borgia, who had threatened to impeach the pope, sat among the ten Holy Office cardinals (pp. 69–70).",
+          "Spring 1634: the Jesuit Athanasius Kircher arrived as Rome's new scientific star; Urban was “a successful tyrant” (p. 70)."
+        ]
+      },
+      {
+        "title": "The structural constraints of court patronage",
+        "pages": "70–71",
+        "summary": "Galileo needed Rome more than other clients because the pope controlled the Scriptures he hoped to reinterpret, but courting a great patron required conspicuous controversy, while reinterpreting Scripture demanded tact. By 1632 his Roman allies were gone. Urban, a courtier-pope, wanted a virtuoso play of hypotheses; one-sided Copernicanism struck him as bad taste.",
+        "points": [
+          "The pope was the prince whose sacred texts Galileo sought to reinterpret, so Galileo could gain, and lose, more than other clients (p. 70).",
+          "Great patrons rewarded conspicuous and controversial clients; Urban's appreciation of the *Assayer* shows he shared these codes (p. 70).",
+          "1630: his disciple Cavalieri warned that time was running out (p. 70).",
+          "He had to compress a long legitimation into the cycles of princely patronage (p. 70).",
+          "Cesarini, Cesi and Cardinal Del Monte had died and Ciampoli had been expelled, leaving the Medici ambassador as his main ally (p. 71).",
+          "Urban was a “courtier-pope,” humanist and poet, not a Scholastic theologian; God's omnipotence suited both his theology and his courtly taste (p. 71)."
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "that Galileo's courtly role was integral to his science is something that has not attracted the attention of historians",
+        "page": "60",
+        "context": "Biagioli's opening statement of his thesis.",
+        "whyItMatters": "The one-line thesis: court life shaped the content and identity of Galileo's science, not just his income."
+      },
+      {
+        "quote": "his increasing commitment to Copernicanism and his self-fashioning as a successful court client fed on each other",
+        "page": "61",
+        "context": "Biagioli on the link between Galileo's science and his patronage career.",
+        "whyItMatters": "Use in an ID on patronage or Galileo to show a two-way relation between social strategy and scientific commitment."
+      },
+      {
+        "quote": "the events of 1633 were as much the result of a clash between the dynamics and tensions of baroque court society and culture as they were caused by a clash between Thomistic theology and modern cosmology",
+        "page": "62",
+        "context": "Biagioli summarizing his reinterpretation of the trial.",
+        "whyItMatters": "Key evidence against a pure science-versus-religion reading; note that he weighs court dynamics equally with theology rather than denying the theological dimension."
+      },
+      {
+        "quote": "Private gentlemen like Maffeo Barberini could become popes, and mathematicians like Galileo could try to displace philosophers and theologians.",
+        "page": "63",
+        "context": "Biagioli on Rome as a “carnevalesque” place of social mobility.",
+        "whyItMatters": "Links the papal court's structure to Galileo's bid for a new identity; pairs well with Dear on mathematicians versus philosophers."
+      },
+      {
+        "quote": "Galileo was not Urban's political favorite, but he certainly was his intellectual one",
+        "page": "67",
+        "context": "Biagioli qualifying his analogy between Galileo and a court favorite.",
+        "whyItMatters": "Shows the analogy is a heuristic, not a literal claim; cite it to apply the fall-of-the-favorite model carefully."
+      },
+      {
+        "quote": "Self-interest was turned into purity.",
+        "page": "68",
+        "context": "Biagioli on Urban presenting himself as sorrowfully sacrificing a friend to the faith.",
+        "whyItMatters": "Compact phrase for how the trial protected the pope's image as a just, absolute prince."
+      },
+      {
+        "quote": "Galileo's trial was no trial in the modern sense of the word; like most ‘falls of favorites’ it was something resembling a ritual sacrifice.",
+        "page": "69",
+        "context": "Biagioli on why Galileo's defence was pointless.",
+        "whyItMatters": "Use to argue that the outcome followed the logic of court power rather than a weighing of evidence."
+      },
+      {
+        "quote": "he had to compress a delicate and probably lengthy process of social and cognitive legitimation to fit the cycles of the only process of legitimation he had access to: princely patronage",
+        "page": "70",
+        "context": "Biagioli on why Galileo pushed Copernicanism so hard under Urban.",
+        "whyItMatters": "Explains Galileo's haste structurally, not as mere arrogance; strong evidence for essays on patronage and science."
+      }
+    ],
+    "beforeYouRead": [
+      "What could a princely patron offer a mathematician that a university could not?",
+      "How might the way a pope came to power affect the careers of the people around him?",
+      "Can a trial be about something other than the charges written in its sentence?",
+      "Was Galileo's trial mainly a conflict between science and religion?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What does Biagioli mean by saying Galileo's courtly role was “integral to his science”?",
+        "a": "Patronage culture shaped not only his funding but his discourse, motivations and intellectual choices; his Copernicanism and his self-fashioning as a court client “fed on each other,” and the court legitimated his new identity as a philosophical astronomer.",
+        "pages": "60–61"
+      },
+      {
+        "q": "Why was the Roman court unusually unstable?",
+        "a": "Popes were elected, usually old, with no dynasty or heirs; each election brought new nephews and clients to power, so patronage cycles were short, competitive and fragile, and no one was safe from falling.",
+        "pages": "62–64"
+      },
+      {
+        "q": "What was the “marvelous conjuncture,” and how might it have backfired?",
+        "a": "Galileo's phrase (October 1623 letter to Cesi) for Urban VIII's election, which he saw as his last chance to legitimate Copernican astronomy. Forcing his program into one pope's patronage cycle may have contributed to its failure.",
+        "pages": "63–64"
+      },
+      {
+        "q": "According to Pellegrini, why and how did favorites fall?",
+        "a": "Routinely: uncertainty of favor kept courtiers hopeful and controllable, and a fall displayed the prince's power. It had to be sudden and absolute, with the prince claiming betrayal and sacrificing the favorite to “justice” with rage and sorrow.",
+        "pages": "64–65"
+      },
+      {
+        "q": "What were the accusations against Galileo and the sentence?",
+        "a": "Breaking publication agreements; insulting the pope by having Simplicio voice God's omnipotence; violating Bellarmine's 1616 injunction; presenting Copernicus absolutely. He was found “vehemently suspected of heresy,” sentenced to formal imprisonment and weekly penitential psalms, and kept under house arrest at Arcetri until 1642.",
+        "pages": "66"
+      },
+      {
+        "q": "How does Biagioli explain why Galileo's attempts to defend himself failed?",
+        "a": "As with a falling favorite, the prince's power required an absolute fall: the Holy Office expected confession, not argument, negotiated only off the record, and said it was “not in the habit of hearing defenses.”",
+        "pages": "68–69"
+      },
+      {
+        "q": "How did the trial serve Urban VIII?",
+        "a": "It cast him as a just prince sacrificing a friend for the faith, let him and his collaborators “come out clean,” helped answer insinuations of weakness toward heretics, and cost him little: Kircher soon filled Galileo's place.",
+        "pages": "69–70"
+      },
+      {
+        "q": "Why did Urban want Galileo to stress God's omnipotence, according to Biagioli?",
+        "a": "As a courtier-pope, Urban saw it as a way to leave Scripture alone while allowing brilliant hypothetical “gems,” and as a matter of courtly taste. Galileo's one-sided Copernicanism was therefore bad taste as well as dangerous.",
+        "pages": "71"
+      }
+    ],
+    "bigPicture": [
+      "Pairs with Dear: Dear explains why a mathematician wanted to be called a philosopher; Biagioli shows how court patronage made that new identity possible, and dangerous.",
+      "Challenges the “conflict thesis” of science and religion: the trial was as much about court dynamics, honor and politics as about theology versus cosmology.",
+      "A model of contextual (external) history of science: social institutions and codes shape scientific identities, claims and careers.",
+      "Extends the patronage-and-institutions theme: court mathematicians (Tycho, Kepler), academies such as the Lincei and the later Accademia del Cimento, and the Jesuits as Rome's new scientific stars."
+    ],
+    "examAngles": [
+      "Likely IDs: patronage, fall of the favorite, Urban VIII, marvelous conjuncture, Ciampoli, injunction of 1616, trial of Galileo.",
+      "Essay on science and religion: use Biagioli to argue that the Galileo affair was not a simple conflict between science and the Church.",
+      "Essay on causes of the Scientific Revolution: use patronage as a case where social context shaped scientific identity and content.",
+      "Historiography angle: Biagioli uses a court manual (Pellegrini) as a heuristic where trial records are thin, and offers “a possible alternative interpretive framework,” not certainty."
+    ]
+  },
+  "terms": [
+    {
+      "id": "galileo",
+      "term": "Galileo Galilei",
+      "aka": [
+        "Galileo"
+      ],
+      "category": "person",
+      "when": "1564–1642",
+      "year": 1564,
+      "importance": 3,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility",
+        "science-and-religion"
+      ],
+      "identification": "Galileo Galilei (1564–1642) became a courtier in 1610, at forty-six, as mathematician and philosopher to the grand duke of Tuscany at the Medici court. Biagioli argues that court patronage shaped his science, his new identity as a “philosophical astronomer,” and even his 1633 trial.",
+      "significance": [
+        {
+          "x": "Galileo's career as a court client rather than as a university professor",
+          "y": "his commitment to Copernicanism and his self-fashioning as a successful courtier “fed on each other”",
+          "z": "it shows social context shaping the content and direction of his science, not merely funding it",
+          "pages": "61"
+        },
+        {
+          "x": "Galileo's reaction to the election of Urban VIII in 1623",
+          "y": "he treated it as a “marvelous conjuncture” and a last chance, accelerating his push for Copernicanism to fit one pope's patronage cycle",
+          "z": "forcing his program into that cycle may have helped cause its failure and his trial",
+          "pages": "63–64"
+        },
+        {
+          "x": "Galileo's relationship with Urban VIII",
+          "y": "he was not the pope's political favorite but “certainly was his intellectual one,” so his downfall followed the courtly script of the fallen favorite",
+          "z": "it suggests the trial was driven as much by court dynamics as by theology versus cosmology",
+          "pages": "67"
+        }
+      ],
+      "keyFacts": [
+        "Became a courtier in 1610, aged forty-six (p. 60).",
+        "Mathematician and philosopher of the grand duke of Tuscany (p. 60).",
+        "His astronomy fit court culture closely; his mechanics did not (p. 61).",
+        "October 1623 letter to Prince Cesi on the “marvelous conjuncture” (p. 63).",
+        "1624: six audiences with Urban VIII in Rome, with gifts and a promised pension (p. 67).",
+        "Condemned in 1633; house arrest at Arcetri until his death in 1642 (p. 66).",
+        "Lasting influence: Leopold de' Medici's Accademia del Cimento, 1657–1667 (p. 61)."
+      ],
+      "keywords": [
+        [
+          "courtier",
+          "court"
+        ],
+        [
+          "medici",
+          "grand duke",
+          "tuscany"
+        ],
+        [
+          "1610"
+        ],
+        [
+          "patronage",
+          "patron",
+          "client"
+        ],
+        [
+          "philosophical astronomer",
+          "new philosopher"
+        ],
+        [
+          "urban viii",
+          "barberini"
+        ],
+        [
+          "self-fashioning",
+          "identity"
+        ]
+      ],
+      "related": [
+        "patronage",
+        "philosophical-astronomer",
+        "urban-viii",
+        "fall-of-the-favorite",
+        "trial-of-galileo",
+        "medici-court"
+      ],
+      "pitfalls": [
+        "Biagioli does not claim court culture explains everything: Galileo became a courtier only in 1610, and his mechanics “did not fit the court environment particularly well” (pp. 60–61)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "60–71"
+        }
+      ]
+    },
+    {
+      "id": "patronage",
+      "term": "Patronage",
+      "aka": [
+        "court patronage",
+        "patron–client relations",
+        "patronage culture"
+      ],
+      "category": "concept",
+      "when": "early 17th-century Italian courts",
+      "year": 1610,
+      "importance": 3,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility"
+      ],
+      "identification": "Patronage was the system of personal, hierarchical bonds between princely patrons and their clients that structured careers and status in early modern Italy. Biagioli argues it was not just Galileo's source of support but a culture that shaped his discourse, motives, intellectual choices and the legitimation of his new science.",
+      "significance": [
+        {
+          "x": "Biagioli's claim that Galileo was not only “a rational manipulator of the patronage machinery”",
+          "y": "patronage culture informed Galileo's discourse, motivations and intellectual choices, not just his finances",
+          "z": "it challenges histories that treat social setting as external to the content of science",
+          "pages": "61"
+        },
+        {
+          "x": "the codes of patronage at the papal court",
+          "y": "great patrons rewarded conspicuous, controversial clients, so Galileo could not proceed discreetly even though reinterpreting Scripture demanded tact",
+          "z": "it shows how the codes that made Galileo a star also set him up to fall",
+          "pages": "70–71"
+        },
+        {
+          "x": "how clients changed patrons in early 17th-century Italy",
+          "y": "patronage ties were cast as exclusive personal bonds, so dropping a patron was insulting and dangerous, and clients welcomed new pontificates as safe moments to switch",
+          "z": "it shows careers in learning followed the rhythms of court politics",
+          "pages": "63"
+        }
+      ],
+      "keyFacts": [
+        "Exclusive patronage relationships were represented as personal bonds (p. 63).",
+        "Dropping a patron could be insulting and very dangerous for the client (p. 63).",
+        "New pontificates brought “patronage quakes,” relatively safe occasions to change allegiances (p. 63).",
+        "Top patronage ties were described as love and kinship with the prince (p. 64).",
+        "Great patrons sought and rewarded conspicuous, controversial clients (p. 70).",
+        "Princely patronage was “the only process of legitimation” Galileo had access to (p. 70)."
+      ],
+      "keywords": [
+        [
+          "patron",
+          "patrons",
+          "patronage"
+        ],
+        [
+          "client",
+          "clients"
+        ],
+        [
+          "court",
+          "courtly"
+        ],
+        [
+          "legitimation",
+          "legitimize"
+        ],
+        [
+          "favor"
+        ],
+        [
+          "conspicuous",
+          "controversial"
+        ]
+      ],
+      "related": [
+        "medici-court",
+        "roman-court",
+        "fall-of-the-favorite",
+        "philosophical-astronomer",
+        "urban-viii"
+      ],
+      "pitfalls": [
+        "Patronage was not a neutral source of money: Biagioli stresses its constraints, since the prince's need to protect his power and image could clash with the client's claims (p. 61)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "60–64, 70–71"
+        }
+      ]
+    },
+    {
+      "id": "philosophical-astronomer",
+      "term": "Philosophical astronomer (“new philosopher”)",
+      "aka": [
+        "new philosopher",
+        "philosopher and mathematician",
+        "court philosopher"
+      ],
+      "category": "concept",
+      "when": "from 1610",
+      "year": 1610,
+      "importance": 3,
+      "themes": [
+        "authority-and-credibility",
+        "patronage-and-institutions",
+        "mathematics-and-nature"
+      ],
+      "identification": "The “new philosopher” or “philosophical astronomer” was the new socioprofessional identity Galileo fashioned at court from 1610: a mathematician claiming the authority of a philosopher. Biagioli argues this identity was articulated and legitimated through court culture and patronage.",
+      "significance": [
+        {
+          "x": "the court as the place where Galileo's new identity was legitimated",
+          "y": "the court both made that legitimation possible and constrained it, because the prince's concern for his power and image could collide with Galileo's claims",
+          "z": "it shows a new scientific identity depending on, and limited by, a patron's power",
+          "pages": "60–61"
+        },
+        {
+          "x": "Rome's “carnevalesque” social mobility",
+          "y": "the papal court was where unlikely identities could be legitimated, so that “mathematicians like Galileo could try to displace philosophers and theologians”",
+          "z": "it explains why the Roman court became Galileo's most important theatre for legitimating Copernicanism",
+          "pages": "61, 63"
+        }
+      ],
+      "keyFacts": [
+        "Also called the “new philosopher” (p. 60).",
+        "A new socioprofessional identity articulated at court (p. 60).",
+        "Galileo became a courtier in 1610 (p. 60).",
+        "The court made its legitimation possible but also constrained it (p. 61).",
+        "The Roman court became his “most important theater of operation” (p. 61).",
+        "The pope's sacred texts were what Galileo needed to reinterpret to legitimate his new identity and Copernicanism (p. 70)."
+      ],
+      "keywords": [
+        [
+          "philosophical astronomer"
+        ],
+        [
+          "new philosopher"
+        ],
+        [
+          "socioprofessional identity",
+          "identity"
+        ],
+        [
+          "legitimation",
+          "legitimate"
+        ],
+        [
+          "court"
+        ],
+        [
+          "mathematician",
+          "philosopher"
+        ]
+      ],
+      "related": [
+        "galileo",
+        "patronage",
+        "medici-court",
+        "roman-court"
+      ],
+      "pitfalls": [
+        "Biagioli's focus is how the identity was legitimated socially, through court codes, rather than the disciplinary arguments Dear stresses; use both together."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "60–61, 63, 70"
+        }
+      ]
+    },
+    {
+      "id": "medici-court",
+      "term": "Medici court (Florence)",
+      "aka": [
+        "Florentine court",
+        "Tuscan court",
+        "grand duke of Tuscany"
+      ],
+      "category": "institution",
+      "when": "Galileo's service 1610–1642",
+      "year": 1610,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions"
+      ],
+      "identification": "The Medici court in Florence, seat of the grand dukes of Tuscany, employed Galileo from 1610 as its mathematician and philosopher. Biagioli treats it as the setting where Galileo fashioned his new identity; Medici connections and ambassadors later supported him during the *Dialogue* affair.",
+      "significance": [
+        {
+          "x": "the Medici's position during the *Dialogue* affair",
+          "y": "by 1632 Galileo's Roman network had collapsed, leaving the Medici ambassador as his main ally, and even the grand duke could not obtain a hearing for him",
+          "z": "it shows that a title from one prince offered little protection at the court of a more powerful one",
+          "pages": "69, 71"
+        },
+        {
+          "x": "Biagioli's division of Galileo's courtly career between Florence and Rome",
+          "y": "Florence gave Galileo his new identity, but legitimating Copernicanism required the papal court, which became “his most important theater of operation”",
+          "z": "it shows different courts offering different resources and risks to the same client",
+          "pages": "61"
+        }
+      ],
+      "keyFacts": [
+        "Galileo spent most of his mature life there as mathematician and philosopher of the grand duke (p. 60).",
+        "He joined in 1610, aged forty-six (p. 60).",
+        "Urban VIII had been “a socially undistinguished subject of the Medici” (p. 62).",
+        "Medici connections moved the *Dialogue*'s final review to the Florentine Inquisitor (p. 66).",
+        "Tuscan ambassador Niccolini urged Galileo to submit rather than argue (p. 68).",
+        "September 1632: the grand duke's wish that Galileo be heard was rebuffed (p. 69).",
+        "Prince Leopold de' Medici convened the Accademia del Cimento, 1657–1667 (p. 61)."
+      ],
+      "keywords": [
+        [
+          "medici"
+        ],
+        [
+          "florence",
+          "florentine"
+        ],
+        [
+          "tuscany",
+          "grand duke"
+        ],
+        [
+          "1610"
+        ],
+        [
+          "niccolini",
+          "ambassador"
+        ],
+        [
+          "mathematician and philosopher"
+        ]
+      ],
+      "related": [
+        "patronage",
+        "galileo",
+        "roman-court",
+        "philosophical-astronomer",
+        "trial-of-galileo"
+      ],
+      "pitfalls": [
+        "Don't assume Medici patronage could shield Galileo in Rome: by 1632 the Medici ambassador was nearly his only ally, and the grand duke's plea for a hearing was refused (pp. 69, 71)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "60–62, 66–71"
+        }
+      ]
+    },
+    {
+      "id": "roman-court",
+      "term": "The Roman (papal) court",
+      "aka": [
+        "papal court",
+        "Roman patronage",
+        "papal prince"
+      ],
+      "category": "institution",
+      "when": "early 17th century (Paul V, Urban VIII)",
+      "year": 1623,
+      "importance": 3,
+      "themes": [
+        "patronage-and-institutions",
+        "science-and-religion"
+      ],
+      "identification": "The Roman court was the court of the pope as prince. Biagioli describes it as uniquely unstable: popes were elected, usually old, without dynasties or heirs, so each new pontificate brought a sweeping redistribution of power and intense, fast-moving competition for patronage.",
+      "significance": [
+        {
+          "x": "the non-dynastic structure of papal power",
+          "y": "elderly popes without heirs raced to build a “vicarious progeny” through patronage, making Rome a place of “exceptional social acceleration”",
+          "z": "it explains why Rome both enabled unlikely identities like Galileo's and made false steps there uniquely dangerous",
+          "pages": "62–64"
+        },
+        {
+          "x": "the election of Maffeo Barberini, a “socially undistinguished subject of the Medici,” as Urban VIII",
+          "y": "a former subject could rule “with great pleasure” over his former ruler, and mathematicians could try to displace philosophers and theologians",
+          "z": "it shows that a deeply conservative institution was, paradoxically, a place where novelty and social mobility were normal",
+          "pages": "62–64"
+        }
+      ],
+      "keyFacts": [
+        "Rome was not the seat of a dynasty; popes needed no aristocratic birth (p. 62).",
+        "Each new pope brought nephews and close clients to power (p. 62).",
+        "Popes built a “vicarious progeny” through patronage; careers were “a race against time” (p. 62).",
+        "“Nobody is well enough supported and connected to be sure of not falling” (p. 62).",
+        "Ciampoli (1624) called the papal palace a “Grand Hotel” one could be ejected from at any pontificate (p. 63).",
+        "1609: Venetian ambassador Contarini reported courtiers worried that Paul V “may live long” (pp. 63–64).",
+        "Rome was a conservative institution where change and novelty were nonetheless the norm (p. 64)."
+      ],
+      "keywords": [
+        [
+          "rome",
+          "roman"
+        ],
+        [
+          "papal court",
+          "pope",
+          "pontificate"
+        ],
+        [
+          "dynasty",
+          "no dynasty"
+        ],
+        [
+          "nephews",
+          "clients"
+        ],
+        [
+          "unstable",
+          "instability",
+          "fragile"
+        ],
+        [
+          "carnevalesque",
+          "social acceleration"
+        ]
+      ],
+      "related": [
+        "urban-viii",
+        "patronage",
+        "marvelous-conjuncture",
+        "ciampoli",
+        "fall-of-the-favorite"
+      ],
+      "pitfalls": [
+        "Biagioli does not treat Rome as simply repressive: its very instability made it the most open court for new identities, and also the most dangerous (pp. 63–64)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "61–64"
+        }
+      ]
+    },
+    {
+      "id": "marvelous-conjuncture",
+      "term": "“Marvelous conjuncture”",
+      "aka": [
+        "marvellous conjuncture",
+        "conjuncture of 1623"
+      ],
+      "category": "concept",
+      "when": "October 1623",
+      "year": 1623,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "science-and-religion"
+      ],
+      "identification": "The “marvelous conjuncture” was Galileo's phrase, in an October 1623 letter to Prince Cesi, for Maffeo Barberini's election as Urban VIII. Then about sixty, Galileo saw it as his last chance for changes “within the republic of letters,” meaning the legitimation of Copernican astronomy.",
+      "significance": [
+        {
+          "x": "Galileo's sense that Urban's election was his last opportunity",
+          "y": "he compressed a slow process of social and cognitive legitimation into the short cycle of a single pope's patronage",
+          "z": "it suggests his haste, forced by patronage timing rather than mere stubbornness, helped bring about his downfall",
+          "pages": "63–64, 70"
+        },
+        {
+          "x": "the contrast between the situation in 1623 and in 1632",
+          "y": "the allies behind the conjuncture (Cesarini, Cesi, Cardinal Del Monte, Ciampoli) were dead or expelled by the time the *Dialogue* appeared",
+          "z": "it shows a client's fortunes depended on fleeting alignments of patrons, not only on the merits of his arguments",
+          "pages": "71"
+        }
+      ],
+      "keyFacts": [
+        "Written in October 1623, right after Barberini's election (p. 63).",
+        "Addressed to Prince Cesi (p. 63).",
+        "Galileo was then about sixty years old (p. 63).",
+        "“If these changes do not materialize in this marvelous conjuncture, then they will never come about” (p. 63).",
+        "The changes meant the legitimation of Copernican astronomy (p. 63).",
+        "1630: his disciple Cavalieri said time was running out (p. 70).",
+        "The *Assayer* fit a major conjuncture; the *Dialogue* did not (p. 71)."
+      ],
+      "keywords": [
+        [
+          "marvelous conjuncture",
+          "marvellous conjuncture",
+          "conjuncture"
+        ],
+        [
+          "1623"
+        ],
+        [
+          "cesi"
+        ],
+        [
+          "urban viii",
+          "barberini",
+          "election"
+        ],
+        [
+          "republic of letters"
+        ],
+        [
+          "copernican",
+          "copernicanism"
+        ],
+        [
+          "last chance",
+          "time running out"
+        ]
+      ],
+      "related": [
+        "urban-viii",
+        "roman-court",
+        "patronage",
+        "assayer",
+        "galileo"
+      ],
+      "pitfalls": [
+        "The phrase refers to a patronage opportunity (a new pope), not to any astronomical event."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "63–64, 70–71"
+        }
+      ]
+    },
+    {
+      "id": "urban-viii",
+      "term": "Urban VIII (Maffeo Barberini)",
+      "aka": [
+        "Maffeo Barberini",
+        "Pope Urban VIII"
+      ],
+      "category": "person",
+      "when": "elected pope 1623",
+      "year": 1623,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions"
+      ],
+      "identification": "Urban VIII (Maffeo Barberini), elected pope in 1623, was Italy's “most important prince and Maecenas” and a long-time admirer of Galileo, whom he honored with six audiences in 1624. In 1632 he had the *Dialogue* withdrawn and referred Galileo to the Inquisition, leading to his 1633 condemnation.",
+      "significance": [
+        {
+          "x": "Urban's cultural identity as “a sophisticated courtier, humanist, and poet, not a Scholastic theologian”",
+          "y": "his wish that Galileo stress God's omnipotence was partly courtly taste: he expected a virtuoso play of hypotheses, so one-sided Copernicanism also read as bad taste",
+          "z": "it shows the conflict involved aesthetics and court culture, not doctrine alone",
+          "pages": "71"
+        },
+        {
+          "x": "Urban's alternating rage and sorrow over his former friend Galileo",
+          "y": "he followed Pellegrini's script of the betrayed prince who sacrifices a favorite to a higher ideal: “Self-interest was turned into purity”",
+          "z": "it shows the trial reinforced the image of the pope as an absolute, just prince",
+          "pages": "68–69"
+        },
+        {
+          "x": "the political crisis Urban faced in 1632",
+          "y": "weakened and open to charges of leniency toward heretics, he needed to look firm, and condemning Galileo helped exonerate him from possible scandal",
+          "z": "it shows politics, not only theology, shaping the timing and severity of the trial",
+          "pages": "67–69"
+        }
+      ],
+      "keyFacts": [
+        "Formerly “a socially undistinguished subject of the Medici” (p. 62).",
+        "Elected 1623; Galileo called it a “marvelous conjuncture” (p. 63).",
+        "1624: gave Galileo six audiences, a painting, indulgences, medals, an agnus dei, a promised pension and a letter of praise (p. 67).",
+        "His brother Cardinal Antonio was the dedicatee of Pellegrini's court treatise (p. 64).",
+        "His secretary Ciampoli fell from grace in April 1632 (p. 66).",
+        "Cardinal Borgia, who had threatened to impeach him, sat on the Holy Office (pp. 69–70).",
+        "Biagioli: “a successful tyrant” (p. 70)."
+      ],
+      "keywords": [
+        [
+          "urban viii",
+          "urban"
+        ],
+        [
+          "barberini",
+          "maffeo"
+        ],
+        [
+          "1623"
+        ],
+        [
+          "maecenas",
+          "patron"
+        ],
+        [
+          "omnipotence"
+        ],
+        [
+          "betrayal",
+          "betrayed"
+        ],
+        [
+          "intellectual favorite",
+          "favorite"
+        ]
+      ],
+      "related": [
+        "galileo",
+        "ciampoli",
+        "fall-of-the-favorite",
+        "gods-omnipotence",
+        "trial-of-galileo",
+        "roman-court",
+        "marvelous-conjuncture"
+      ],
+      "pitfalls": [
+        "Biagioli does not portray Urban as a narrow Scholastic theologian or as Galileo's enemy from the start; he was Galileo's admirer and intellectual patron (pp. 67, 71)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "62–71"
+        }
+      ]
+    },
+    {
+      "id": "ciampoli",
+      "term": "Giovanni Ciampoli",
+      "aka": [
+        "Ciampoli"
+      ],
+      "category": "person",
+      "when": "papal secretary in the 1620s; fell from favor April 1632",
+      "year": 1632,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions"
+      ],
+      "identification": "Giovanni Ciampoli was Urban VIII's secretary and Galileo's ally at the papal court, involved in the licensing of the *Dialogue*. He fell from Urban's grace in April 1632 and left Rome that October; Urban later blamed him and Galileo for “fraudulently” breaking the publication agreements.",
+      "significance": [
+        {
+          "x": "Ciampoli's response to his own fall",
+          "y": "he kept quiet and let himself be used as a “sacrificial lamb” while waiting for a new prince, the courtly-correct strategy Galileo did not follow",
+          "z": "it shows that, by court logic, protesting one's innocence only worsened a fall",
+          "pages": "68"
+        },
+        {
+          "x": "Ciampoli's 1624 description of the papal palace as a “Grand Hotel”",
+          "y": "even the pope's own secretary saw his position as powerful yet precarious, liable to end in a hut outside Rome at any new pontificate",
+          "z": "it shows how structurally unstable Roman patronage was for everyone, not just Galileo",
+          "pages": "63"
+        }
+      ],
+      "keyFacts": [
+        "Urban VIII's secretary (p. 63).",
+        "1624 letter to Strozzi calling the Pontifical Palace a “Grand Hotel” (p. 63).",
+        "Was to handle the *Dialogue*'s very last changes in Rome (p. 66).",
+        "Fell from Urban's grace in April 1632, before the *Dialogue* reached Rome; left the city in October (p. 66).",
+        "His fall “still remains largely unexplained” (p. 67).",
+        "Used by Urban as a scapegoat during the Galileo affair (p. 68).",
+        "Spoke of the “crazy conjunctures and retrogressions” of Rome's wheel of fortune (p. 70)."
+      ],
+      "keywords": [
+        [
+          "ciampoli"
+        ],
+        [
+          "secretary"
+        ],
+        [
+          "1632",
+          "fell from grace"
+        ],
+        [
+          "scapegoat"
+        ],
+        [
+          "sacrificial lamb",
+          "kept quiet"
+        ],
+        [
+          "grand hotel"
+        ]
+      ],
+      "related": [
+        "urban-viii",
+        "fall-of-the-favorite",
+        "roman-court",
+        "dialogue-two-chief-world-systems",
+        "trial-of-galileo"
+      ],
+      "pitfalls": [
+        "Biagioli finds no direct link between Ciampoli's fall and Galileo's trial beyond the shared political crisis; Urban used Ciampoli as a scapegoat afterwards (p. 68)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "63, 66–70"
+        }
+      ]
+    },
+    {
+      "id": "fall-of-the-favorite",
+      "term": "The fall of the favorite",
+      "aka": [
+        "fall of the courtier",
+        "fall of the favourite"
+      ],
+      "category": "concept",
+      "when": "early 17th-century court culture (Pellegrini, 1624)",
+      "year": 1624,
+      "importance": 3,
+      "themes": [
+        "patronage-and-institutions",
+        "science-and-religion",
+        "historiography"
+      ],
+      "identification": "The “fall of the favorite” was a routine courtly event, analyzed in contemporary court treatises such as Matteo Pellegrini's (1624), in which a prince suddenly and absolutely dropped a close favorite, claiming betrayal. Biagioli uses it as a heuristic device to reinterpret Galileo's 1633 trial.",
+      "significance": [
+        {
+          "x": "why princes let their favorites fall",
+          "y": "the fall was a normal mechanism, not an accident: it gave lesser courtiers hope and displayed the prince's power, so both a favorite's rise and his ruin served the prince",
+          "z": "it reframes Galileo's condemnation as a structural feature of court power, not only a doctrinal verdict",
+          "pages": "64–65"
+        },
+        {
+          "x": "the requirement that a favorite's fall be sudden and absolute",
+          "y": "no one could defend the victim without sharing his ruin, so Galileo's attempts to argue his case were pointless and even harmful",
+          "z": "it explains why the Holy Office expected confession rather than argument and negotiated only “under the table”",
+          "pages": "65, 68–69"
+        },
+        {
+          "x": "Biagioli's own qualification of the analogy with Galileo",
+          "y": "he uses it as a heuristic device, not a strict analogy, since Galileo was Urban's intellectual rather than political favorite and not a local courtier",
+          "z": "it uncovers patronage-laden aspects of the trial that purely theological or cosmological accounts have overlooked",
+          "pages": "67"
+        }
+      ],
+      "keyFacts": [
+        "Analyzed in Matteo Pellegrini's 1624 court handbook (p. 64).",
+        "Chapters include “The Instability of Favor” and “The Fall of the Favorite” (p. 64).",
+        "The uncertainty of favor was the prince's most powerful tool of control (p. 65).",
+        "A “seasonal rejuvenation” of the court and “cleansing” of the prince's power image (p. 65).",
+        "The prince represented himself as “sacrificing” the favorite to “justice,” amid ritual rage and sorrow (p. 65).",
+        "Two dimensions applied to Galileo: the trope of betrayal, and the fall as “absolute” (p. 67)."
+      ],
+      "keywords": [
+        [
+          "fall of the favorite",
+          "fall of the courtier",
+          "favorite"
+        ],
+        [
+          "pellegrini"
+        ],
+        [
+          "betrayal",
+          "betrayed"
+        ],
+        [
+          "absolute",
+          "sudden"
+        ],
+        [
+          "sacrifice",
+          "scapegoat"
+        ],
+        [
+          "heuristic"
+        ]
+      ],
+      "related": [
+        "matteo-pellegrini",
+        "urban-viii",
+        "ciampoli",
+        "trial-of-galileo",
+        "patronage"
+      ],
+      "pitfalls": [
+        "Biagioli does not claim Galileo was literally Urban's favorite: there were no official favorites in Rome, and Galileo was not a local courtier (p. 67)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "62, 64–69"
+        }
+      ]
+    },
+    {
+      "id": "matteo-pellegrini",
+      "term": "Matteo Pellegrini",
+      "aka": [
+        "Pellegrini",
+        "Che al savio è convenevole il corteggiare"
+      ],
+      "category": "person",
+      "when": "treatise published 1624",
+      "year": 1624,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "historiography"
+      ],
+      "identification": "Matteo Pellegrini, a well-connected Barberini client in the entourage of Cardinal Antonio Barberini (the pope's brother), published *Che al savio è convenevole il corteggiare* (1624), a handbook for literati seeking court careers that analyzed the instability of favor and the fall of the favorite.",
+      "significance": [
+        {
+          "x": "Pellegrini's language of love and flirtation for court patronage",
+          "y": "the closest patronage bonds were imagined as exclusive love or kinship: “there is not space for two on the throne of favor”",
+          "z": "it explains why Urban's break with his intellectual favorite took the emotional form of betrayal, rage and sorrow",
+          "pages": "64–65, 68"
+        },
+        {
+          "x": "Biagioli's use of a 1624 court handbook as evidence",
+          "y": "an insider's manual, dedicated to the pope's own brother, can illuminate a trial whose Holy Office deliberations are poorly documented",
+          "z": "it shows how historians can use cultural norms to frame events when direct records are missing",
+          "pages": "62, 64"
+        }
+      ],
+      "keyFacts": [
+        "Client of the Barberini and member of Cardinal Antonio's entourage (p. 64).",
+        "Treatise published 1624, dedicated to the pope's brother, Cardinal Antonio (p. 64).",
+        "A handbook for literati seeking a career at court (p. 64).",
+        "Chapters on the instability of favor, the favorite's arrogance, envy, and the fall of the favorite (p. 64).",
+        "“Two lovers cannot enjoy the pleasures of the loved one at the same time” (p. 64).",
+        "“From the summit of favor one does not descend through the same steps which lead to the top” (p. 65).",
+        "Stressed the naivety of a falling courtier who argues his innocence (p. 68)."
+      ],
+      "keywords": [
+        [
+          "pellegrini"
+        ],
+        [
+          "1624"
+        ],
+        [
+          "che al savio",
+          "corteggiare"
+        ],
+        [
+          "court treatise",
+          "handbook"
+        ],
+        [
+          "cardinal antonio",
+          "barberini"
+        ],
+        [
+          "throne of favor",
+          "lovers"
+        ]
+      ],
+      "related": [
+        "fall-of-the-favorite",
+        "urban-viii",
+        "patronage"
+      ],
+      "pitfalls": [
+        "Pellegrini wrote about court life generally; he did not write about Galileo. Biagioli applies his analysis to the trial."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "64–65, 67–68"
+        }
+      ]
+    },
+    {
+      "id": "trial-of-galileo",
+      "term": "Trial of Galileo (1633)",
+      "aka": [
+        "Galileo affair",
+        "condemnation of Galileo"
+      ],
+      "category": "event",
+      "when": "1633 (proceedings 1632–33)",
+      "year": 1633,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions",
+        "historiography"
+      ],
+      "identification": "After Urban VIII withdrew the *Dialogue* in 1632 and referred Galileo to the Inquisition, Galileo was tried in Rome (April–June 1633) and found “vehemently suspected of heresy” for holding Copernican views. He was sentenced to formal imprisonment and penitential psalms, and kept under house arrest at Arcetri until 1642.",
+      "significance": [
+        {
+          "x": "the trial through the lens of baroque court culture",
+          "y": "the events of 1633 were as much a clash of court dynamics and tensions as a clash between “Thomistic theology and modern cosmology”",
+          "z": "it challenges the classic science-versus-religion reading of the Galileo affair",
+          "pages": "61–62"
+        },
+        {
+          "x": "the procedures of the Holy Office during the trial",
+          "y": "it expected confession rather than argument, negotiated only off the record, and refused to hear defences: “no trial in the modern sense” but “a ritual sacrifice”",
+          "z": "it shows the outcome followed the logic of absolute princely power rather than a weighing of evidence",
+          "pages": "68–69"
+        },
+        {
+          "x": "the way the final sentence was framed",
+          "y": "it glossed over the publication frauds and made Galileo solely responsible via the dubious 1616 injunction, so Urban and his collaborators came out clean",
+          "z": "it shows the legal case was shaped to protect the pope's image of absolute justice",
+          "pages": "69"
+        }
+      ],
+      "keyFacts": [
+        "Summer 1632: the pope had the *Dialogue* withdrawn and set up a special commission (p. 66).",
+        "Early fall 1632: the case went to the Inquisition (p. 66).",
+        "February 1633: Galileo arrived in Rome; proceedings ran April–June (p. 66).",
+        "Sentence: “vehemently suspected of heresy”; formal imprisonment; penitential psalms weekly for three years (p. 66).",
+        "Charges: breaking publication agreements, insulting the pope via Simplicio, violating the 1616 injunction, presenting Copernicus absolutely (p. 66).",
+        "Cardinal Borgia was among the ten Holy Office cardinals named on the sentence (pp. 69–70).",
+        "House arrest at Arcetri until his death in 1642 (p. 66)."
+      ],
+      "keywords": [
+        [
+          "1633"
+        ],
+        [
+          "holy office",
+          "inquisition"
+        ],
+        [
+          "vehemently suspected",
+          "heresy"
+        ],
+        [
+          "house arrest",
+          "arcetri"
+        ],
+        [
+          "fall of the favorite",
+          "ritual sacrifice"
+        ],
+        [
+          "1616 injunction",
+          "injunction"
+        ],
+        [
+          "urban viii"
+        ]
+      ],
+      "related": [
+        "fall-of-the-favorite",
+        "urban-viii",
+        "injunction-of-1616",
+        "dialogue-two-chief-world-systems",
+        "inquisition",
+        "ciampoli",
+        "bellarmine"
+      ],
+      "pitfalls": [
+        "Biagioli does not deny the “obvious cosmological and theological dimensions” of 1633 (p. 61); he adds court dynamics as an equally important cause.",
+        "He admits the documentary gaps: he offers “a possible alternative interpretive framework,” not “what really happened” (p. 62)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "61–62, 65–70"
+        }
+      ]
+    },
+    {
+      "id": "dialogue-two-chief-world-systems",
+      "term": "Dialogue Concerning the Two Chief World Systems",
+      "aka": [
+        "the Dialogue",
+        "Dialogo"
+      ],
+      "category": "text",
+      "when": "printed February 1632",
+      "year": 1632,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions",
+        "cosmology"
+      ],
+      "identification": "Galileo's *Dialogue*, printed in Florence in February 1632, was meant to be licensed and printed in Rome through the Accademia dei Lincei, but Cesi's death and the plague moved it to Florence. Urban VIII had it withdrawn that summer, which led to Galileo's trial.",
+      "significance": [
+        {
+          "x": "the *Dialogue*'s publication history",
+          "y": "the Roman plan collapsed when Cesi died (August 1630) and plague struck, so Galileo used Medici connections to have it reviewed and printed in Florence",
+          "z": "it shows contingent patronage networks and events, not only the book's content, shaping its fate",
+          "pages": "65–66"
+        },
+        {
+          "x": "Urban VIII's expectations for the *Dialogue*",
+          "y": "he expected “another virtuoso play of hypotheses like the *Assayer*,” so its unbalanced Copernicanism read as bad courtly taste as well as danger",
+          "z": "it shows genre and courtly style mattering to the book's reception, not just its doctrine",
+          "pages": "71"
+        }
+      ],
+      "keyFacts": [
+        "Late spring 1630: Galileo took a complete draft to Rome for permits (p. 65).",
+        "Niccolò Riccardi, Master of the Sacred Palace, gave a provisional imprimatur but asked for changes and a preface and conclusion following the pope's instructions (pp. 65–66).",
+        "August 1630: Prince Cesi died and the Lincei entered a terminal crisis (p. 66).",
+        "Final review transferred to the Florentine Inquisitor (p. 66).",
+        "Printed in Florence in February 1632 (pp. 65–66).",
+        "Having Simplicio, the book's Aristotelian spokesman, voice God's omnipotence was counted as insulting the pope (p. 66).",
+        "Summer 1632: withdrawn from circulation (p. 66)."
+      ],
+      "keywords": [
+        [
+          "dialogue"
+        ],
+        [
+          "1632"
+        ],
+        [
+          "florence"
+        ],
+        [
+          "riccardi",
+          "imprimatur"
+        ],
+        [
+          "lincei",
+          "cesi"
+        ],
+        [
+          "simplicio"
+        ],
+        [
+          "hypotheses",
+          "hypothetically"
+        ]
+      ],
+      "related": [
+        "trial-of-galileo",
+        "urban-viii",
+        "gods-omnipotence",
+        "assayer",
+        "ciampoli",
+        "accademia-dei-lincei"
+      ],
+      "pitfalls": [
+        "The *Dialogue* was licensed, not printed clandestinely: it had a provisional Roman imprimatur and the Florentine Inquisitor's approval (pp. 65–66)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "65–66, 71"
+        }
+      ]
+    },
+    {
+      "id": "injunction-of-1616",
+      "term": "Injunction of 1616",
+      "aka": [
+        "Bellarmine's injunction",
+        "1616 injunction"
+      ],
+      "category": "event",
+      "when": "1616",
+      "year": 1616,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "The injunction of 1616, given to Galileo by Cardinal Bellarmine, ordered him not to hold or defend Copernicus's doctrine. At the 1633 trial it became the main focus of the final sentence, although Biagioli notes its legal status was “quite dubious.”",
+      "significance": [
+        {
+          "x": "the final sentence's focus on the 1616 injunction",
+          "y": "it let the Holy Office gloss over the alleged frauds involving Ciampoli and make Galileo solely responsible, so Urban and his collaborators came out clean",
+          "z": "it shows a legally dubious document serving the courtly need to keep the prince's justice absolute and untainted",
+          "pages": "69"
+        },
+        {
+          "x": "the several different accusations leveled at Galileo",
+          "y": "the injunction was only one charge among several, and it is hard to tell which were legitimate grounds and which “little more than juridical pretexts”",
+          "z": "it shows the sentence's stated reasons cannot simply be taken at face value",
+          "pages": "66"
+        }
+      ],
+      "keyFacts": [
+        "Given to Galileo by Bellarmine in 1616 (p. 66).",
+        "Forbade him to hold or defend Copernicus (p. 66).",
+        "Became the main focus of the 1633 condemnation (p. 69).",
+        "Its legal status was “quite dubious” (p. 69).",
+        "Bellarmine was “no longer there to contradict” this account (p. 69).",
+        "Other charges: publication agreements, Simplicio, presenting Copernicus absolutely rather than hypothetically (p. 66)."
+      ],
+      "keywords": [
+        [
+          "1616"
+        ],
+        [
+          "injunction"
+        ],
+        [
+          "bellarmine"
+        ],
+        [
+          "hold or defend",
+          "not to hold"
+        ],
+        [
+          "dubious"
+        ],
+        [
+          "solely responsible"
+        ]
+      ],
+      "related": [
+        "bellarmine",
+        "trial-of-galileo",
+        "urban-viii",
+        "ciampoli"
+      ],
+      "pitfalls": [
+        "Don't treat the injunction as an uncontested legal basis: Biagioli calls its legal status “quite dubious” and stresses how conveniently it was used (p. 69)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "66, 69"
+        }
+      ]
+    },
+    {
+      "id": "assayer",
+      "term": "The Assayer",
+      "aka": [
+        "Il Saggiatore"
+      ],
+      "category": "text",
+      "when": "1623",
+      "year": 1623,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility"
+      ],
+      "identification": "*The Assayer* (1623) was Galileo's polemical work that appeared at the moment of Maffeo Barberini's election as Urban VIII. Biagioli says it was “in perfect tune” with that patronage conjuncture: Urban appreciated it as the kind of conspicuous, controversial, virtuoso performance great patrons rewarded.",
+      "significance": [
+        {
+          "x": "Urban VIII's appreciation of the *Assayer*",
+          "y": "the pope relished conspicuous, controversial “gems” from clients, so courtly success required provocation",
+          "z": "it shows the patronage codes that made Galileo a star also pushed him toward the riskier stance of the *Dialogue*",
+          "pages": "70–71"
+        },
+        {
+          "x": "the contrast between the *Assayer* and the *Dialogue*",
+          "y": "Urban expected the *Dialogue* to be “another virtuoso play of hypotheses like the *Assayer*,” not a one-sided Copernican argument",
+          "z": "it shows the clash was partly about violated expectations of genre and courtly taste",
+          "pages": "71"
+        }
+      ],
+      "keyFacts": [
+        "Its publication was “in perfect tune with a major conjuncture,” Urban's election (p. 71).",
+        "Urban's appreciation shows he shared the codes that rewarded conspicuous, controversial clients (p. 70).",
+        "Urban saw it as a “virtuoso play of hypotheses” (p. 71).",
+        "Unlike the *Dialogue*, it matched the patronage moment (p. 71)."
+      ],
+      "keywords": [
+        [
+          "assayer",
+          "saggiatore"
+        ],
+        [
+          "1623"
+        ],
+        [
+          "conjuncture"
+        ],
+        [
+          "virtuoso",
+          "gems"
+        ],
+        [
+          "hypotheses"
+        ],
+        [
+          "conspicuous",
+          "controversial"
+        ]
+      ],
+      "related": [
+        "dialogue-two-chief-world-systems",
+        "urban-viii",
+        "marvelous-conjuncture",
+        "patronage"
+      ],
+      "pitfalls": [
+        "The excerpt uses the *Assayer* only as a foil for the *Dialogue*'s reception; its scientific content is not discussed here."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "70–71"
+        }
+      ]
+    },
+    {
+      "id": "gods-omnipotence",
+      "term": "God's omnipotence (Urban VIII's argument)",
+      "aka": [
+        "argument from divine omnipotence",
+        "divine omnipotence"
+      ],
+      "category": "concept",
+      "when": "1620s–1632",
+      "year": 1630,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions"
+      ],
+      "identification": "The doctrine of God's omnipotence was Urban VIII's favored argument that, because God can do anything, no account of the cosmos can claim to be the only true one. Urban wanted Galileo to stress it in the *Dialogue*; putting it in the mouth of Simplicio, the book's Aristotelian spokesman, was counted as insulting the pope.",
+      "significance": [
+        {
+          "x": "why Urban wanted Galileo to emphasize God's omnipotence",
+          "y": "it was not only theological safety but courtly taste: it left Scripture alone while opening a space for brilliant hypothetical “gems”",
+          "z": "it presents Urban as a courtier-pope rather than a Scholastic defender of Scripture, recasting the conflict as one of court culture",
+          "pages": "71"
+        },
+        {
+          "x": "the accusation that Galileo had Simplicio voice the omnipotence argument",
+          "y": "a literary choice inside a dialogue became a charge of insulting the pope, one of several accusations behind the sentence",
+          "z": "it shows how personal honor and patron–client relations entered the legal case",
+          "pages": "66"
+        }
+      ],
+      "keyFacts": [
+        "Galileo was accused of insulting the pope by having Simplicio express the doctrine of God's omnipotence (p. 66).",
+        "For Urban it was a “perfect trope” joining his cultural and theological concerns (p. 71).",
+        "Initially Urban cared less about defending Scripture from Copernicus than about leaving Scripture alone (p. 71).",
+        "Urban “wanted Galileo to stress the argument of God's omnipotence” (p. 71).",
+        "It was also “an expression of his good courtly taste” (p. 71)."
+      ],
+      "keywords": [
+        [
+          "omnipotence",
+          "omnipotent"
+        ],
+        [
+          "simplicio"
+        ],
+        [
+          "urban viii",
+          "urban"
+        ],
+        [
+          "hypotheses",
+          "hypothetical"
+        ],
+        [
+          "courtly taste",
+          "taste"
+        ],
+        [
+          "gems"
+        ]
+      ],
+      "related": [
+        "urban-viii",
+        "dialogue-two-chief-world-systems",
+        "assayer",
+        "trial-of-galileo"
+      ],
+      "pitfalls": [
+        "Biagioli does not reduce the omnipotence argument to a defence of Scripture; he stresses its courtly, aesthetic function for Urban (p. 71)."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "66, 71"
+        }
+      ]
+    },
+    {
+      "id": "accademia-dei-lincei",
+      "term": "Accademia dei Lincei",
+      "aka": [
+        "Lincei",
+        "Academy of the Lynxes"
+      ],
+      "category": "institution",
+      "when": "terminal crisis after Cesi's death, August 1630",
+      "year": 1630,
+      "importance": 1,
+      "themes": [
+        "patronage-and-institutions"
+      ],
+      "identification": "The Accademia dei Lincei was the Roman learned academy headed by Prince Federico Cesi, Galileo's patron and correspondent. It was to print the *Dialogue* in Rome, but after Cesi died in August 1630 the academy “entered a terminal crisis,” and the book went to press in Florence.",
+      "significance": [
+        {
+          "x": "the collapse of the Lincei after Cesi's death in 1630",
+          "y": "Galileo lost his planned Roman publisher and a key patron just as he entered the riskiest phase of his Copernican campaign",
+          "z": "it shows how fragile, person-centred patronage networks determined the fate of scientific projects",
+          "pages": "66, 71"
+        }
+      ],
+      "keyFacts": [
+        "Galileo first planned to print the *Dialogue* in Rome through the Lincei (p. 65).",
+        "Prince Cesi died in August 1630, and the Lincei entered a terminal crisis (p. 66).",
+        "Galileo's 1623 “marvelous conjuncture” letter was addressed to Prince Cesi (p. 63).",
+        "By 1632 Cesi, Cesarini and Cardinal Del Monte had all died (p. 71)."
+      ],
+      "keywords": [
+        [
+          "lincei",
+          "accademia dei lincei"
+        ],
+        [
+          "cesi"
+        ],
+        [
+          "1630"
+        ],
+        [
+          "rome"
+        ],
+        [
+          "print",
+          "publish"
+        ],
+        [
+          "academy"
+        ]
+      ],
+      "related": [
+        "dialogue-two-chief-world-systems",
+        "marvelous-conjuncture",
+        "patronage",
+        "galileo"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "63, 65–66, 71"
+        }
+      ]
+    },
+    {
+      "id": "inquisition",
+      "term": "The Inquisition (Holy Office)",
+      "aka": [
+        "Roman Inquisition",
+        "Holy Office",
+        "Congregation of the Holy Office"
+      ],
+      "category": "institution",
+      "when": "est. 1542; tried Galileo 1633",
+      "year": 1542,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions",
+        "authority-and-credibility"
+      ],
+      "identification": "The Congregation of the Holy Office, the papal tribunal for heresy (the Roman Inquisition), to which Urban VIII handed Galileo's case in autumn 1632. It tried him in Rome from April to June 1633 and condemned him to formal imprisonment and weekly penitential psalms for three years.",
+      "significance": [
+        {
+          "x": "how the Holy Office conducted Galileo's trial",
+          "y": "it expected confession, not argument — any bargaining with Galileo happened off the record, because a court wielding an absolute prince's power could not be seen negotiating",
+          "z": "Biagioli reads the trial as the ritual “fall of a favorite” at the papal court rather than a debate about evidence, reframing the science-versus-religion story",
+          "pages": "68–69"
+        },
+        {
+          "x": "the Florentine Inquisitor's approval of the *Dialogue* before it was printed in 1632",
+          "y": "Galileo's book had passed Church censorship, helped by his Medici connections, before the pope turned against it",
+          "z": "the condemnation turned on court politics and papal anger, not on a book slipped past the censors",
+          "pages": "66–67"
+        }
+      ],
+      "keyFacts": [
+        "Summer 1632: Urban VIII had the *Dialogue* withdrawn and set up a special commission",
+        "Early fall 1632: the case was handed to the Inquisition, which summoned Galileo to Rome",
+        "Galileo reached Rome in February 1633; the trial ran April–June 1633",
+        "Sentence: formal imprisonment and the penitential psalms weekly for three years",
+        "“The Holy Office is not in the habit of hearing defenses” (reply to the Tuscan ambassador Niccolini, Sept. 1632)",
+        "The Florentine Inquisitor had approved the *Dialogue* before printing"
+      ],
+      "keywords": [
+        [
+          "holy office",
+          "inquisition"
+        ],
+        [
+          "1633",
+          "1632"
+        ],
+        [
+          "urban"
+        ],
+        [
+          "dialogue"
+        ],
+        [
+          "confess",
+          "confession"
+        ],
+        [
+          "imprisonment",
+          "house arrest"
+        ]
+      ],
+      "related": [
+        "trial-of-galileo",
+        "urban-viii",
+        "dialogue-two-chief-world-systems",
+        "fall-of-the-favorite",
+        "injunction-of-1616",
+        "galileo"
+      ],
+      "pitfalls": [
+        "Don't confuse the Roman Inquisition of 1633 with the medieval inquisitions in Arnold's reading (week 2).",
+        "Galileo was not executed — that was Giordano Bruno (1600). Galileo was sentenced to formal imprisonment, served as house arrest."
+      ],
+      "sources": [
+        {
+          "reading": "w10-biagioli",
+          "pages": "66–69"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w10-biagioli-q1",
+      "type": "mcq",
+      "prompt": "What is Biagioli's central claim about Galileo's role at court?",
+      "choices": [
+        "It was a distraction from his real scientific work.",
+        "It was integral to his science, shaping his identity, discourse and intellectual choices.",
+        "It mattered only because it paid for his instruments.",
+        "It explains his entire career, including his mechanics."
+      ],
+      "answer": 1,
+      "explanation": "Biagioli argues “Galileo's courtly role was integral to his science.” D overreaches: he explicitly limits the claim, noting that Galileo's mechanics “did not fit the court environment particularly well.”",
+      "terms": [
+        "galileo",
+        "patronage"
+      ],
+      "pages": "60–61"
+    },
+    {
+      "id": "w10-biagioli-q2",
+      "type": "mcq",
+      "prompt": "Why, according to Biagioli, was the Roman court especially unstable?",
+      "choices": [
+        "Popes were elected, usually old and without dynasties, so each pontificate brought a sudden redistribution of power.",
+        "The Inquisition routinely purged courtiers suspected of heresy.",
+        "Only members of ancient noble families could rise there, so outsiders were constantly expelled.",
+        "Court offices were hereditary and fought over by rival dynasties."
+      ],
+      "answer": 0,
+      "explanation": "Rome “was not the seat of a dynasty,” popes reached power late and lacked heirs, and each election brought new nephews and clients to power. C and D invert his point: one did not need aristocratic origins to become pope.",
+      "terms": [
+        "roman-court"
+      ],
+      "pages": "62–63"
+    },
+    {
+      "id": "w10-biagioli-q3",
+      "type": "mcq",
+      "prompt": "What did Galileo mean when he called Maffeo Barberini's election as Urban VIII a “marvelous conjuncture”?",
+      "choices": [
+        "A rare planetary conjunction he had observed through the telescope.",
+        "The union of the Medici and Barberini families by marriage.",
+        "The final reconciliation of Thomistic theology with Copernicanism.",
+        "A once-in-a-lifetime patronage opportunity to legitimate Copernican astronomy."
+      ],
+      "answer": 3,
+      "explanation": "Writing to Cesi in October 1623, Galileo, about sixty, saw the election as the last chance for changes “within the republic of letters,” meaning the legitimation of Copernicanism. The “conjuncture” is a patronage moment, not an astronomical event (A).",
+      "terms": [
+        "marvelous-conjuncture",
+        "urban-viii"
+      ],
+      "pages": "63"
+    },
+    {
+      "id": "w10-biagioli-q4",
+      "type": "mcq",
+      "prompt": "According to Pellegrini, as used by Biagioli, how did the fall of a favorite affect the prince?",
+      "choices": [
+        "It weakened him by exposing his poor judgement.",
+        "It had no effect on his power either way.",
+        "It strengthened him: both the favorite's rise and his fall displayed and maintained the prince's power.",
+        "It forced him to share power with the other courtiers."
+      ],
+      "answer": 2,
+      "explanation": "The fall “did not harm the prince”: it gave lesser courtiers hope, displayed his power, and served as “seasonal rejuvenation” of the court. A is the intuitive answer Biagioli's analysis overturns.",
+      "terms": [
+        "fall-of-the-favorite",
+        "matteo-pellegrini"
+      ],
+      "pages": "64–65"
+    },
+    {
+      "id": "w10-biagioli-q5",
+      "type": "mcq",
+      "prompt": "How does Biagioli characterize Galileo's relationship with Urban VIII?",
+      "choices": [
+        "Galileo was Urban's official political favorite at the papal court.",
+        "Galileo was a local Roman courtier who depended on daily favor.",
+        "They had been rivals since Urban's election.",
+        "Galileo was not Urban's political favorite but was his intellectual one."
+      ],
+      "answer": 3,
+      "explanation": "Biagioli says there were no official favorites in Rome and Galileo was not a local courtier, but he “certainly was” Urban's intellectual favorite, which is why the fall-of-the-favorite pattern is a useful heuristic rather than a strict analogy.",
+      "terms": [
+        "urban-viii",
+        "fall-of-the-favorite"
+      ],
+      "pages": "67"
+    },
+    {
+      "id": "w10-biagioli-q6",
+      "type": "mcq",
+      "prompt": "Why did the Tuscan ambassador Niccolini urge Galileo to stop defending his opinions during the trial?",
+      "choices": [
+        "Because Galileo's astronomical arguments were weak.",
+        "Because, as with a falling favorite, the Holy Office expected confession, and arguing would only make things worse.",
+        "Because the Medici wanted Galileo convicted.",
+        "Because the sentence had already been carried out."
+      ],
+      "answer": 1,
+      "explanation": "Niccolini, experienced in Roman court ways, saw that “the Holy Office expected Galileo to confess, not to argue”; like Pellegrini's disgraced favorite, resisting the fall was pointless and harmful. Biagioli does not say the arguments were weak (A).",
+      "terms": [
+        "trial-of-galileo",
+        "fall-of-the-favorite"
+      ],
+      "pages": "68–69"
+    },
+    {
+      "id": "w10-biagioli-q7",
+      "type": "mcq",
+      "prompt": "How did Urban VIII present his condemnation of Galileo, according to Biagioli?",
+      "choices": [
+        "As a sorrowful sacrifice of a former friend to the higher interests of faith and religion.",
+        "As open revenge for a personal insult.",
+        "As a decision forced on him by the Medici.",
+        "As a scientific verdict against Copernican astronomy."
+      ],
+      "answer": 0,
+      "explanation": "Urban said Galileo “had been his friend” but “one was dealing with the interest of the faith,” matching Pellegrini's prince who sacrifices a favorite to justice: “Self-interest was turned into purity.” B is what this staging was designed to hide.",
+      "terms": [
+        "urban-viii",
+        "fall-of-the-favorite"
+      ],
+      "pages": "68–69"
+    },
+    {
+      "id": "w10-biagioli-q8",
+      "type": "mcq",
+      "prompt": "Why, in Biagioli's account, did the final sentence focus on the 1616 injunction?",
+      "choices": [
+        "It was the only charge ever brought against Galileo.",
+        "Bellarmine testified at the trial to confirm it.",
+        "It let the Holy Office make Galileo solely responsible and gloss over the publication frauds, so Urban and his collaborators came out clean.",
+        "Galileo had openly admitted breaking it in 1624."
+      ],
+      "answer": 2,
+      "explanation": "Despite its “quite dubious” legal status, the injunction let the pope and Holy Office represent Galileo as solely responsible. A is wrong: several accusations were made. B is wrong: Bellarmine was “no longer there to contradict” the account.",
+      "terms": [
+        "injunction-of-1616",
+        "trial-of-galileo"
+      ],
+      "pages": "66, 69"
+    },
+    {
+      "id": "w10-biagioli-q9",
+      "type": "mcq",
+      "prompt": "Why, according to Biagioli, did Urban want Galileo to stress God's omnipotence?",
+      "choices": [
+        "Only to protect Scripture from heliocentrism.",
+        "Because he was a Scholastic theologian committed to Thomism.",
+        "Because the Jesuits demanded it as a condition of the imprimatur.",
+        "Partly out of courtly taste: it left Scripture alone while making room for brilliant hypothetical “gems.”"
+      ],
+      "answer": 3,
+      "explanation": "Urban was “a sophisticated courtier, humanist, and poet, not a Scholastic theologian.” The argument suited his predicament as papal prince and his “good courtly taste,” not just safety (A).",
+      "terms": [
+        "gods-omnipotence",
+        "urban-viii"
+      ],
+      "pages": "71"
+    },
+    {
+      "id": "w10-biagioli-q10",
+      "type": "mcq",
+      "prompt": "What paradox did Galileo face in courting Urban VIII?",
+      "choices": [
+        "To win a great patron he had to be conspicuous and controversial, yet reinterpreting Scripture demanded the utmost tact.",
+        "He had to hide his Copernicanism from the Medici while promoting it in Rome.",
+        "He had to write in Latin to please the pope but in Italian to please the Medici.",
+        "He had to avoid the pope entirely to keep his Florentine post."
+      ],
+      "answer": 0,
+      "explanation": "Great patrons “sought and rewarded conspicuous and consequently controversial clients,” yet reinterpreting Scripture “should have been approached in the most tactful fashion.” Even worse, such provocative work undercut the very tradition the pope stood on.",
+      "terms": [
+        "patronage",
+        "urban-viii"
+      ],
+      "pages": "70–71"
+    },
+    {
+      "id": "w10-biagioli-q11",
+      "type": "mcq",
+      "prompt": "Which statement best captures Biagioli's overall reinterpretation of Galileo's trial?",
+      "choices": [
+        "It was purely a clash between Thomistic theology and modern cosmology.",
+        "It resulted mainly from the weakness of Galileo's evidence for Copernicanism.",
+        "It was as much the product of baroque court dynamics as of a clash between theology and cosmology.",
+        "It was engineered by the Jesuits to replace Galileo with Kircher."
+      ],
+      "answer": 2,
+      "explanation": "Biagioli says the events of 1633 were “as much” a clash of court dynamics as of “Thomistic theology and modern cosmology,” adding a dimension rather than denying the theological one. Kircher's arrival (D) shows only that the slot was soon filled.",
+      "terms": [
+        "trial-of-galileo"
+      ],
+      "pages": "62, 70"
+    },
+    {
+      "id": "w10-biagioli-q12",
+      "type": "mcq",
+      "prompt": "According to Biagioli, what did the trial do to Urban VIII's position?",
+      "choices": [
+        "It badly weakened him, leading Cardinal Borgia to depose him.",
+        "It embarrassed the Church in the long run but did not hurt Urban, who deflected charges of weakness and soon found a new star client in Kircher.",
+        "It led him to abolish the Holy Office.",
+        "It caused a permanent break between Rome and the Medici."
+      ],
+      "answer": 1,
+      "explanation": "“Princes did not get rid of clients to do themselves harm.” The condemnation exonerated Urban from possible scandal and may have eased political pressure; Kircher soon filled the slot. Borgia had threatened impeachment, but Urban held on as “a successful tyrant.”",
+      "terms": [
+        "urban-viii",
+        "trial-of-galileo"
+      ],
+      "pages": "69–70"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1609,
+      "date": "1609",
+      "event": "Venetian ambassador Contarini reports Roman courtiers fear Paul V “may live long”",
+      "termId": "roman-court",
+      "pages": "63–64"
+    },
+    {
+      "year": 1610,
+      "date": "1610",
+      "event": "Galileo, aged forty-six, becomes a courtier at the Medici court",
+      "termId": "medici-court",
+      "pages": "60"
+    },
+    {
+      "year": 1616,
+      "date": "1616",
+      "event": "Bellarmine's injunction not to hold or defend Copernicus",
+      "termId": "injunction-of-1616",
+      "pages": "66"
+    },
+    {
+      "year": 1623,
+      "date": "October 1623",
+      "event": "After Maffeo Barberini's election as Urban VIII, Galileo writes Cesi of a “marvelous conjuncture”",
+      "termId": "marvelous-conjuncture",
+      "pages": "63"
+    },
+    {
+      "year": 1624,
+      "date": "1624",
+      "event": "Galileo's six audiences with Urban VIII; Pellegrini publishes his court treatise",
+      "termId": "matteo-pellegrini",
+      "pages": "64, 67"
+    },
+    {
+      "year": 1630,
+      "date": "late spring 1630",
+      "event": "Galileo takes the *Dialogue* draft to Rome; Riccardi grants a provisional imprimatur",
+      "termId": "dialogue-two-chief-world-systems",
+      "pages": "65"
+    },
+    {
+      "year": 1630,
+      "date": "August 1630",
+      "event": "Prince Cesi dies; the Accademia dei Lincei enters terminal crisis",
+      "termId": "accademia-dei-lincei",
+      "pages": "66"
+    },
+    {
+      "year": 1632,
+      "date": "February 1632",
+      "event": "The *Dialogue* is printed in Florence",
+      "termId": "dialogue-two-chief-world-systems",
+      "pages": "65–66"
+    },
+    {
+      "year": 1632,
+      "date": "April 1632",
+      "event": "Ciampoli falls from Urban's grace",
+      "termId": "ciampoli",
+      "pages": "66"
+    },
+    {
+      "year": 1632,
+      "date": "summer–fall 1632",
+      "event": "Urban withdraws the *Dialogue*, appoints a special commission, then refers Galileo to the Inquisition",
+      "termId": "trial-of-galileo",
+      "pages": "66"
+    },
+    {
+      "year": 1633,
+      "date": "February–June 1633",
+      "event": "Galileo arrives in Rome; trial from April ends in June with his condemnation",
+      "termId": "trial-of-galileo",
+      "pages": "66"
+    },
+    {
+      "year": 1634,
+      "date": "spring 1634",
+      "event": "The Jesuit Athanasius Kircher arrives in Rome as the new scientific star",
+      "termId": "urban-viii",
+      "pages": "70"
+    },
+    {
+      "year": 1642,
+      "date": "1642",
+      "event": "Galileo dies under house arrest at Arcetri",
+      "termId": "galileo",
+      "pages": "66"
+    },
+    {
+      "year": 1657,
+      "date": "1657–1667",
+      "event": "Prince Leopold de' Medici's Accademia del Cimento",
+      "termId": "medici-court",
+      "pages": "61"
+    }
+  ]
+}

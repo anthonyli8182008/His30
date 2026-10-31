@@ -1,0 +1,3018 @@
+{
+  "id": "w8-kemp",
+  "week": 8,
+  "author": "Martin Kemp",
+  "title": "Leonardo",
+  "chapter": "“Body and Machine” and “The Living Earth”",
+  "pages": "91–164",
+  "themes": [
+    "craft-and-practical-knowledge",
+    "continuity-vs-revolution",
+    "experiment-and-evidence",
+    "mathematics-and-nature",
+    "cosmology",
+    "patronage-and-institutions",
+    "what-is-science"
+  ],
+  "guide": {
+    "oneLiner": "Kemp shows how Leonardo’s anatomy, machines, flight, water engineering and geology formed one visual science, unified by nature’s fitting of form to function and the microcosm linking body, machine and earth.",
+    "thesis": "Kemp argues that Leonardo’s art, anatomy, engineering and earth science were a single enterprise governed by one principle: nature fits every form to its function under the rule of ‘Necessity’, at every scale from a heart valve to the whole planet. Drawing was Leonardo’s research method, not mere illustration—sections, ‘exploded’ views and drawn analogies let him test how bodies, machines and landscapes work, and turned the old microcosm idea into an analytical tool. Because artist and engineer both learn nature’s inner laws in order to make new things, Leonardo cast himself as a ‘second nature’. Yet Kemp stresses the limits: his physiology stayed Galenic (humours, spirits, a long-lived two-chambered heart), his dynamics stayed Aristotelian, and although from about 1507 he eroded received wisdom by testing theory against ‘experience’, it never crossed his mind that a new mathematics was needed—that reform awaited Galileo. His real achievement was to join bookish physics to practical operations and, with rare intellectual honesty, to expose where theory collides with how things actually behave.",
+    "context": "Martin Kemp, an Oxford art historian and leading Leonardo scholar, wrote this compact book to present Leonardo’s work as a unified whole. These two chapters cover the ‘body and machine’ (anatomy, engineering, flight) and ‘the living earth’ (microcosm, water, geology, the Deluge). Kemp repeatedly punctures legends of Leonardo as a lone, sacrilegious or ‘modern’ genius. It is assigned for Week 8, ‘Art and Science in the Renaissance’, to show how Renaissance artist-engineers, their patrons and practical projects produced knowledge of nature before the ‘Scientific Revolution’.",
+    "sections": [
+      {
+        "title": "Anatomy as an artist’s obligation",
+        "pages": "91–92",
+        "summary": "Kemp opens with the Renaissance painter’s duty to master the human figure with spirituality, beauty and decorum—defined, after Alberti, as the ‘fittingness of form to function’. Florentine artists were already expected to ‘know anatomy’ before Leonardo.",
+        "points": [
+          "Leonardo mocked an Annunciation whose angel seemed to want to ‘chase Our Lady out of her room’—possibly by Botticelli (p. 92)",
+          "Ghiberti (sculptor of the Porta del Paradiso) in his *Commentaries*, and Alberti, said the painter should ‘know anatomy’ (p. 92)",
+          "Leonardo’s seniors Antonio Pollaiuolo and Andrea Verrocchio mastered bone, muscle and sinew; whether any artist before Leonardo and Michelangelo actually dissected is unclear (p. 92)"
+        ]
+      },
+      {
+        "title": "Observation and received wisdom",
+        "pages": "93–97",
+        "summary": "Kemp dismantles the legend of Leonardo as an illicit dissector and shows how much inherited theory shaped what he saw. His anatomy was ‘functional’ and framed by ancient humoral medicine, but his draughtsmanship became a new form of research.",
+        "points": [
+          "Probably only one complete human dissection: the ‘centenarian’ at the Hospital of Santa Maria Nuova, winter 1507–8, presumably through a hospital consent system (p. 93)",
+          "Mostly animal material: his greatest heart and brain studies used an ox; also a horse, a bird’s wing, a bear’s foot (p. 94)",
+          "He long kept the two-chambered heart; ‘Seeing, as always, is a highly directed business’ (pp. 94–95)",
+          "Framework of four humours, four temperaments, and animal and vital spirits; blood ‘ebbed and flowed’—Harvey’s circulation was far off (pp. 95–96)",
+          "Mondino de’ Luzzi’s handbook had only rudimentary images; Leonardo tested every later technique of anatomical illustration (pp. 96–97)"
+        ]
+      },
+      {
+        "title": "Form and function: the ‘nervous machine’",
+        "pages": "97–104",
+        "summary": "Believing that nature does nothing in vain, Leonardo analysed every structure as a fitting mechanism. Skull, nerves, muscles and hand become levers, cords and strings, and he argues that drawing conveys what words cannot.",
+        "points": [
+          "1489 skull series: frontal sinus recorded for the first time; the skull’s geometric centre placed where sensory impulses converge (pp. 97–98)",
+          "Nerves serve the sensus communis ‘as soldiers serve the officers’—a hierarchy ‘like the courts in which he served’ (p. 98)",
+          "Nerves carry ‘the purpose of the mind’ to face and limbs, as with St James and Judas in the *Last Supper*; the human being is ‘literally a nervous machine’ (p. 99)",
+          "1510 series: the biceps turns the forearm; ‘exploded’ neck vertebrae; the hand as ‘the instrument of instruments’ (pp. 99–103)",
+          "Image beats word in anatomy, just as painting beats poetry (pp. 103–104)"
+        ]
+      },
+      {
+        "title": "Mapping the ‘lesser world’: female anatomy, foetus, heart valve",
+        "pages": "104–112",
+        "summary": "Leonardo wanted a total three-dimensional chart of the body’s ‘irrigation systems’. The ‘great lady’ composite shows both the ambition and its limits; the foetus sheet and the aortic valve studies show the parts resolved, the valve reaching mathematical explanation.",
+        "points": [
+          "The body as ‘a world in miniature’: vessels as branches, twigs, roots, seed and rivers (p. 104)",
+          "‘Great lady’ (Plate 8): his techniques ‘collapse’; heart still two-chambered, womb with traditional ‘horns’ (pp. 104–106)",
+          "Foetus in the womb (Fig. 13): a cow’s multiple placenta; pictures can never match binocular ‘relief’ (pp. 106–108)",
+          "Aortic valve: three cusps closed by blood vortices, a four-chambered heart, a planned glass model; ‘Let no one who is not a mathematician read my principles’ (pp. 108–109)",
+          "Modern imaging confirms his insight into the valve (pp. 109–112)"
+        ]
+      },
+      {
+        "title": "The elements of engineering: the engineer as ‘second nature’",
+        "pages": "112–119",
+        "summary": "No engineer can rival God’s designs, but by obeying nature’s laws he can make what nature never made—exactly like the artist. Kemp places Leonardo among cathedral builders and Francesco di Giorgio, and locates his originality in law-based design.",
+        "points": [
+          "No crossbow in nature; ‘the works that the eye commands of the hands are infinite’ (pp. 112–113)",
+          "Jack with worm gear and ring bearing, Codex Madrid I 26r; utilitarian tongs, locks and jacks have not survived (pp. 113–115)",
+          "Sketched Brunelleschi’s lifting machines; owned and annotated a manuscript by Francesco di Giorgio; both advised Pavia cathedral in 1490 (p. 115)",
+          "Engineers outranked painters at court; Leonardo was listed with Bramante among the Sforza court’s top engineers (p. 116)",
+          "Fortress design as ‘dynamic trigonometry’; the theory–practice union of Galileo’s revolution is ‘already present’, but no reform of Aristotelian dynamics (pp. 116–119)"
+        ]
+      },
+      {
+        "title": "The giant crossbow and the ‘elements of machines’",
+        "pages": "119–123",
+        "summary": "The giant crossbow shows both Leonardo’s practical seriousness and his reliance on proportional laws applied by intuition rather than trigonometry. Since bodies and devices obey the same ‘Necessity’, he designed reusable machine components.",
+        "points": [
+          "War is ‘beastly madness’, yet patrons and the challenge of amplifying human power drew him to weapons (p. 119)",
+          "A television reconstruction cracked because its builders underestimated Renaissance wood technology (p. 119)",
+          "Bowstring force inversely proportional to its angle: 45° gives double the force of 90° (pp. 120–122)",
+          "Neck muscles hold up the head like stays on a boat’s mast (p. 122)",
+          "‘Elements of machines’: bearings, axles, hinges, gears, ratchets, cams, couplings, springs of universal application (p. 123)"
+        ]
+      },
+      {
+        "title": "The uccello: flight and the body-machine",
+        "pages": "123–130",
+        "summary": "Flight was Leonardo’s great engineering prize. He moved from leg-powered flapping ornithopters (before 1490) to active gliding (Turin codex, 1505); a modern reconstruction of a late wing flew, though for the wrong reasons. Kemp closes with the long afterlife of body-as-machine ideas.",
+        "points": [
+          "Precedents: Daedalus; Roger Bacon’s desire for man-powered flight; Marsuppini compared Brunelleschi to Daedalus (p. 124)",
+          "Planned launch from Monte Cecceri (‘the great Swan’) near Fiesole; secret wing trial on the Corte Vecchia roof (pp. 124–125)",
+          "‘A bird is an instrument working according to mathematical law’ (p. 127)",
+          "Judy Leden flew a reconstruction on the Sussex Downs in 2003; no evidence Leonardo built it (pp. 127–129)",
+          "Afterlife: Descartes’ animal automata, Vaucanson’s digesting duck, l’homme machine, artificial intelligence (pp. 128–130)"
+        ]
+      },
+      {
+        "title": "The living earth: microcosm and analogy",
+        "pages": "131–135",
+        "summary": "The Codex Leicester epigraph (c. 1508) gives the earth flesh, bones, blood and breath. Kemp stresses that the microcosm was an ancient commonplace; Leonardo’s novelty was visual, turning analogy into an analytical lever.",
+        "points": [
+          "Codex Leicester: written c. 1508, in the wake of the centenarian dissection; now owned by Bill Gates (p. 132)",
+          "‘By the ancients man was termed a lesser world’; linked with Ptolemy, Plato and Seneca (p. 132)",
+          "Seneca on the earth’s ‘veins’ of water; Dante’s *Quaestio de aqua et terra*; Leonardo’s ‘shaky Latin’ (p. 133)",
+          "Claimed to be ‘without learning’, yet consulted classical and medieval authors on ‘natural things’ (pp. 133–134)",
+          "Analogy as evidence of shared ‘causes’ (ragioni) made the ‘otherwise absurd goal of universal understanding’ thinkable (pp. 134–135)"
+        ]
+      },
+      {
+        "title": "Branches of knowledge",
+        "pages": "135–141",
+        "summary": "Trees structure Leonardo’s thinking about vessels, bronchi and rivers. A drawn analogy settles the heart-versus-liver question, and a universal rule of equal cross-sectional areas is upheld despite the irregularity of real trees.",
+        "points": [
+          "Heart and vessels compared with a germinating seed (Fig. 20) (pp. 136–137)",
+          "Bronchi and branches keep a constant total cross-section, since flow is proportional to cross-section—‘essentially’ the law credited to Bernoulli (pp. 136–138)",
+          "Mismatched branching would cause turbulence and subvert ‘Necessity’ (p. 138)",
+          "Reconciling generalizations with particulars is ‘the biggest trick in science’—managed by visualization, as in the *Mona Lisa* (p. 139)",
+          "The same law governs rivers and canals, e.g., water drawn under the French king’s Lombard concession (pp. 140–141)"
+        ]
+      },
+      {
+        "title": "Master of Water",
+        "pages": "140–150",
+        "summary": "Leonardo worked as a prestigious hydraulic consultant who respected water’s ‘natural desire’. Kemp clears him of blame for the Arno diversion, praises his own Florence–sea canal, and shows his Tuscan surveys feeding a long-term geology and the *Mona Lisa*’s landscape.",
+        "points": [
+          "An upstream weir rather than shored-up banks; Plate 9 as a consultant’s graphic report (pp. 142–143)",
+          "Venice, 1500: the River Isonzo as a barrier to the Turks; ‘sluices I made in Friuli’ (p. 144)",
+          "The Arno diversion around Pisa was apparently Machiavelli’s pet scheme; Leonardo was a consultant (pp. 144–146)",
+          "His own lock-free canal via Prato and Pistoia, to be funded by the Wool Guild (pp. 146–147)",
+          "Maps as living geography; prehistoric lakes once filled the Arno valley (pp. 147–148)",
+          "*Mona Lisa*: Leonardo, ‘Godlike, creates his own earth’ (pp. 148–150)"
+        ]
+      },
+      {
+        "title": "Vene d’acqua: the dynamic earth and the limits of analogy",
+        "pages": "150–158",
+        "summary": "The earth’s ‘veins of water’ and shifting masses keep it in perpetual transformation. Puzzles such as mountain springs push Leonardo from analogy to mechanism, revealing differences between earth and body and exposing traditional laws as abstractions—though no new framework emerges.",
+        "points": [
+          "Elements ‘desire’ concentric spheres, but erosion, collapse and shifting centres of gravity prevent stasis (pp. 150–153)",
+          "The Mediterranean will ‘reveal its bed to the air’; the life force comes from the Aristotelian ‘Prime Mover’ (p. 153)",
+          "Springs: ‘nosebleed’ analogy, then siphons, stills and solar heat, finally rain (pp. 154–155)",
+          "‘The origin of the sea is contrary to the origin of the blood’ (p. 156)",
+          "From about 1507, balances, pulleys and proportional dynamics are recognized as abstractions (pp. 156–157)",
+          "It never crossed his mind that ‘a different kind of mathematics might be required’ (p. 158)"
+        ]
+      },
+      {
+        "title": "The Deluge",
+        "pages": "158–164",
+        "summary": "Where qualitative analysis suffices, Leonardo excels: he refutes the biblical Flood as the cause of fossil shells with evidence. The Deluge drawings then fuse fluid physics and fantasy in his most elemental vision of the earth.",
+        "points": [
+          "Fossils: distinct strata, no shells on summits, signs of life in place, the Flood’s 150 days, no creatures stranded in high lakes (pp. 159–160)",
+          "Medieval ‘sports’ of nature dismissed out of hand (p. 159)",
+          "Six Deluge drawings plus four or five related sheets, mainly black chalk (p. 161)",
+          "Vortices replace gods and people; descriptions use medieval impetus dynamics (pp. 162–164)",
+          "Eye and intellect, fantasia and memoria, invenzione and ragione, volontà and disegno all at work (p. 164)"
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "The earth has a vegetative spirit in that its flesh is the soil, its bones are the configurations of the interlinked rocks … and its blood is the water in the veins",
+        "page": "131",
+        "context": "Leonardo, Codex Leicester (c. 1508), the epigraph of “The Living Earth”",
+        "whyItMatters": "The clearest statement of the microcosm applied to the earth; quote it in an ID on the Codex Leicester, the microcosm or the ‘living earth’."
+      },
+      {
+        "quote": "Leonardo did nothing to alter radically the physiology he had inherited, but he did develop an unprecedentedly integrated vision of the dynamism of the living body in three dimensions",
+        "page": "96",
+        "context": "Kemp’s verdict on Leonardo’s anatomy",
+        "whyItMatters": "A ready-made Y for a Leonardo ID: continuity in theory, innovation in visual method."
+      },
+      {
+        "quote": "Not infrequently, the act of drawing becomes an experiment in form and function, serving as the final validation and proof that he really could tell us how things worked.",
+        "page": "96",
+        "context": "Kemp on drawing as research in the anatomical studies",
+        "whyItMatters": "Supports the argument that Renaissance art supplied a method of investigation, not just illustration."
+      },
+      {
+        "quote": "In this, the artist and the engineer are at one. They make new things on the basis of the inner workings of nature rather than simply imitating what nature has already done.",
+        "page": "113",
+        "context": "Kemp on Leonardo’s ideal of the ‘second nature’",
+        "whyItMatters": "Key evidence for essays on craft and practical knowledge: artists and engineers as producers of natural knowledge."
+      },
+      {
+        "quote": "the abutting of bookish physics and practical operations, which was to stand at the heart of the scientific revolution effected by Galileo and others, was already present in what Leonardo was striving to accomplish.",
+        "page": "118",
+        "context": "Kemp on Leonardo’s law-based fortification designs",
+        "whyItMatters": "Central for continuity vs. revolution—pair it with Kemp’s next point that Leonardo could not revise Aristotelian dynamics."
+      },
+      {
+        "quote": "The microcosm was common philosophical property in ancient and medieval thought, and Leonardo’s espousing of the theory is unremarkable. What was remarkable was the way he expressed it and the powerful uses to which he put it.",
+        "page": "134",
+        "context": "Kemp on Leonardo’s use of the microcosm",
+        "whyItMatters": "Gives a surprising Y: the idea was old; the visual, analytical use was new."
+      },
+      {
+        "quote": "The relationship between the great generalizations and the behaviour of particular things has always been the biggest trick in science. Leonardo managed it through visualization.",
+        "page": "139",
+        "context": "Kemp after Leonardo’s rule of branching in trees",
+        "whyItMatters": "Links science and painting: the *Mona Lisa* is ‘at once a demonstration of universals and a picture of particulars’."
+      },
+      {
+        "quote": "It did not cross his mind that a different kind of mathematics might be required, and a different set of basic assumptions about dynamics.",
+        "page": "158",
+        "context": "Kemp on the limits of Leonardo’s critique of received wisdom",
+        "whyItMatters": "Use it to explain why Leonardo was not the founder of modern science, and what Galileo would add."
+      }
+    ],
+    "beforeYouRead": [
+      "Did Leonardo dissect corpses in secret, defying the Church? What kind of evidence would settle it?",
+      "In what sense can a human body be a machine—and a machine a ‘body’?",
+      "If a human being is a ‘lesser world’, what follows about how the earth works?",
+      "Can a drawing be an experiment? How?",
+      "What would Leonardo have needed in order to do what Galileo later did?"
+    ],
+    "checkYourself": [
+      {
+        "q": "How many complete human dissections did Leonardo probably perform, and what does the evidence suggest about their legality?",
+        "a": "Probably only one fully documented whole-body dissection: the ‘centenarian’ whose ‘sweet death’ he witnessed at Santa Maria Nuova, winter 1507–8, presumably under a hospital consent system and followed by burial. Kemp says such procedures were ‘more widely sanctioned than legend suggests’; most of his other work used body parts or animals.",
+        "pages": "93–94"
+      },
+      {
+        "q": "Why does Kemp call Leonardo’s anatomy ‘functional’ rather than ‘descriptive’, and what problem did that create?",
+        "a": "Leonardo always read form in terms of its function within natural law, inside inherited ancient medicine (humours, animal and vital spirits). Confident of a function, he could suppose a structure existed—even drawing a non-existent duct from the spinal cord to the penis.",
+        "pages": "94–95"
+      },
+      {
+        "q": "What did Leonardo work out about the aortic valve, and why does Kemp rate it so highly?",
+        "a": "He showed the three cusps opening as the (now four-chambered) heart contracts, then spiral vortices of blood reinflating them and snapping the valve shut; he even planned a glass model. Kemp says ‘for once’ he raised anatomy to the level of maths, and modern imaging confirms it.",
+        "pages": "108–112"
+      },
+      {
+        "q": "What were the ‘elements of machines’, and how do they reflect the body–machine analogy?",
+        "a": "Standard components—ring bearings, axles, hinges, gears, ratchets, cams, couplings, springs—designed with correct mathematics so they could be recombined into any new machine ‘body’. Earlier engineers had concentrated on complete machines.",
+        "pages": "123"
+      },
+      {
+        "q": "How did Leonardo’s approach to human flight change between its two main phases?",
+        "a": "Before 1490 he designed flapping ornithopters with bird-like wing skeletons and leg-powered pedals, then realized they would not work. Back in Florence (Turin codex, 1505) he studied soaring birds of prey and turned to active gliding, steering with wings, tail and the pilot’s centre of gravity.",
+        "pages": "125–127"
+      },
+      {
+        "q": "According to Kemp, what was new about Leonardo’s use of the microcosm?",
+        "a": "Not the idea, which was common ancient and medieval property (Plato, Seneca; Leonardo named Ptolemy), but its visual expression: drawn analogies such as heart/seed, tree/bronchi and water/hair made representation a ‘theoretical lever’ applicable at any scale.",
+        "pages": "132–136"
+      },
+      {
+        "q": "How did Leonardo’s explanation of mountain springs change, and what does the change show?",
+        "a": "He first explained springs by microcosmic analogy (sap from a cut vine; an earthly ‘nosebleed’), then tested siphons, still-like condensation and solar heat, and finally settled on rain gathered on the mountain heights. It shows his later demand for specific mechanisms rather than analogy.",
+        "pages": "154–155"
+      },
+      {
+        "q": "Why did Leonardo reject the biblical Flood as the explanation of fossil shells on mountains?",
+        "a": "Shells lay in distinct strata (many inundations at different levels), did not reach the summits the Flood had covered, showed signs of having lived where found, could not have crawled so far in 150 days, and no sea creatures were stranded in high lakes. He also dismissed ‘sports’ of nature.",
+        "pages": "159–160"
+      }
+    ],
+    "bigPicture": [
+      "Craft and practical knowledge: Kemp’s Leonardo, like Francesco di Giorgio and Brunelleschi before him, shows Renaissance artist-engineers producing knowledge of nature through drawing, machines and water management—one root of the later fusion of theory and practice.",
+      "Continuity vs. revolution: Leonardo stays inside Galenic physiology, Aristotelian elements and dynamics, medieval impetus and the Prime Mover. Like Kuhn’s Copernicus (Week 9), the innovator remains tied to the old framework; the conceptual reform of dynamics waits for Galileo (Week 10).",
+      "Historiography / what is science: Kemp warns against the legend of a lone ‘modern’ prophet—the glider worked ‘for the wrong reasons’, the Arno fiasco was not his idea, the illicit-dissection story is overblown—a lesson against Whig history.",
+      "Patronage: engineering paid better and ranked higher than painting at court; Leonardo’s career (Sforza Milan, Venice in 1500, Florence under Machiavelli, the French king) shows practical knowledge sold to patrons—compare Biagioli’s Galileo.",
+      "Science and religion: sanctioned dissections and an evidence-based rejection of the Flood as the cause of fossils complicate simple ‘conflict’ narratives."
+    ],
+    "examAngles": [
+      "ID on Leonardo or the microcosm: by looking at his anatomical and earth drawings, we see his theories were traditional but his visual method was new—significant because Renaissance innovation came through representation and craft, not only new ideas.",
+      "ID on the Codex Leicester or the ‘living earth’: written c. 1508 right after the dissection, yet his later work found that earth and body behave oppositely—an old framework eroded from within.",
+      "Essay on ‘Was there a Scientific Revolution?’: set Leonardo’s theory–practice fusion (fortifications, ‘elements of machines’) against his inability to imagine a new mathematics or dynamics.",
+      "Essay on artisans and science: use ‘second nature’, the elements of machines, the ‘Master of Water’ and the uccello, plus Francesco di Giorgio as precedent.",
+      "Essay on science and religion: the dissection legend vs. hospital consent; fossils vs. the Flood; the Prime Mover in his geology."
+    ]
+  },
+  "terms": [
+    {
+      "id": "leonardo",
+      "term": "Leonardo da Vinci",
+      "aka": [
+        "Leonardo"
+      ],
+      "category": "person",
+      "when": "1452–1519",
+      "year": 1452,
+      "importance": 3,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "continuity-vs-revolution",
+        "what-is-science",
+        "patronage-and-institutions"
+      ],
+      "identification": "Florentine-trained painter, anatomist and engineer (1452–1519) whose patrons included the Sforza court in Milan, Venice, Florence and the French king; he later worked in papal Rome. In Kemp’s account his anatomy, machines, flight studies, water engineering and geology formed one project built on the principle that nature fits form to function.",
+      "significance": [
+        {
+          "x": "Leonardo’s anatomical drawings of the heart, nerves and hand",
+          "y": "he barely changed the Galenic physiology he inherited, yet his drawing itself became a form of research and proof of how bodies work",
+          "z": "it shows that Renaissance innovation in knowing nature could come from new visual and artisanal methods rather than from new theories",
+          "pages": "94–97"
+        },
+        {
+          "x": "Leonardo’s mechanics and engineering in the light of Galileo’s later physics",
+          "y": "he already joined bookish physics to practical operations, yet never revised the Aristotelian laws of dynamics or imagined that a different mathematics was needed",
+          "z": "the Scientific Revolution’s fusion of theory and practice had Renaissance roots, but its decisive conceptual break came later, complicating heroic ‘genius’ narratives",
+          "pages": "118–119, 157–158"
+        },
+        {
+          "x": "Leonardo’s claim to be a man ‘without learning’ who relied only on ‘experience’",
+          "y": "he in fact struggled with shaky Latin to consult Seneca, Dante, Mondino and other ancient and medieval authors, and his frameworks stayed traditional",
+          "z": "Renaissance rhetoric of experience over books should not be taken at face value—early ‘empiricism’ was entangled with reliance on authority",
+          "pages": "96, 133–134"
+        }
+      ],
+      "keyFacts": [
+        "Learned his trade in Florence when Antonio Pollaiuolo and Andrea Verrocchio, masters of anatomy, dominated (p. 92)",
+        "Listed alongside Bramante as one of the top engineers at the Sforza court in Milan (p. 116)",
+        "Worked for Venice in 1500 after the fall of Ludovico il Moro; consulted by Florence on the Arno (pp. 144–145)",
+        "Probably only one complete human dissection: the ‘centenarian’, winter 1507–8 (p. 93)",
+        "Late in his career in papal Rome, a German technician denounced his dissections to the Pope (p. 93)",
+        "Claimed with ‘inverted pride’ to be ‘without learning’, yet laboured to read Latin authorities (pp. 133–134)"
+      ],
+      "keywords": [
+        [
+          "second nature"
+        ],
+        [
+          "microcosm",
+          "lesser world"
+        ],
+        [
+          "form to function",
+          "function",
+          "necessity"
+        ],
+        [
+          "anatomy",
+          "dissection"
+        ],
+        [
+          "engineer",
+          "machines"
+        ],
+        [
+          "drawing",
+          "visual"
+        ],
+        [
+          "galileo",
+          "aristotelian"
+        ]
+      ],
+      "related": [
+        "microcosm-macrocosm",
+        "body-machine",
+        "second-nature",
+        "drawing-as-research",
+        "erosion-of-received-wisdom",
+        "galileo"
+      ],
+      "pitfalls": [
+        "Don’t portray him as a lone modern scientist: Kemp stresses that he stayed within Galenic physiology and Aristotelian dynamics.",
+        "Don’t assume his dissections were secret or sacrilegious; the key one was apparently sanctioned through a hospital."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "91–164"
+        }
+      ]
+    },
+    {
+      "id": "decorum",
+      "term": "Decorum",
+      "aka": [
+        "fittingness of form to function (in painting)"
+      ],
+      "category": "concept",
+      "when": "15th century (stressed by Alberti)",
+      "year": 1435,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "what-is-science"
+      ],
+      "identification": "Renaissance rule of art, stressed by Leon Battista Alberti, that every figure be portrayed fittingly—appropriate to its character, social station, sex, age and emotional situation. Kemp glosses it as ‘the fittingness of form to function’; Leonardo invoked it to mock an over-violent Annunciation angel (possibly Botticelli’s).",
+      "significance": [
+        {
+          "x": "Kemp’s definition of artistic decorum as ‘the fittingness of form to function’",
+          "y": "the painter’s rule of decorum is the same principle Leonardo later found in nature’s design of bodies, machines and the earth",
+          "z": "it shows how Renaissance art theory supplied a framework through which an artist could investigate nature, linking the workshop to natural philosophy",
+          "pages": "91, 112, 132"
+        },
+        {
+          "x": "the demand by Ghiberti and Alberti that painters ‘know anatomy’ in order to portray figures properly",
+          "y": "anatomical knowledge was already a professional requirement for Florentine artists before Leonardo, a tool for rendering bodies with decorum",
+          "z": "it locates one origin of Renaissance anatomy in artisans’ workshops rather than only in universities and medical texts",
+          "pages": "91–92"
+        }
+      ],
+      "keyFacts": [
+        "The key properties of painted figures were spirituality, beauty and decorum (p. 91)",
+        "Alberti stressed that decorum was crucial for the painter (p. 91)",
+        "Leonardo mocked an Annunciation whose angel seemed to want to ‘chase Our Lady out of her room’ (p. 92)",
+        "Kemp suggests Botticelli may have been the unnamed offender (p. 92)",
+        "Ghiberti, sculptor of the Porta del Paradiso, wrote in his *Commentaries* that the painter should ‘know anatomy’ (p. 92)",
+        "Secular heroes and villains also had to be shown ‘true to type’ (p. 92)"
+      ],
+      "keywords": [
+        [
+          "decorum"
+        ],
+        [
+          "alberti"
+        ],
+        [
+          "form to function",
+          "fittingness",
+          "fitting"
+        ],
+        [
+          "annunciation",
+          "botticelli"
+        ],
+        [
+          "ghiberti",
+          "know anatomy"
+        ],
+        [
+          "character",
+          "station",
+          "age"
+        ]
+      ],
+      "related": [
+        "form-and-function",
+        "leonardo",
+        "functional-anatomy"
+      ],
+      "pitfalls": [
+        "Decorum is not mere politeness: it is the match of a figure’s form, gesture and expression to its character and situation."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "91–92"
+        }
+      ]
+    },
+    {
+      "id": "functional-anatomy",
+      "term": "Leonardo’s functional anatomy and its traditional framework",
+      "aka": [
+        "anatomy as ‘functional’ not ‘descriptive’",
+        "four humours",
+        "animal and vital spirits"
+      ],
+      "category": "concept",
+      "when": "c. 1489–1510s",
+      "year": 1489,
+      "importance": 2,
+      "themes": [
+        "continuity-vs-revolution",
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "Kemp’s characterization of Leonardo’s anatomy as ‘functional’ rather than ‘descriptive’: he read every form through its function within natural law, inside a framework inherited from ancient medicine—four humours, four temperaments, animal and vital spirits, and (for a long time) a two-chambered heart.",
+      "significance": [
+        {
+          "x": "the duct Leonardo drew linking the spinal cord to the penis to carry vital spirits into the sperm",
+          "y": "confidence about a function could lead him to supply structures that do not exist",
+          "z": "observation is theory-laden—‘Seeing, as always, is a highly directed business’—so dissection alone did not overturn inherited physiology",
+          "pages": "94–95"
+        },
+        {
+          "x": "the persistence of the two-chambered heart, a womb with ‘horns’ and a cow’s placenta in his drawings",
+          "y": "the champion of ‘experience’ over book learning kept standard textbook views and animal-based anatomy even after his human dissection",
+          "z": "it undercuts the myth of Renaissance observation sweeping away ancient authority and supports a picture of gradual rather than revolutionary change",
+          "pages": "94, 105–106"
+        }
+      ],
+      "keyFacts": [
+        "Framework from ancient medicine: four humours and four temperaments—his ‘four universal conditions of man’ (p. 95)",
+        "Health meant ‘balance’ of the humours, a point he made in writing to the cathedral authorities (p. 95)",
+        "‘Animal’ spirits ran in the medulla of the nerves, ‘vital’ spirits in the blood (pp. 95–96, 104)",
+        "Blood ‘ebbed and flowed’; Harvey’s circulation was ‘long in the future’ (p. 95)",
+        "His greatest brain and heart studies used organs of an ungulate, probably an ox (p. 94)",
+        "Also dissected a horse (for the Sforza equestrian monument), a bird’s wing and a bear’s foot (p. 94)",
+        "Kept the two-chambered heart ‘for a long time’ before switching to four chambers (pp. 94, 105, 109)"
+      ],
+      "keywords": [
+        [
+          "functional",
+          "function"
+        ],
+        [
+          "humours",
+          "humors"
+        ],
+        [
+          "spirits",
+          "vital spirits",
+          "animal spirits"
+        ],
+        [
+          "two-chambered",
+          "two chambers",
+          "two-chamber"
+        ],
+        [
+          "ox",
+          "animal"
+        ],
+        [
+          "traditional",
+          "received wisdom",
+          "ancient medicine"
+        ]
+      ],
+      "related": [
+        "centenarian-dissection",
+        "mondino-de-luzzi",
+        "aortic-valve-studies",
+        "body-machine",
+        "galen"
+      ],
+      "pitfalls": [
+        "Don’t claim Leonardo discovered the circulation of the blood—Kemp says Harvey’s circulation was ‘long in the future’.",
+        "‘Functional’ here means interpreting forms by their purpose, not modern physiology."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "93–106"
+        }
+      ]
+    },
+    {
+      "id": "centenarian-dissection",
+      "term": "Dissection of the ‘centenarian’",
+      "aka": [
+        "the vecchio (‘old man’)",
+        "Santa Maria Nuova autopsy"
+      ],
+      "category": "event",
+      "when": "winter 1507–8",
+      "year": 1507,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "experiment-and-evidence",
+        "patronage-and-institutions"
+      ],
+      "identification": "Leonardo’s one fully documented, comprehensive dissection of a whole human body—probably his only one—carried out in winter 1507–8 at the Hospital of Santa Maria Nuova in Florence on an old man (vecchio) who claimed to be 100 and whose ‘sweet death’ Leonardo had witnessed.",
+      "significance": [
+        {
+          "x": "the hospital setting and apparent consent behind the centenarian’s autopsy",
+          "y": "Leonardo’s most famous dissection was probably sanctioned through the hospital and followed by burial, not a secret, sacrilegious act",
+          "z": "it challenges the conflict myth of science versus religion: Renaissance anatomy operated within accepted institutions more than legend suggests",
+          "pages": "93"
+        },
+        {
+          "x": "Leonardo’s later diagnosis of why the centenarian died",
+          "y": "he blamed silting of the vessel encircling the heart—and contrasted this with the earth, whose waters enlarge their cavities instead of silting them up",
+          "z": "it shows dissection feeding his geology, and marks where his microcosm analogy began to break down",
+          "pages": "132, 156"
+        }
+      ],
+      "keyFacts": [
+        "Winter 1507–8, Hospital of Santa Maria Nuova (p. 93)",
+        "Subject claimed to be 100; Leonardo calls him the vecchio, ‘old man’ (p. 93)",
+        "Probably his only complete human dissection; others covered particular parts or systems (pp. 93–94)",
+        "Presumably part of a hospital system of consent, followed ‘no doubt’ by burial (p. 93)",
+        "Results fed the ‘great lady’ composite (Plate 8), where the heart is still two-chambered (pp. 104–105)",
+        "The Codex Leicester’s earth–body passage was written c. 1508, ‘in the wake of’ this dissection (p. 132)",
+        "Death attributed to silting of the vessel that encircles the heart (p. 156)"
+      ],
+      "keywords": [
+        [
+          "1507",
+          "1508"
+        ],
+        [
+          "santa maria nuova",
+          "hospital"
+        ],
+        [
+          "centenarian",
+          "vecchio",
+          "old man",
+          "100"
+        ],
+        [
+          "sweet death"
+        ],
+        [
+          "consent",
+          "sanctioned"
+        ],
+        [
+          "silting",
+          "silted",
+          "silt"
+        ]
+      ],
+      "related": [
+        "functional-anatomy",
+        "great-lady-anatomy",
+        "codex-leicester",
+        "veins-of-water",
+        "leonardo"
+      ],
+      "pitfalls": [
+        "Not illicit grave-robbing: Kemp says such procedures were ‘more widely sanctioned than legend suggests’.",
+        "The denunciation to the Pope by a German technician came late in his career in Rome; Kemp says the records ‘tell a generally different story’ from the legend."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "93–105, 132, 156"
+        }
+      ]
+    },
+    {
+      "id": "mondino-de-luzzi",
+      "term": "Mondino de’ Luzzi (Mundinus)",
+      "aka": [
+        "Mundinus",
+        "Mondino"
+      ],
+      "category": "person",
+      "when": "c. 1270–1326 (Bologna); his text still standard c. 1500",
+      "year": 1270,
+      "importance": 1,
+      "themes": [
+        "authority-and-credibility",
+        "transmission-and-translation",
+        "experiment-and-evidence"
+      ],
+      "identification": "Medieval Bolognese anatomist (c. 1270–1326) whose anatomical text, known to Leonardo, served as the handbook for ritualized dissections in anatomy theatres. It gave basic descriptions and only rudimentary illustrations of the main organs; Leonardo argued with ‘Mundinus’ about the testes’ role in generating sperm.",
+      "significance": [
+        {
+          "x": "the contrast between Mondino’s text-led, ritualized dissections and Leonardo’s anatomical drawings",
+          "y": "Leonardo’s break lay less in new physiology than in visual exposition—sections, transparencies and ‘exploded’ views that Mondino’s rudimentary images lacked",
+          "z": "changes in representation, not just observation, could transform how knowledge of the body was produced and transmitted",
+          "pages": "96–97"
+        },
+        {
+          "x": "Leonardo’s marginal argument with Mundinus’ textbook on the ‘great lady’ sheet",
+          "y": "the self-styled man of ‘experience’ still conducted his anatomy in dialogue with a medieval textbook authority",
+          "z": "it illustrates continuity between medieval university medicine and Renaissance investigation rather than a clean break",
+          "pages": "105"
+        }
+      ],
+      "keyFacts": [
+        "His text ‘regularly served as a handbook for ritualized dissections in an anatomy theatre’ (p. 96)",
+        "Offered basic descriptions and ‘rudimentary illustrations’ of the organs’ shape and location (p. 96)",
+        "Nothing in it was ‘remotely like’ Leonardo’s ‘compelling plastic visions’ (p. 96)",
+        "Leonardo’s notes on the ‘great lady’ sheet argue with Mundinus about the testes and sperm (p. 105)"
+      ],
+      "keywords": [
+        [
+          "mondino",
+          "mundinus"
+        ],
+        [
+          "anatomy theatre",
+          "anatomy theater"
+        ],
+        [
+          "ritualized",
+          "ritual"
+        ],
+        [
+          "handbook",
+          "textbook"
+        ],
+        [
+          "rudimentary",
+          "illustrations"
+        ]
+      ],
+      "related": [
+        "functional-anatomy",
+        "drawing-as-research",
+        "great-lady-anatomy"
+      ],
+      "pitfalls": [
+        "Kemp does not say Leonardo rejected Mondino wholesale—he used and argued with the text."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "96–97, 105"
+        }
+      ]
+    },
+    {
+      "id": "drawing-as-research",
+      "term": "Drawing as research (the image over the word)",
+      "aka": [
+        "superiority of the image over the word",
+        "visual demonstration",
+        "‘exploded’ views"
+      ],
+      "category": "method",
+      "when": "c. 1489–1510s",
+      "year": 1489,
+      "importance": 3,
+      "themes": [
+        "experiment-and-evidence",
+        "what-is-science",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "Kemp’s argument that Leonardo’s draughtsmanship served ‘both as a mode of representation and as a form of research’: through solid, sectioned, transparent, ‘exploded’ and line-diagram views he tested every later technique of anatomical illustration, and he insisted that drawing conveys what words cannot.",
+      "significance": [
+        {
+          "x": "Leonardo’s ‘exploded’ drawings of the neck vertebrae and his reduction of muscles to strings",
+          "y": "his anatomical drawing used techniques that later became ‘standard in manuals of machinery’, so drawing a body was itself mechanical analysis",
+          "z": "art, engineering and anatomy shared one visual method, making the artist’s skill a tool for producing knowledge of nature",
+          "pages": "101–103"
+        },
+        {
+          "x": "Leonardo’s challenge, ‘With what words O writer will you describe with similar perfection the entire configuration that the drawing here does?’",
+          "y": "his case for images in anatomy was the same argument by which he raised painting above poetry, aimed against medicine’s traditional avoidance of illustration",
+          "z": "debates about the status of art shaped scientific method—the authority of the image, not just of observation, was at stake",
+          "pages": "103–104"
+        },
+        {
+          "x": "the heart-and-seed and water-and-hair analogies worked out on Leonardo’s sheets",
+          "y": "drawing an analogy rather than writing it made its force ‘self-evident’ and turned representation into a ‘theoretical lever’ across scales",
+          "z": "it explains both the power of Leonardo’s visual science and its limits as explanation",
+          "pages": "134–136"
+        }
+      ],
+      "keyFacts": [
+        "Draughtsmanship as ‘a mode of representation and … a form of research’ (p. 96)",
+        "Every technique of anatomical illustration used in textbooks up to the 19th century was ‘precociously tested’ by Leonardo (p. 97)",
+        "Brachial plexus drawing ‘as necessary to good draughtsmen as is the declension of latin vocabulary to good grammarians’ (p. 99)",
+        "Verbal description is ‘tiresome and confusing’; the more minutely you describe, the more you ‘lead away from the thing described’ (p. 103)",
+        "On the foetus sheet he notes that no picture can match the ‘relief’ of binocular vision (p. 108)",
+        "Pricked outlines to transfer drawings to new sheets (pp. 106, 147)"
+      ],
+      "keywords": [
+        [
+          "drawing",
+          "draughtsmanship",
+          "draftsmanship"
+        ],
+        [
+          "form of research",
+          "research",
+          "experiment"
+        ],
+        [
+          "image",
+          "word",
+          "words"
+        ],
+        [
+          "exploded"
+        ],
+        [
+          "painting",
+          "poetry"
+        ],
+        [
+          "section",
+          "sectioned",
+          "transparent"
+        ]
+      ],
+      "related": [
+        "leonardo",
+        "body-machine",
+        "microcosm-macrocosm",
+        "mondino-de-luzzi",
+        "branching-rule"
+      ],
+      "pitfalls": [
+        "Not mere illustration of findings made elsewhere—Kemp says the act of drawing often ‘becomes an experiment in form and function’."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "96–108, 134–136"
+        }
+      ]
+    },
+    {
+      "id": "body-machine",
+      "term": "The body as machine (the ‘nervous machine’)",
+      "aka": [
+        "human machine",
+        "body-machine",
+        "l’homme machine"
+      ],
+      "category": "concept",
+      "when": "c. 1489–1510s (esp. the 1510 anatomical series)",
+      "year": 1510,
+      "importance": 3,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "mathematics-and-nature",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Leonardo’s treatment of the living body as a mechanism obeying the same laws as machines: nerves as ‘cords’ continuous with tendons and muscles, teeth set on the levers of the jaw, the hand as ‘the instrument of instruments’, neck muscles like a mast’s stays—making the human being ‘literally a nervous machine’.",
+      "significance": [
+        {
+          "x": "Leonardo’s comparison of the neck muscles that hold up the head with the stays that stabilize a boat’s mast",
+          "y": "the same mechanical ‘Necessity’ governed biceps, jaws, breathing ribs and ship’s rigging, so anatomy and engineering were one science",
+          "z": "Renaissance artisan-engineers carried mechanical reasoning into the study of life long before the mechanical philosophy",
+          "pages": "122"
+        },
+        {
+          "x": "Leonardo’s view that mechanics alone could not capture ‘the glory of the human machine’",
+          "y": "his body-machine was still animated by spirits, the soul and generation—even a perfect artificial bird would lack ‘nothing but the soul of man’",
+          "z": "it separates his vision from later mechanism such as Descartes’ animal automata and shows older vitalist ideas framing his mechanics",
+          "pages": "104, 127–129"
+        },
+        {
+          "x": "the hierarchy Leonardo drew between nerves, the sensus communis and the soul",
+          "y": "he modelled the body’s chain of command on the courts he served: the sensus communis serves the soul ‘as the captain serves his lord’",
+          "z": "social and political experience at court shaped a Renaissance model of nature",
+          "pages": "98"
+        }
+      ],
+      "keyFacts": [
+        "Nerves called chorde (cords), continuous with the tendons and the fibre of the muscles (p. 99)",
+        "Nerves carry il concetto dell’anima (‘the purpose of the mind’) to face and limbs—St James and Judas in the *Last Supper* (p. 99)",
+        "1510 series on bones, muscles and tendons, when he meant ‘to make an end of all this anatomy’ (p. 99)",
+        "Found that the biceps turns the lower arm (p. 101)",
+        "The hand: ‘the instrument of instruments’ in the Aristotelian tradition; Galen praised its flexor tendons as divine design (p. 101)",
+        "Teeth: crunchers near the jaw’s fulcrum, cutters at its weaker distal end (p. 98)",
+        "Later echoes: Descartes’ animal automata; Vaucanson’s grain-digesting duck in 18th-century Paris (pp. 128–129)"
+      ],
+      "keywords": [
+        [
+          "machine",
+          "mechanism",
+          "mechanical"
+        ],
+        [
+          "nervous machine"
+        ],
+        [
+          "lever",
+          "levers"
+        ],
+        [
+          "tendons",
+          "cords",
+          "chorde"
+        ],
+        [
+          "necessity"
+        ],
+        [
+          "soul",
+          "spirits"
+        ],
+        [
+          "instrument of instruments",
+          "hand"
+        ]
+      ],
+      "related": [
+        "form-and-function",
+        "elements-of-machines",
+        "drawing-as-research",
+        "uccello",
+        "functional-anatomy",
+        "descartes"
+      ],
+      "pitfalls": [
+        "Don’t equate it with Descartes’ later mechanism: Leonardo’s body-machine still had spirits and a soul."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "97–104, 122–130"
+        }
+      ]
+    },
+    {
+      "id": "form-and-function",
+      "term": "‘Necessity’ and the fitting of form to function",
+      "aka": [
+        "Necessity",
+        "nature does nothing in vain",
+        "form and function"
+      ],
+      "category": "concept",
+      "when": "c. 1489–1510s",
+      "year": 1489,
+      "importance": 2,
+      "themes": [
+        "mathematics-and-nature",
+        "craft-and-practical-knowledge",
+        "what-is-science"
+      ],
+      "identification": "Leonardo’s guiding principle that nature designs every form to fit its function—in her inventions ‘nothing is lacking and nothing is superfluous’—under the rule of ‘Necessity’ (natural law). It drove his 1489 skull studies, his anatomy and engineering, and his laws of branching and flow.",
+      "significance": [
+        {
+          "x": "the 1489 skull studies, in which Leonardo recorded every bump because ‘nature does nothing in vain’",
+          "y": "a purpose-based assumption, not neutral observation, led him to record new features such as the frontal sinus",
+          "z": "Aristotelian-style teleology could be productive for Renaissance investigation, complicating stories that pit science against purpose",
+          "pages": "97"
+        },
+        {
+          "x": "Leonardo’s use of ‘Necessity’ to judge both nature’s designs and human inventions",
+          "y": "the rule that explained the aortic valve and branching bronchi also bound the engineer to design with ‘no redundancy and no insufficiency’",
+          "z": "one natural-law principle unified Leonardo’s art, anatomy and engineering—the core of Kemp’s argument",
+          "pages": "109, 112, 138"
+        }
+      ],
+      "keyFacts": [
+        "Nature’s inventions are more ‘beautiful’, ‘appropriate’ and ‘direct’ than ours, ‘because in her inventions nothing is lacking and nothing is superfluous’ (p. 97)",
+        "1489 skull series: the frontal sinus recorded for the first time (p. 97)",
+        "The skull’s geometric centre placed where sensory impulses converge (p. 98)",
+        "‘Great design was both functional and beautiful’ (pp. 97–98)",
+        "‘Necessity’ rules the heart valve, machines and branching systems (pp. 109, 112, 122, 138)"
+      ],
+      "keywords": [
+        [
+          "necessity"
+        ],
+        [
+          "form",
+          "function"
+        ],
+        [
+          "nothing superfluous",
+          "nothing is lacking",
+          "in vain"
+        ],
+        [
+          "skull",
+          "1489"
+        ],
+        [
+          "natural law"
+        ],
+        [
+          "frontal sinus"
+        ]
+      ],
+      "related": [
+        "decorum",
+        "body-machine",
+        "second-nature",
+        "branching-rule",
+        "aortic-valve-studies",
+        "teleology"
+      ],
+      "pitfalls": [
+        "‘Necessity’ here means natural law and fitness of design, not chance or mere compulsion."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "97–98, 109–113, 122, 138"
+        }
+      ]
+    },
+    {
+      "id": "great-lady-anatomy",
+      "term": "Composite anatomy of the ‘great lady’ (Plate 8)",
+      "aka": [
+        "the ‘great lady’ drawing",
+        "composite female anatomy"
+      ],
+      "category": "object",
+      "when": "c. 1508",
+      "year": 1508,
+      "importance": 2,
+      "themes": [
+        "experiment-and-evidence",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Leonardo’s ambitious composite drawing of a woman’s internal anatomy (Kemp’s Plate 8), drawing on the 1507–8 ‘centenarian’ dissection and combining solid, sectioned and transparent organs. Kemp calls it his closest approach to a complete map of the ‘lesser world’, though his graphic techniques ‘collapse’ under the ambition.",
+      "significance": [
+        {
+          "x": "details of the ‘great lady’ drawing such as its two-chambered heart and cellular womb with external ‘horns’",
+          "y": "although built on a real dissection—of a male subject—it still followed standard traditional views",
+          "z": "even Leonardo’s most empirical work was organized by inherited theory, supporting gradual rather than revolutionary change",
+          "pages": "105"
+        },
+        {
+          "x": "Kemp’s comparison of the drawing’s interior to an antique Venus or the Mona Lisa",
+          "y": "Leonardo idealized internal organs just as he idealized outer beauty, seeking the ideal form beneath individual variation rather than a raw record",
+          "z": "his anatomy was shaped by artistic ideals—Kemp even calls the sheet a preparatory study for the *Mona Lisa*",
+          "pages": "105–106, 149–150"
+        }
+      ],
+      "keyFacts": [
+        "His closest approach to a complete map of the ‘lesser world’ (p. 104)",
+        "Forms solid, sectioned, transparent, or both sectioned and transparent (p. 105)",
+        "Margin notes argue with Mundinus about the testes and speculate on cycles of birth and decay (p. 105)",
+        "Many details drawn from the dissection of the aged male ‘centenarian’ (p. 105)",
+        "Heart still two-chambered—‘an idea he was shortly to abandon’; womb with external ‘horns’ (p. 105)",
+        "Promised views from the side and rear and pricked the outlines for transfer; no sign the set was completed (p. 106)"
+      ],
+      "keywords": [
+        [
+          "great lady",
+          "female anatomy",
+          "woman"
+        ],
+        [
+          "lesser world",
+          "microcosm"
+        ],
+        [
+          "two-chambered",
+          "two chambers"
+        ],
+        [
+          "horns",
+          "womb"
+        ],
+        [
+          "ideal",
+          "venus",
+          "mona lisa"
+        ],
+        [
+          "transparent",
+          "sectioned"
+        ]
+      ],
+      "related": [
+        "centenarian-dissection",
+        "microcosm-macrocosm",
+        "mona-lisa",
+        "functional-anatomy",
+        "drawing-as-research"
+      ],
+      "pitfalls": [
+        "Many of its details come from the dissection of the aged male centenarian, not from a woman’s body."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "104–106, 149–150"
+        }
+      ]
+    },
+    {
+      "id": "aortic-valve-studies",
+      "term": "Studies of the aortic valve",
+      "aka": [
+        "‘pulmonary aortic valve’ (Kemp’s phrase)",
+        "heart valve studies",
+        "vortices of blood"
+      ],
+      "category": "object",
+      "when": "after the 1507–8 dissection (c. 1510–13)",
+      "year": 1512,
+      "importance": 3,
+      "themes": [
+        "mathematics-and-nature",
+        "experiment-and-evidence",
+        "historiography"
+      ],
+      "identification": "Leonardo’s analysis, using animal (probably ox) hearts, of the three-cusp valve in the narrowing neck of the aorta: blood thrust from the now four-chambered heart opens the cusps, then spiral vortices reinflate them and snap the valve shut. He planned a glass model with artificial membranes.",
+      "significance": [
+        {
+          "x": "Leonardo’s geometric account of how vortices of blood close the aortic valve",
+          "y": "‘for once’ he raised anatomical explanation ‘to the level of maths’, writing ‘Let no one who is not a mathematician read my principles’, paraphrasing Plato",
+          "z": "it shows the Renaissance ideal of mathematizing nature reaching living bodies, linking anatomy to the mathematical sciences",
+          "pages": "108–109"
+        },
+        {
+          "x": "modern imaging of the vortices in the neck of the aorta",
+          "y": "Leonardo’s account proved right—he had learnt ‘all that is needed’ to work out the mechanics of the kind of artificial valve that extended Kemp’s mother’s life",
+          "z": "it resists dismissing Renaissance work as ‘pre-scientific’, while also showing how tempting it is for historians to judge by present standards",
+          "pages": "109–112"
+        }
+      ],
+      "keyFacts": [
+        "Kemp: ‘the most fully satisfying’ of his anatomical expositions in functional terms (p. 108)",
+        "Three-cusp valve in the narrowing neck of the aorta—‘a piece of solid geometry in action’ (p. 108)",
+        "Heart now shown with four chambers (p. 109)",
+        "Cusps open to a triangular aperture; spiral turbulence reinflates them and snaps the valve shut (p. 109)",
+        "Planned a model in glass with artificial membranes (p. 109)",
+        "Drawings at Windsor: six views of the valve (RL 19079v) and vortices in the aorta (RL 19117v) (pp. 110–111)",
+        "Recent imaging revealed his ‘extraordinary insight’ (pp. 109–112)"
+      ],
+      "keywords": [
+        [
+          "aortic valve",
+          "aorta",
+          "valve"
+        ],
+        [
+          "vortices",
+          "vortex",
+          "spiral"
+        ],
+        [
+          "three cusps",
+          "cusps"
+        ],
+        [
+          "glass model"
+        ],
+        [
+          "mathematician",
+          "maths",
+          "geometry"
+        ],
+        [
+          "four chambers",
+          "ox"
+        ]
+      ],
+      "related": [
+        "functional-anatomy",
+        "form-and-function",
+        "body-machine",
+        "drawing-as-research"
+      ],
+      "pitfalls": [
+        "Not a discovery of the circulation of the blood (Harvey’s, ‘long in the future’), but a mechanical analysis of one valve.",
+        "His greatest heart studies used animal (probably ox) hearts, not the centenarian’s."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "94, 108–112"
+        }
+      ]
+    },
+    {
+      "id": "second-nature",
+      "term": "‘Second nature’",
+      "aka": [
+        "artist and engineer as a second nature in the world"
+      ],
+      "category": "concept",
+      "when": "Leonardo’s notebooks (c. 1490s–1510s)",
+      "year": 1500,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "what-is-science"
+      ],
+      "identification": "Leonardo’s ideal that the painter and the engineer, by learning how nature fits forms to functions and obeying her laws, become a ‘second nature’ in the world—making new things nature never made, such as the crossbow, since ‘the works that the eye commands of the hands are infinite’.",
+      "significance": [
+        {
+          "x": "Leonardo’s point that there is no crossbow to be found in nature",
+          "y": "for Leonardo artist and engineer were ‘at one’: both create new things from nature’s inner workings rather than copying her products",
+          "z": "it erases the old divide between imitating nature and knowing nature, giving craft a claim to natural knowledge",
+          "pages": "112–113"
+        },
+        {
+          "x": "the Deluge drawings, which Kemp treats as the culmination of Leonardo’s ‘second nature’",
+          "y": "every faculty of the ‘second nature’—eye and intellect, fantasia and memoria, invenzione and ragione, volontà and disegno—works together to recreate the earth’s elemental drama",
+          "z": "Leonardo’s science and art drew on the same mental powers, so his ‘science’ was inseparable from imagination",
+          "pages": "164"
+        }
+      ],
+      "keyFacts": [
+        "No crossbow in nature: human inventions go beyond ‘merely aping nature’ (p. 112)",
+        "‘The constituent parts of nature are finite, but the works that the eye commands of the hands are infinite’ (p. 113)",
+        "The engineer respects ‘the absolute sovereignty’ of nature’s law (p. 113)",
+        "Whoever could master the skies could claim to be a ‘second nature’ (p. 124)",
+        "The Deluge drawings deploy the whole ‘kit of attributes’ of the second nature (p. 164)"
+      ],
+      "keywords": [
+        [
+          "second nature"
+        ],
+        [
+          "crossbow"
+        ],
+        [
+          "finite",
+          "infinite"
+        ],
+        [
+          "artist",
+          "engineer"
+        ],
+        [
+          "inner workings",
+          "imitating",
+          "imitate"
+        ]
+      ],
+      "related": [
+        "form-and-function",
+        "uccello",
+        "elements-of-machines",
+        "deluge-drawings",
+        "leonardo"
+      ],
+      "pitfalls": [
+        "It does not mean copying nature: Kemp stresses making new things on the basis of nature’s laws."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "112–113, 124, 164"
+        }
+      ]
+    },
+    {
+      "id": "elements-of-machines",
+      "term": "‘Elements of machines’",
+      "aka": [
+        "machine elements",
+        "the book on the elements of machines"
+      ],
+      "category": "concept",
+      "when": "c. 1490s–1500s (e.g., Codex Madrid I)",
+      "year": 1495,
+      "importance": 3,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "mathematics-and-nature"
+      ],
+      "identification": "Leonardo’s planned treatise and design approach that broke machines into standard components—ring bearings, axles, hinges, gears, ratchets, cams, couplings, springs—each mathematically ‘right’ and universally applicable, to be recombined into any new machine ‘body’. Earlier engineers had concentrated on complete machines.",
+      "significance": [
+        {
+          "x": "Leonardo’s shift from designing whole machines to designing reusable components",
+          "y": "he treated machines like anatomies—‘bodies’ assembled from parts whose correct mathematics made them universally applicable",
+          "z": "the body–machine analogy generated a genuinely new, theory-driven approach to engineering design",
+          "pages": "123"
+        },
+        {
+          "x": "the note that ‘the book on the elements of machines’ should precede proofs about ‘the power of man and of other animals’",
+          "y": "Leonardo wrote it on a sheet of hand anatomy, planning to prove the mechanics of living bodies from machine elements",
+          "z": "it shows on a single page how anatomy and engineering formed one science for him",
+          "pages": "103, 112"
+        },
+        {
+          "x": "a pair of tongs made by a German technician to Leonardo’s design for a patron",
+          "y": "even a humble tool carried ‘an implicit lesson in theoretical mechanics’, yet such utilitarian items have mostly not survived",
+          "z": "surviving notebooks overrepresent theory—much of the practical engineering patrons paid for is lost",
+          "pages": "113, 123"
+        }
+      ],
+      "keyFacts": [
+        "Epigraph: ‘the book on the elements of machines … should precede proofs relating to the power of man and of other animals’ (p. 112)",
+        "The epigraph comes from his sheet of studies of the hand (Windsor RL 19009) (pp. 102–103)",
+        "Jack design, Codex Madrid I 26r: worm gear plus circular roller (‘ring’) bearing to cut friction (pp. 113–114)",
+        "Alternative bearing using rollers shaped like concave cotton reels (p. 115)",
+        "Components: ring bearings, axles, hinges, gears, ratchets, cams, couplings, springs (p. 123)",
+        "‘Previous engineers had concentrated on complete machines’ (p. 123)",
+        "Designed tongs, locks and jacks in his workshop for patrons (p. 113)"
+      ],
+      "keywords": [
+        [
+          "elements of machines",
+          "components",
+          "elements"
+        ],
+        [
+          "bearing",
+          "bearings",
+          "gears"
+        ],
+        [
+          "universal",
+          "universally"
+        ],
+        [
+          "complete machines",
+          "whole machines"
+        ],
+        [
+          "codex madrid",
+          "jack"
+        ],
+        [
+          "friction"
+        ]
+      ],
+      "related": [
+        "body-machine",
+        "second-nature",
+        "form-and-function",
+        "francesco-di-giorgio-martini",
+        "giant-crossbow"
+      ],
+      "pitfalls": [
+        "The point is a design principle (universal components), not modern mass production."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "103, 112–115, 123"
+        }
+      ]
+    },
+    {
+      "id": "francesco-di-giorgio-martini",
+      "term": "Francesco di Giorgio Martini",
+      "aka": [
+        "Francesco di Giorgio"
+      ],
+      "category": "person",
+      "when": "1439–1501",
+      "year": 1439,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "patronage-and-institutions"
+      ],
+      "identification": "Sienese painter, sculptor, architect and engineer (1439–1501), renowned for fortifications and lifting devices and employed by patrons such as Federigo da Montefeltro, Duke of Urbino. Leonardo’s senior colleague and ‘close precedent’: Leonardo owned and annotated one of his manuscripts, and they advised Pavia cathedral together in 1490.",
+      "significance": [
+        {
+          "x": "Francesco di Giorgio’s career as a painter-engineer courted by Siena and Urbino",
+          "y": "at Renaissance courts engineers were ‘far bigger fish than painters—unless the painter was both’, so engineering lifted Leonardo ‘into a league above’ picture-makers",
+          "z": "patronage hierarchies, not just curiosity, pulled artists toward technical and natural knowledge",
+          "pages": "115–116"
+        },
+        {
+          "x": "Leonardo’s reworking of Francesco’s fortress designs",
+          "y": "Leonardo’s novelty was insisting that military architecture follow set rules drawn from the laws of nature—a theory–practice marriage even Francesco had not conceived ‘in quite this way’",
+          "z": "it pinpoints Leonardo’s distinctive contribution within a shared tradition of artist-engineers",
+          "pages": "116–118"
+        }
+      ],
+      "keyFacts": [
+        "Painter, sculptor, architect and engineer, renowned for fortifications (pp. 115–116)",
+        "Served Federigo da Montefeltro, Duke of Urbino; Siena spent heavily to attract and keep him (p. 116)",
+        "Designed lifting devices, especially for raising large columns (p. 115)",
+        "Leonardo owned and annotated one of his manuscripts on architecture and engineering (p. 115)",
+        "He and Leonardo advised the Pavia cathedral authorities in 1490 (p. 115)",
+        "‘Notably interested in Aristotelian ideas’ (p. 118)"
+      ],
+      "keywords": [
+        [
+          "francesco di giorgio",
+          "francesco"
+        ],
+        [
+          "siena",
+          "sienese"
+        ],
+        [
+          "fortification",
+          "fortifications",
+          "fortress"
+        ],
+        [
+          "urbino",
+          "montefeltro"
+        ],
+        [
+          "pavia",
+          "1490"
+        ],
+        [
+          "lifting devices",
+          "lifting"
+        ]
+      ],
+      "related": [
+        "leonardo",
+        "military-architecture",
+        "elements-of-machines",
+        "patronage"
+      ],
+      "pitfalls": [
+        "Don’t present Leonardo as unique as an artist-engineer: Kemp calls Francesco ‘a close precedent’."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "115–118"
+        }
+      ]
+    },
+    {
+      "id": "military-architecture",
+      "term": "Leonardo’s fortification designs",
+      "aka": [
+        "military architecture",
+        "fortress design",
+        "fire lines"
+      ],
+      "category": "object",
+      "when": "c. 1490s–1500s",
+      "year": 1500,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "mathematics-and-nature",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Leonardo’s designs for walls, bastions and gun ports that rethought every part of a fortress against the ‘percussive’ blows of new artillery—maximizing fire lines so no ‘dead ground’ remained and using curved profiles so that shot struck only glancing blows (e.g., Codex Atlanticus 767r).",
+      "significance": [
+        {
+          "x": "the curved gun-port profiles designed to deflect shot like the ‘percussion’ of light on a face",
+          "y": "Leonardo treated cannon fire and light with the same geometry of impact, so fortress design became ‘dynamic trigonometry’",
+          "z": "his optics, painting and engineering shared one physics of percussion, unifying crafts we treat as separate",
+          "pages": "116–118"
+        },
+        {
+          "x": "Kemp’s comparison of Leonardo’s fortifications with Galileo’s later physics",
+          "y": "Leonardo already married ‘bookish physics and practical operations’, yet could not revise the Aristotelian laws of dynamics—that reform awaited Galileo’s mathematics",
+          "z": "the Scientific Revolution’s union of theory and practice had artisanal Renaissance roots, while its conceptual break came later",
+          "pages": "118–119"
+        }
+      ],
+      "keyFacts": [
+        "Every part of a fortress rethought against the ‘percussive’ blows of new-style artillery (p. 116)",
+        "Fire lines from bastions arranged so there is no ‘dead ground’ for the enemy (p. 116)",
+        "Curved profiles make shot glance off tangentially; canted gun ports already existed (p. 118)",
+        "Fig. 17: three alternative plans for a fortified wall, Codice atlantico 767r (p. 117)",
+        "Developed Francesco di Giorgio’s geometric dispositions of walls and bastions (p. 116)",
+        "Principle: invention ‘founded on set rules drawn from the relevant laws of nature’ (p. 118)"
+      ],
+      "keywords": [
+        [
+          "fortification",
+          "fortress",
+          "bastions"
+        ],
+        [
+          "artillery",
+          "cannon"
+        ],
+        [
+          "percussion",
+          "percussive"
+        ],
+        [
+          "glancing",
+          "deflect"
+        ],
+        [
+          "fire lines",
+          "dead ground"
+        ],
+        [
+          "galileo"
+        ]
+      ],
+      "related": [
+        "francesco-di-giorgio-martini",
+        "giant-crossbow",
+        "erosion-of-received-wisdom",
+        "leonardo",
+        "galileo"
+      ],
+      "pitfalls": [
+        "Kemp locates his innovation in the law-based principle, ‘not so much … in the details of his design’."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "116–119"
+        }
+      ]
+    },
+    {
+      "id": "giant-crossbow",
+      "term": "Giant crossbow design",
+      "aka": [
+        "Leonardo’s great crossbow"
+      ],
+      "category": "object",
+      "when": "Milanese period (c. 1480s–90s)",
+      "year": 1488,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "mathematics-and-nature",
+        "patronage-and-institutions"
+      ],
+      "identification": "Leonardo’s highly finished design for an enormous crossbow (Kemp’s Fig. 18) with sliding laminated arms and a carefully studied release mechanism, meant to hurl very heavy projectiles. Though he called war ‘beastly madness’, patrons’ wishes and the challenge of amplifying human power drew him into weapon design.",
+      "significance": [
+        {
+          "x": "Leonardo’s rule that a bowstring’s force is inversely proportional to the angle it makes at the point of withdrawal",
+          "y": "having no trigonometry to test it, he accepted it because it ‘feels right within his system of thought’",
+          "z": "Renaissance mechanics rested on proportional reasoning and conviction about nature’s order—an ‘aesthetics of dynamic law’—rather than on modern mathematical physics",
+          "pages": "120–122"
+        },
+        {
+          "x": "the modern television reconstruction whose bow limbs cracked",
+          "y": "the builders, not Leonardo, misjudged the laminations—he worked with wood technology ‘developed to levels no longer available’",
+          "z": "it warns against the presentist assumption that past craft knowledge was inferior to ours",
+          "pages": "119"
+        }
+      ],
+      "keyFacts": [
+        "War is ‘beastly madness’, yet he designed ever more destructive weapons (p. 119)",
+        "Looks like a ‘treatise’ design to impress patrons, but sketches of the release mechanism show practical seriousness (pp. 119–121)",
+        "Sliding laminations to stop the arms cracking (p. 119)",
+        "Force is not simply proportional to the depth of pull, because drawing back the arms upsets the geometry (pp. 120–121)",
+        "His rule: a string angle of 45° gives double the force of 90° (p. 122)",
+        "Also designed explosive shells (pp. 120–121)"
+      ],
+      "keywords": [
+        [
+          "crossbow"
+        ],
+        [
+          "laminations",
+          "laminated"
+        ],
+        [
+          "inversely proportional",
+          "angle"
+        ],
+        [
+          "trigonometry"
+        ],
+        [
+          "beastly madness",
+          "war"
+        ],
+        [
+          "television",
+          "reconstruction"
+        ]
+      ],
+      "related": [
+        "military-architecture",
+        "elements-of-machines",
+        "second-nature",
+        "erosion-of-received-wisdom"
+      ],
+      "pitfalls": [
+        "Not just a fantasy to impress patrons: Kemp shows he took the release mechanism ‘very seriously indeed’."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "119–122"
+        }
+      ]
+    },
+    {
+      "id": "uccello",
+      "term": "The uccello (Leonardo’s flying machine)",
+      "aka": [
+        "‘great bird’",
+        "ornithopter",
+        "flying machine"
+      ],
+      "category": "object",
+      "when": "before 1490 (ornithopters); 1505 (gliding studies)",
+      "year": 1490,
+      "importance": 3,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "experiment-and-evidence",
+        "historiography"
+      ],
+      "identification": "Leonardo’s long project to build a human-powered ‘great bird’ (uccello). Before 1490 he designed flapping ornithopters with bird-like wing skeletons and leg pedals; later, in Florence (Turin codex on bird flight, 1505), he turned to ‘active gliding’, controlling pitch and banking with wings, tail and the pilot’s centre of gravity.",
+      "significance": [
+        {
+          "x": "Leonardo’s study of birds and bats as models for flight",
+          "y": "rather than imitating birds literally like Daedalus, he analysed their principles—seeing that human arms lack a bird’s power-to-weight ratio—and redesigned around that limit",
+          "z": "it exemplifies the ‘second nature’ ideal of learning nature’s laws to invent rather than copy",
+          "pages": "125–127"
+        },
+        {
+          "x": "the 2003 flight of a glider built from one of Leonardo’s later wing designs",
+          "y": "the wing worked, exceeding the Wright brothers’ first attempts of 1900, yet Leonardo got ‘the right result for the wrong reasons’ and there is no evidence he built it",
+          "z": "it cautions against crediting Leonardo as a modern aeronautical scientist—success did not come from modern aerodynamic theory",
+          "pages": "127–129"
+        },
+        {
+          "x": "Leonardo’s plans to launch from Monte Cecceri and to test a wing secretly on the Corte Vecchia roof",
+          "y": "he sought immortal fame—‘filling the universe with stupor’—while dreading public derision, so he kept the project secret",
+          "z": "reputation and spectacle, not only technical curiosity, shaped Renaissance invention",
+          "pages": "124–125"
+        }
+      ],
+      "keyFacts": [
+        "Uccello = ‘great bird’; mastering the skies would make one a ‘second nature’ (pp. 123–124)",
+        "First flight to be ‘on the back of the great Swan’, i.e., from Monte Cecceri near Fiesole (p. 124)",
+        "Proposed testing over a lake with inflated wineskins as a life belt (p. 124)",
+        "Ornithopters before 1490: wooden bones, rope tendons, leather ligaments, leg power (pp. 125–126)",
+        "Turin codex on the flight of birds, dated 1505: soaring birds of prey, air vortices, centre of gravity, tail (p. 126)",
+        "‘A bird is an instrument working according to mathematical law’ (p. 127)",
+        "Knew nothing of aerofoil design ‘in the modern sense’; key feature was cloth wrapped over the leading edge (pp. 127–129)",
+        "Built by Skysport of Bedfordshire and flown by hang-glider champion Judy Leden on the Sussex Downs, 2003 (pp. 127–129)"
+      ],
+      "keywords": [
+        [
+          "uccello",
+          "great bird"
+        ],
+        [
+          "ornithopter",
+          "flapping"
+        ],
+        [
+          "gliding",
+          "glider",
+          "glide"
+        ],
+        [
+          "birds",
+          "bats"
+        ],
+        [
+          "1505",
+          "turin",
+          "flight of birds"
+        ],
+        [
+          "power-to-weight",
+          "weight"
+        ],
+        [
+          "wrong reasons"
+        ],
+        [
+          "monte cecceri",
+          "great swan"
+        ]
+      ],
+      "related": [
+        "second-nature",
+        "body-machine",
+        "roger-bacon",
+        "leonardo",
+        "erosion-of-received-wisdom"
+      ],
+      "pitfalls": [
+        "He did not plan to strap on feathered wings like Daedalus; he knew human arms were too weak for flapping flight.",
+        "There is no evidence he built or flew the design tested in 2003."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "123–129"
+        }
+      ]
+    },
+    {
+      "id": "roger-bacon",
+      "term": "Roger Bacon",
+      "aka": [],
+      "category": "person",
+      "when": "13th century (c. 1220–c. 1292)",
+      "year": 1220,
+      "importance": 1,
+      "themes": [
+        "continuity-vs-revolution",
+        "magic-and-the-occult",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "Thirteenth-century English Franciscan philosopher and theologian, counted among the medieval ‘magi’, whose quest for a universal science—embracing optics, dynamics and ingenious contrivances—inspired Leonardo. Bacon was famed for his desire to achieve man-powered flight.",
+      "significance": [
+        {
+          "x": "Kemp’s placing of Roger Bacon, an inspiration for Leonardo, ‘amongst the medieval magi’",
+          "y": "a 13th-century Franciscan had already set an agenda ‘very close to Leonardo’s’—optics, dynamics, ingenious contrivances and even man-powered flight",
+          "z": "it supports continuity between medieval and Renaissance natural knowledge, undermining the idea of the Renaissance as a clean break",
+          "pages": "124"
+        }
+      ],
+      "keyFacts": [
+        "Thirteenth-century Franciscan philosopher and theologian (p. 124)",
+        "One of ‘the medieval magi’ (p. 124)",
+        "His quest for a universal science inspired Leonardo (p. 124)",
+        "Famed for his desire to create man-powered flight (p. 124)",
+        "His agenda embraced optics, dynamics and ingenious contrivances (p. 124)"
+      ],
+      "keywords": [
+        [
+          "roger bacon"
+        ],
+        [
+          "franciscan"
+        ],
+        [
+          "universal science"
+        ],
+        [
+          "flight",
+          "man-powered"
+        ],
+        [
+          "optics"
+        ],
+        [
+          "magi",
+          "magus"
+        ]
+      ],
+      "related": [
+        "uccello",
+        "leonardo",
+        "natural-magic"
+      ],
+      "pitfalls": [
+        "Don’t confuse him with Francis Bacon (1561–1626), the 17th-century champion of experimental method."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "124"
+        }
+      ]
+    },
+    {
+      "id": "microcosm-macrocosm",
+      "term": "Microcosm and macrocosm (the ‘lesser world’)",
+      "aka": [
+        "microcosm",
+        "lesser world",
+        "greater world"
+      ],
+      "category": "concept",
+      "when": "ancient doctrine; used by Leonardo from c. 1490 to c. 1508 and after",
+      "year": 1490,
+      "importance": 3,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution",
+        "what-is-science"
+      ],
+      "identification": "Ancient and medieval doctrine—credited by Leonardo to ‘the ancients’ and to Ptolemy, and held by Plato and Seneca—that the human body is a ‘lesser world’ mirroring the greater world. For Leonardo the bond was a shared principle, the fitting of form to function amid universal flux, valid at any scale.",
+      "significance": [
+        {
+          "x": "Kemp’s claim that Leonardo’s espousal of the microcosm was ‘unremarkable’",
+          "y": "the novelty lay not in the idea but in its visual expression—drawing turned the analogy into a ‘theoretical lever’ for analysing phenomena at any scale",
+          "z": "a traditional framework could become a productive research tool, complicating stories in which only new ideas drive change",
+          "pages": "134"
+        },
+        {
+          "x": "how Leonardo used analogy to settle questions such as whether the vessels originate in the heart or the liver",
+          "y": "for him analogy was not merely a debating tool but evidence: if two things share patterns of behaviour, the same ‘causes’ (ragioni) must be at work",
+          "z": "it made ‘the otherwise absurd goal of universal understanding’ thinkable—and explains why later science, demanding mechanisms, found analogy insufficient",
+          "pages": "135–136"
+        },
+        {
+          "x": "Leonardo’s later finding that ‘the origin of the sea is contrary to the origin of the blood’",
+          "y": "pursuing the analogy rigorously led him to see where earth and body behave oppositely, eroding the analogy itself",
+          "z": "it shows a traditional framework being undermined from within by its most dedicated user",
+          "pages": "155–156"
+        }
+      ],
+      "keyFacts": [
+        "‘By the ancients man was termed a lesser world’—from a note almost twenty years before the Codex Leicester (p. 132)",
+        "Leonardo associated the idea with Ptolemy; Plato was an important adherent; Seneca is closest to Leonardo (p. 132)",
+        "Not literal resemblance but shared principles of organization: ‘Rules remain valid independently of the scale’ (p. 132)",
+        "Dante’s *Quaestio de aqua et terra* discussed the waters in the body of the earth (p. 133)",
+        "Water–hair analogy, with mathematical underpinning, grew from his ‘interlocked acts of drawing and thinking’ (p. 134)",
+        "Body’s vessels as ‘trees’ with roots, trunks and branches (p. 135)"
+      ],
+      "keywords": [
+        [
+          "microcosm",
+          "lesser world",
+          "little world"
+        ],
+        [
+          "macrocosm",
+          "greater world"
+        ],
+        [
+          "analogy",
+          "analogies"
+        ],
+        [
+          "scale"
+        ],
+        [
+          "ptolemy",
+          "plato",
+          "seneca"
+        ],
+        [
+          "codex leicester"
+        ],
+        [
+          "unremarkable",
+          "visual"
+        ]
+      ],
+      "related": [
+        "codex-leicester",
+        "body-of-the-earth",
+        "branching-rule",
+        "drawing-as-research",
+        "seneca",
+        "plato",
+        "ptolemy"
+      ],
+      "pitfalls": [
+        "Kemp says the idea was ‘common philosophical property’—don’t credit Leonardo with inventing it.",
+        "The point is not that the two worlds look alike, but that they share organizing principles."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "104, 131–136, 150, 154–156"
+        }
+      ]
+    },
+    {
+      "id": "codex-leicester",
+      "term": "Codex Leicester",
+      "aka": [
+        "Codex Hammer"
+      ],
+      "category": "text",
+      "when": "c. 1508",
+      "year": 1508,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "experiment-and-evidence",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Leonardo’s notebook on the earth and its waters, written about 1508, just after the ‘centenarian’ dissection, and now owned by Bill Gates. Its famous passage gives the earth a ‘vegetative spirit’: soil as flesh, rocks as bones, water in its veins as blood, the ocean as the heart’s ‘lake of blood’, the tides as breathing.",
+      "significance": [
+        {
+          "x": "the timing of the Codex Leicester’s earth–body passage, written just after the 1507–8 dissection",
+          "y": "Leonardo’s geology and anatomy developed together—fresh dissection knowledge fed directly into his picture of the earth as a living body",
+          "z": "the microcosm linked fields we now separate, so Renaissance ‘science’ cannot be sorted into modern disciplines",
+          "pages": "131–132"
+        },
+        {
+          "x": "the passage’s claim that ‘the heart of the spirit of the world’ is the fire within the earth, erupting in volcanoes and sulphur mines",
+          "y": "Leonardo’s earth science treated the planet as an organism with a vegetative soul, not as inert matter",
+          "z": "it shows how deeply his celebrated geological observation remained embedded in ancient, animate cosmology",
+          "pages": "131"
+        }
+      ],
+      "keyFacts": [
+        "Written c. 1508, ‘in the wake of’ the centenarian dissection (p. 132)",
+        "Now owned by Bill Gates (p. 132)",
+        "Earth’s flesh = soil, bones = interlinked rocks of the mountains, tendons = tufa, blood = water in the veins (p. 131)",
+        "Ocean = the ‘lake of blood’ in the heart; tides = breathing, the ‘flux and reflux’ of the sea (p. 131)",
+        "Fire infused through the earth is ‘the heart of the spirit of the world’, seen in sulphur mines and volcanoes (p. 131)",
+        "Restates an analogy he had outlined almost twenty years earlier (p. 132)"
+      ],
+      "keywords": [
+        [
+          "codex leicester",
+          "leicester"
+        ],
+        [
+          "1508"
+        ],
+        [
+          "bill gates",
+          "gates"
+        ],
+        [
+          "vegetative spirit"
+        ],
+        [
+          "flesh",
+          "bones",
+          "blood"
+        ],
+        [
+          "tides",
+          "breathing"
+        ]
+      ],
+      "related": [
+        "microcosm-macrocosm",
+        "body-of-the-earth",
+        "centenarian-dissection",
+        "veins-of-water"
+      ],
+      "pitfalls": [
+        "Don’t date it to Leonardo’s youth: Kemp dates it c. 1508, though the analogy itself goes back nearly twenty years earlier."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "131–132"
+        }
+      ]
+    },
+    {
+      "id": "branching-rule",
+      "term": "Rule of branching (trees, bronchi, vessels, rivers)",
+      "aka": [
+        "tree analogy",
+        "equal cross-sectional areas",
+        "‘tree of the vessels’"
+      ],
+      "category": "concept",
+      "when": "c. 1508 and after",
+      "year": 1508,
+      "importance": 2,
+      "themes": [
+        "mathematics-and-nature",
+        "experiment-and-evidence"
+      ],
+      "identification": "Leonardo’s universal rule for branching systems: at any level the total cross-sectional area of the branches equals that of the trunk or parent tube, because flow is proportional to cross-section (‘essentially’ the law later credited to Bernoulli). He applied it to trees, bronchi, blood vessels, rivers and canals.",
+      "significance": [
+        {
+          "x": "Leonardo’s defence of the branching rule despite the ‘cussed particularities’ of real trees",
+          "y": "he kept the universal law while allowing for asymmetry (e.g., one-third/two-thirds splits), reconciling generalization with particulars through visualization",
+          "z": "it exemplifies what Kemp calls ‘the biggest trick in science’, also performed by the *Mona Lisa* as ‘a demonstration of universals and a picture of particulars’",
+          "pages": "138–139"
+        },
+        {
+          "x": "Leonardo’s inset drawing comparing the heart and its vessels with a germinating seed",
+          "y": "he ‘settled’ whether the vessels originate in heart or liver by drawn analogy: the heart is the seed of the ‘tree of the vessels’, rooted in the liver’s ‘dung’",
+          "z": "it shows analogy working as proof—‘By drawing the analogy … he makes the force of the analogy self-evident’",
+          "pages": "136"
+        }
+      ],
+      "keyFacts": [
+        "Nervous and vascular systems drawn in isolation and called ‘trees’ (p. 135)",
+        "Heart and major vessels vs. a germinating seed, Windsor RL 19028r (Fig. 20) (pp. 136–137)",
+        "Air entering the trachea equals that in all the stages of its branching, ‘like … a tree’ (pp. 136–138)",
+        "Flow through a tube is proportional to its cross-section—‘essentially the law credited to Bernoulli’ (p. 138)",
+        "Mismatched branching would cause turbulence and subvert ‘Necessity’ (p. 138)",
+        "A year’s branches, added together in thickness, equal the branch that produced them; the sap’s ‘equal cause produces equal effect’ (p. 139)",
+        "Fig. 21 (arcs drawn from the trunk) is from the Codex Urbinas, 346r (pp. 140–141)"
+      ],
+      "keywords": [
+        [
+          "branching",
+          "branches"
+        ],
+        [
+          "cross-section",
+          "cross-sectional",
+          "cross section"
+        ],
+        [
+          "tree",
+          "trees"
+        ],
+        [
+          "bronchi",
+          "lungs",
+          "trachea"
+        ],
+        [
+          "turbulence"
+        ],
+        [
+          "seed",
+          "heart"
+        ],
+        [
+          "bernoulli"
+        ]
+      ],
+      "related": [
+        "microcosm-macrocosm",
+        "form-and-function",
+        "drawing-as-research",
+        "mona-lisa",
+        "master-of-water"
+      ],
+      "pitfalls": [
+        "Leonardo knew real trees branch asymmetrically; the rule concerns total cross-sectional area, not symmetry."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "135–141"
+        }
+      ]
+    },
+    {
+      "id": "master-of-water",
+      "term": "Leonardo as ‘Master of Water’",
+      "aka": [
+        "Masters of Water",
+        "hydraulic engineer"
+      ],
+      "category": "concept",
+      "when": "c. 1500–1510s",
+      "year": 1500,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "patronage-and-institutions",
+        "experiment-and-evidence"
+      ],
+      "identification": "The prestigious role of hydraulic expert in which Leonardo served Florence, Venice and other patrons. He held that water has a ‘natural desire’ to reach its ends by the shortest way, so an engineer should work with it—e.g., an upstream weir rather than shoring up eroding banks.",
+      "significance": [
+        {
+          "x": "Leonardo’s advice to protect a riverside house with an upstream weir instead of shoring up its banks",
+          "y": "his practical engineering rested on a theory of water’s ‘natural desire’—he negotiated with water’s ‘character and customs’ rather than forcing it",
+          "z": "natural philosophy and craft practice fused in Renaissance engineering, with natural tendencies guiding a consultant’s advice",
+          "pages": "142–143"
+        },
+        {
+          "x": "Leonardo’s 1500 work for Venice on the River Isonzo and his memo about the ‘sluices I made in Friuli’",
+          "y": "unlike many of his projects, this water engineering was actually put into practice, as a defence against Turkish incursions via Dalmatia",
+          "z": "state patronage and military needs drove Renaissance natural knowledge, and Leonardo was a working consultant, not just a dreamer",
+          "pages": "144"
+        }
+      ],
+      "keyFacts": [
+        "Water was then the main source of large-scale power and transport, vital for agriculture, trade and sustenance; out of control it caused ‘cataclysmic havoc’ (p. 142)",
+        "Turbulent vortices can scour ‘vases’ out of hard rock (p. 142)",
+        "Plate 9: weirs and banks below a chain ferry, damage measured in braccia, labelled left to right for someone else to read—a ‘graphic report by a consultant’ (p. 143)",
+        "Employed by Venice in 1500 after the fall of Ludovico il Moro (p. 144)",
+        "‘A small number of men aided by this river might do the work of many’ (p. 144)",
+        "‘Sluices I made in Friuli’—evidence that his ideas were implemented (p. 144)",
+        "Calculated water drawn from a Lombard watercourse under a concession from the French king (pp. 140–141)",
+        "Sent by Florence to help Jacopo IV Appiani, Lord of Piombino, with defences (p. 145)"
+      ],
+      "keywords": [
+        [
+          "master of water",
+          "masters of water"
+        ],
+        [
+          "natural desire"
+        ],
+        [
+          "weir",
+          "weirs"
+        ],
+        [
+          "venice",
+          "isonzo",
+          "friuli"
+        ],
+        [
+          "erosion",
+          "turbulent",
+          "vortices"
+        ],
+        [
+          "work with water"
+        ]
+      ],
+      "related": [
+        "arno-diversion",
+        "branching-rule",
+        "veins-of-water",
+        "body-of-the-earth",
+        "patronage"
+      ],
+      "pitfalls": [
+        "His water work was not merely theoretical: Kemp cites the Friuli sluices as evidence of implementation."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "140–145"
+        }
+      ]
+    },
+    {
+      "id": "arno-diversion",
+      "term": "Arno diversion and canal schemes",
+      "aka": [
+        "diversion of the Arno around Pisa",
+        "Arno canal",
+        "Florence–sea canal"
+      ],
+      "category": "event",
+      "when": "1503–4",
+      "year": 1504,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "craft-and-practical-knowledge",
+        "historiography"
+      ],
+      "identification": "Florence’s failed wartime scheme (1503–4) to defeat rebellious Pisa by diverting the Arno into a new channel bypassing the city—apparently Machiavelli’s pet project—on which Leonardo consulted. Separately, Leonardo planned his own lock-free canal arching north via Prato and Pistoia to link Florence with the navigable Arno west of Pisa.",
+      "significance": [
+        {
+          "x": "the surviving documents on Leonardo’s role in the Arno diversion",
+          "y": "the fiasco traditionally blamed on him was not his brainchild—he was a consultant, and forcing the Arno against its ‘natural desire’ went against his instincts",
+          "z": "it shows how hero-and-villain legends distort history, and why historians must test traditional attributions against documents",
+          "pages": "144–146"
+        },
+        {
+          "x": "Leonardo’s own canal plan through low-lying land near Prato and Pistoia, funded by the Wool Guild through tolls and water concessions",
+          "y": "the scheme was practical and financially shrewd—its route is confirmed by the modern A11 autostrada—and fitted Florence’s ‘pioneering capitalism’",
+          "z": "Renaissance engineering knowledge was embedded in commerce and civic patronage, not detached speculation",
+          "pages": "146–147"
+        }
+      ],
+      "keyFacts": [
+        "Charles VIII’s French forces passed through Tuscany in 1494, triggering the Medici’s expulsion; Pisa then freed itself from Florence (p. 145)",
+        "By 1500 Florence was stuck in an inconclusive war to regain Pisa (p. 145)",
+        "Plan: dig a canal from the Arno west of Pisa, bypassing the city and depriving the Pisans of their river and port (p. 145)",
+        "Apparently the pet scheme of Niccolò Machiavelli, secretary to the wartime council (p. 144)",
+        "The Arno ‘refused to be diverted’; Leonardo acted as a consultant in the war zone (p. 145)",
+        "His own canal: without locks and ‘more remunerative’, financed by the Wool Guild through tolls and water sales (pp. 146–147)",
+        "Route soundness confirmed by the modern A11 autostrada from Florence to Pisa (p. 146)",
+        "His canal map (Plate 10) is ‘the Jackson Pollock of the map-maker’s art’ (p. 147)"
+      ],
+      "keywords": [
+        [
+          "arno"
+        ],
+        [
+          "pisa"
+        ],
+        [
+          "machiavelli"
+        ],
+        [
+          "canal"
+        ],
+        [
+          "divert",
+          "diversion"
+        ],
+        [
+          "wool guild"
+        ],
+        [
+          "prato",
+          "pistoia"
+        ],
+        [
+          "natural desire"
+        ]
+      ],
+      "related": [
+        "master-of-water",
+        "mona-lisa",
+        "body-of-the-earth",
+        "leonardo"
+      ],
+      "pitfalls": [
+        "Don’t say Leonardo masterminded the failed diversion—Kemp finds ‘nothing to indicate that it was his brainchild’.",
+        "Distinguish the diversion around Pisa (a war measure) from Leonardo’s own Florence–sea navigation canal."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "140–141, 144–147"
+        }
+      ]
+    },
+    {
+      "id": "mona-lisa",
+      "term": "Mona Lisa",
+      "aka": [
+        "portrait of Lisa",
+        "La Gioconda"
+      ],
+      "category": "object",
+      "when": "begun c. 1503",
+      "year": 1503,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "Leonardo’s portrait of Lisa, painted while he was most deeply engaged with the Arno and the ‘body of the earth’. Kemp reads its two-level landscape—a lake set unnaturally high and an undercut mountain—not as a real Tuscan view but as a distillation of his geology that foretells vast transformation.",
+      "significance": [
+        {
+          "x": "attempts to identify the Mona Lisa’s landscape with real places such as the Ponte di Buriano near Arezzo",
+          "y": "it is not a portrait of a particular spot but a distilled, general earth that Leonardo, ‘Godlike’, creates from specific observations",
+          "z": "the painting itself carries natural knowledge—‘at once a demonstration of universals and a picture of particulars’",
+          "pages": "139, 148–149"
+        },
+        {
+          "x": "the undercut mountain and the high, unstable lake behind Lisa",
+          "y": "the calm portrait encodes a prediction of catastrophic geological change before which ‘any human engineer will be impotent’",
+          "z": "Leonardo’s hydraulic projects and long-term geology fed directly into his most famous artwork, collapsing the art/science divide",
+          "pages": "149"
+        },
+        {
+          "x": "Kemp’s claim about the ‘great lady’ anatomy sheet and the arching-canal map",
+          "y": "they are ‘as much preparatory studies for the Mona Lisa as any drawing he might have made in her actual presence’",
+          "z": "the microcosm united body, earth and painting in a single project",
+          "pages": "149–150"
+        }
+      ],
+      "keyFacts": [
+        "Painted ‘at the very time’ he was most involved with the theory and practice of the body of the earth (p. 149)",
+        "Bridge identified by some as the Ponte di Buriano near Arezzo; landscape also linked to the Gherardini family villa (p. 148)",
+        "Hills recall those seen from the Florence–Arezzo railway, ‘distilled into general configurations’ (pp. 148–149)",
+        "The higher body of water on the right sits above its natural position; a mountain to the left is severely undercut (p. 149)",
+        "A ‘force majeur’ will overtake the meandering rivers and the neatly built bridge (p. 149)",
+        "‘At once a demonstration of universals and a picture of particulars’ (p. 139)"
+      ],
+      "keywords": [
+        [
+          "mona lisa",
+          "lisa"
+        ],
+        [
+          "landscape"
+        ],
+        [
+          "universals",
+          "particulars"
+        ],
+        [
+          "undercut",
+          "unstable"
+        ],
+        [
+          "arno",
+          "tuscany",
+          "tuscan"
+        ],
+        [
+          "godlike",
+          "his own earth"
+        ],
+        [
+          "preparatory"
+        ]
+      ],
+      "related": [
+        "body-of-the-earth",
+        "great-lady-anatomy",
+        "arno-diversion",
+        "branching-rule",
+        "microcosm-macrocosm"
+      ],
+      "pitfalls": [
+        "Kemp rejects reading the background as a specific, identifiable Tuscan view."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "139, 148–150"
+        }
+      ]
+    },
+    {
+      "id": "body-of-the-earth",
+      "term": "The living earth (the ‘body of the earth’)",
+      "aka": [
+        "body of the earth",
+        "‘terrestrial machine’",
+        "living earth"
+      ],
+      "category": "concept",
+      "when": "c. 1500s–1510s",
+      "year": 1508,
+      "importance": 3,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution",
+        "experiment-and-evidence"
+      ],
+      "identification": "Leonardo’s picture of the earth as an animate body in constant flux: watercourses as its veins, tides as the ‘breathing of the terrestrial machine’, and erosion, internal collapses and shifting centres of gravity endlessly remaking land and sea—driven by the life force of the Aristotelian ‘Prime Mover’.",
+      "significance": [
+        {
+          "x": "Leonardo’s theory that prehistoric lakes once filled the Arno valley from Florence up toward Arezzo",
+          "y": "surveying Tuscany for practical projects led him to a long-term view of an earth radically different in the past and destined to change—the Mediterranean will ‘reveal its bed’",
+          "z": "engineering fieldwork generated long-range geological thinking well before modern geology",
+          "pages": "147–148, 153"
+        },
+        {
+          "x": "the Aristotelian expectation that the elements settle into concentric spheres of earth, water, air and fire",
+          "y": "Leonardo accepted the theory yet explained why the earth never reaches stasis—erosion, collapses and shifting centres of gravity keep raising new land",
+          "z": "he worked inside Aristotelian cosmology while building an ‘unprecedentedly dynamic picture of the earth’—innovation within continuity",
+          "pages": "150–153"
+        }
+      ],
+      "keyFacts": [
+        "Earth an ‘essentially animate body’; the ‘breathing of the terrestrial machine’ is seen in the tides (p. 154)",
+        "Each element ‘desires’ its place; in theory earth, water, air and fire should settle into concentric zones (p. 150)",
+        "Model: a lead cube in a drop of water, or a larger pyramid, whose corners poke through the water’s sphere (p. 151)",
+        "Interior unstable: caverns of water, air and fire; collapses cause tremors, eruptions and sinkings (p. 153)",
+        "Shifting centres of gravity of earth and water sphere raise new lands and drown habitable ones (p. 153)",
+        "Above Gonfolina a rock once joined to Monte Albano dammed the Arno, forming two lakes—one where Florence, Prato and Pistoia now stand, another reaching up toward Arezzo (p. 148)",
+        "The Mediterranean will ‘reveal its bed to the air’, leaving only ‘a very great river’ (p. 153)",
+        "Driven by the ‘Prime Mover’—the primum mobile of Aristotelian cosmology (p. 153)"
+      ],
+      "keywords": [
+        [
+          "living earth",
+          "body of the earth",
+          "animate"
+        ],
+        [
+          "terrestrial machine",
+          "breathing",
+          "tides"
+        ],
+        [
+          "flux",
+          "transformation"
+        ],
+        [
+          "lakes",
+          "arno valley"
+        ],
+        [
+          "mediterranean"
+        ],
+        [
+          "prime mover",
+          "primum mobile"
+        ],
+        [
+          "concentric",
+          "elements"
+        ],
+        [
+          "centre of gravity",
+          "center of gravity"
+        ]
+      ],
+      "related": [
+        "microcosm-macrocosm",
+        "codex-leicester",
+        "veins-of-water",
+        "fossils-and-the-flood",
+        "mona-lisa",
+        "prime-mover",
+        "four-elements"
+      ],
+      "pitfalls": [
+        "Kemp says this vision was ‘founded entirely upon traditional concepts’ before Leonardo made it dynamic—it is not modern plate tectonics."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "131–132, 147–154"
+        }
+      ]
+    },
+    {
+      "id": "veins-of-water",
+      "term": "Vene d’acqua (‘veins of water’) and the mountain-springs problem",
+      "aka": [
+        "vene d’acqua",
+        "veins of water",
+        "veins of the earth"
+      ],
+      "category": "concept",
+      "when": "c. 1508–1510s",
+      "year": 1508,
+      "importance": 2,
+      "themes": [
+        "experiment-and-evidence",
+        "continuity-vs-revolution",
+        "authority-and-credibility"
+      ],
+      "identification": "Leonardo’s term, following Seneca, for the underground water channels forming the earth’s vascular system. Puzzled by springs high in mountains, he moved from a microcosmic analogy (an earthly ‘nosebleed’, like sap from a cut vine) through hydraulic models to the conclusion that springs come from rain gathered on the heights.",
+      "significance": [
+        {
+          "x": "Leonardo’s changing explanations for springs high in the mountains",
+          "y": "he abandoned the traditional ‘nosebleed’ analogy, tested siphons, stills and solar heat, and settled on the ‘prosaic’ answer of rainfall",
+          "z": "it marks his later demand for a specific mechanism—‘this is the physical law, this is the end in view, and this is the mechanism’—in place of analogy",
+          "pages": "154–155"
+        },
+        {
+          "x": "Leonardo’s comparison of the earth’s veins with the human body’s",
+          "y": "he concluded they behave oppositely: human vessels silt up while the earth’s waters enlarge their cavities, and ‘the origin of the sea is contrary to the origin of the blood’",
+          "z": "the microcosm analogy was eroded from within by Leonardo’s own close investigation",
+          "pages": "155–156"
+        }
+      ],
+      "keyFacts": [
+        "Like Seneca, he called underground watercourses ‘veins’ of water (pp. 133, 150)",
+        "The earth’s vascular system includes seas, lakes, rivers and vene running through its whole body (p. 150)",
+        "Puzzle: springs gush high in mountains although the ‘head of water’ at sea level is far below (p. 154)",
+        "Analogy: like sap oozing from a severed vine or blood from a cut vessel—‘the earth’s kind of nosebleed’ (p. 154)",
+        "He urged himself to ‘return to the study of natural things’ (p. 154)",
+        "Siphons, still-like condensation in caverns and solar heat all ‘found wanting’ (p. 155)",
+        "Final answer: rains gathered and expelled from the highest mountains (p. 155)",
+        "The sea receives rivers made from water vapour, whereas the body’s ‘rivers’ flow from the heart’s sea of blood (p. 156)"
+      ],
+      "keywords": [
+        [
+          "vene",
+          "veins of water"
+        ],
+        [
+          "springs",
+          "spring"
+        ],
+        [
+          "nosebleed"
+        ],
+        [
+          "siphon",
+          "siphons"
+        ],
+        [
+          "rain",
+          "rains",
+          "rainfall"
+        ],
+        [
+          "seneca"
+        ],
+        [
+          "origin of the sea",
+          "origin of the blood"
+        ]
+      ],
+      "related": [
+        "body-of-the-earth",
+        "microcosm-macrocosm",
+        "erosion-of-received-wisdom",
+        "codex-leicester",
+        "seneca"
+      ],
+      "pitfalls": [
+        "The rainfall answer was the ‘prosaic’ one he reached last; the analogy was the traditional explanation he abandoned."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "133, 150, 154–156"
+        }
+      ]
+    },
+    {
+      "id": "erosion-of-received-wisdom",
+      "term": "Erosion of received wisdom (theory vs. experience)",
+      "aka": [
+        "limits of Leonardo’s science",
+        "bookish theory vs. practical reality"
+      ],
+      "category": "concept",
+      "when": "from c. 1507 (beginnings in the 1490s)",
+      "year": 1507,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "experiment-and-evidence",
+        "mathematics-and-nature",
+        "authority-and-credibility"
+      ],
+      "identification": "Kemp’s account of how, from about 1507, Leonardo found traditional explanations wanting: balances, pulleys and the neat proportional laws of dynamics proved ‘theoretical abstractions’ to be qualified by ‘experience’. Yet he kept faith in the old laws and never imagined that a different mathematics or dynamics was needed.",
+      "significance": [
+        {
+          "x": "Leonardo’s advice to trust only those ‘who have exercised their intellect with the results of experiments’",
+          "y": "his appeal to experiment qualified the traditional proportional laws without replacing them—he ‘did not doubt that they retained their ultimate validity’",
+          "z": "criticizing received wisdom is not the same as replacing it; a new framework needed a new mathematics, which came only with Galileo",
+          "pages": "156–158"
+        },
+        {
+          "x": "the limitations Leonardo shared with his predecessors and contemporaries",
+          "y": "his failures stand out not because he was more backward but because his ‘imagination and intellectual honesty’ exposed where bookish theory collides with reality",
+          "z": "it cautions against judging past figures by present science and casts Leonardo as revealing, not resolving, his era’s problems",
+          "pages": "158"
+        },
+        {
+          "x": "Leonardo’s realization that air is compressible in a way that water is not",
+          "y": "his sense of how actual materials behave exposed the traditional ‘one-to-one match’ between water and air as an abstraction—and helped explain how birds stay aloft",
+          "z": "practical experience with materials and flight, not bookish theory, drove his conceptual revision",
+          "pages": "156–157"
+        }
+      ],
+      "keyFacts": [
+        "Affects almost every aspect of his investigations ‘from about 1507 onwards’ (p. 156)",
+        "Real balances have arms of finite weight; pulleys have internal resistances (p. 156)",
+        "If proportional laws held, a grain shot with gunpowder would fly ‘a million miles’ while a thousand-pound ball went three (p. 157)",
+        "Trust ‘only those who have exercised their intellect with the results of experiments’ (p. 157)",
+        "Began qualifying proportional theories by ‘experience’ in the 1490s (p. 157)",
+        "‘It did not cross his mind that a different kind of mathematics might be required’ (p. 158)",
+        "The limitation ‘was shared by all his predecessors and contemporaries’ (p. 158)"
+      ],
+      "keywords": [
+        [
+          "received wisdom"
+        ],
+        [
+          "experience",
+          "experiments",
+          "experiment"
+        ],
+        [
+          "proportional",
+          "proportions"
+        ],
+        [
+          "abstraction",
+          "abstractions"
+        ],
+        [
+          "mathematics"
+        ],
+        [
+          "balances",
+          "pulleys"
+        ],
+        [
+          "intellectual honesty"
+        ],
+        [
+          "galileo"
+        ]
+      ],
+      "related": [
+        "leonardo",
+        "military-architecture",
+        "veins-of-water",
+        "giant-crossbow",
+        "galileo",
+        "experimental-philosophy"
+      ],
+      "pitfalls": [
+        "Don’t claim Leonardo founded a new physics: he ‘posited qualifications to the traditional laws’ but kept them.",
+        "Kemp stresses the limitation was shared by everyone of his time."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "154–158"
+        }
+      ]
+    },
+    {
+      "id": "fossils-and-the-flood",
+      "term": "Leonardo on fossils and the biblical Flood",
+      "aka": [
+        "shells on mountains",
+        "fossil shells debate"
+      ],
+      "category": "concept",
+      "when": "c. 1508–10 (Codex Leicester era)",
+      "year": 1508,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "Leonardo’s extended debate on why marine shells appear high on mountains. Examining specimens (some brought by peasants from the mountains near Parma and Piacenza) and their strata, he dismissed fossils as ‘sports’ of nature and rejected Noah’s Flood as their cause, inferring a series of past inundations instead.",
+      "significance": [
+        {
+          "x": "Leonardo’s arguments from strata, the mountaintops, molluscs’ slowness and the Flood’s 150 days",
+          "y": "he tested the biblical explanation against the observed facts, building ‘killer arguments’ from ‘tangibly credible evidence and processes’",
+          "z": "it shows biblical authority being weighed against physical evidence—though Kemp notes the ancients, ‘not constrained by the biblical account’, had argued similarly",
+          "pages": "159–161"
+        },
+        {
+          "x": "the medieval view that fossils were ‘sports’ of nature produced by magic or astrological influence",
+          "y": "Leonardo dismissed it ‘out of hand’, treating shells as remains of creatures that had lived where they were found",
+          "z": "it marks a shift from occult to natural-historical explanation, even though Leonardo still worked inside an Aristotelian cosmos",
+          "pages": "159–160"
+        }
+      ],
+      "keyFacts": [
+        "Ancient philosophers noted marine shells high on mountains; for Seneca the earth’s disposition had not always been as now (p. 158)",
+        "Genesis was read as God fixing earth and waters in their present arrangement for all time (p. 159)",
+        "Medieval ‘sports’ of nature theory dismissed out of hand (p. 159)",
+        "Peasants from the mountains near Parma and Piacenza brought him a sack of shells and corals ‘filled with worm holes’ (pp. 159–160)",
+        "Shells lie in distinct strata, implying several inundations reaching different levels (p. 160)",
+        "They do not reach the mountaintops, which the Flood covered entirely (p. 160)",
+        "Slow molluscs couldn’t travel so far in the Flood’s 150 days; no sea creatures are stranded in high lakes (p. 160)",
+        "Kemp: here, qualitative analysis frees him from his mathematical limits (p. 158)"
+      ],
+      "keywords": [
+        [
+          "fossils",
+          "shells"
+        ],
+        [
+          "flood",
+          "deluge",
+          "noah"
+        ],
+        [
+          "strata",
+          "layers"
+        ],
+        [
+          "150 days"
+        ],
+        [
+          "sports of nature",
+          "sports"
+        ],
+        [
+          "parma",
+          "piacenza"
+        ],
+        [
+          "mountains",
+          "mountaintops"
+        ]
+      ],
+      "related": [
+        "body-of-the-earth",
+        "deluge-drawings",
+        "erosion-of-received-wisdom",
+        "seneca"
+      ],
+      "pitfalls": [
+        "Kemp notes the ‘ancients’ had made similar arguments; Leonardo’s distinction is clarity and evidence, not total originality.",
+        "Frame it as a dispute over evidence for the Flood explanation, not as an attack on Christianity—Kemp claims nothing of the kind."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "158–161"
+        }
+      ]
+    },
+    {
+      "id": "deluge-drawings",
+      "term": "Deluge drawings",
+      "aka": [
+        "Deluge series"
+      ],
+      "category": "object",
+      "when": "late career (c. 1515–18)",
+      "year": 1516,
+      "importance": 2,
+      "themes": [
+        "what-is-science",
+        "craft-and-practical-knowledge",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Leonardo’s series of six drawings, mainly in black chalk, with four or five related sheets of apocalyptic events, showing gigantic vortices scouring the land and destroying human works. His accompanying descriptions use the language of medieval impetus dynamics, blending fluid physics and fantasy in an ‘elemental drama’ of the earth’s history.",
+      "significance": [
+        {
+          "x": "the most developed Deluge drawing, from which divine, human and animal actors disappear",
+          "y": "the vortices themselves take centre stage, destroying ‘according to the remorseless laws of the motion of fluids’ with a terribilità worthy of Michelangelo",
+          "z": "it shows Leonardo’s art becoming a visual model of physical law—the merger of art and science at its most extreme",
+          "pages": "162–163"
+        },
+        {
+          "x": "the language of Leonardo’s written descriptions of the deluge",
+          "y": "his most visionary physics was phrased in medieval impetus dynamics—‘percussion’, ‘rebounds’, ‘transverse impetus’—not in a new mechanics",
+          "z": "even his boldest imaginative science stayed within inherited medieval frameworks, marking continuity rather than revolution",
+          "pages": "162–164"
+        }
+      ],
+      "keyFacts": [
+        "Six drawings plus four or five related sheets of apocalyptic events (p. 161)",
+        "Mainly grainy swirls of black chalk (Fig. 23) (p. 161)",
+        "Vortices snatch rock, dust, water and houses; battle tents are wrenched from their moorings (p. 161)",
+        "Men and animals bonded by shared peril ‘in defiance of their natural enmity’ (p. 161)",
+        "He planned to show Neptune and Aeolus with his winds (pp. 162–163)",
+        "A terribilità worthy of Michelangelo’s *Last Judgement* (pp. 162–163)",
+        "Deploys eye and intellect, fantasia and memoria, invenzione and ragione, volontà and disegno (p. 164)"
+      ],
+      "keywords": [
+        [
+          "deluge"
+        ],
+        [
+          "vortices",
+          "vortex"
+        ],
+        [
+          "black chalk"
+        ],
+        [
+          "impetus"
+        ],
+        [
+          "fantasy",
+          "physics and fantasy"
+        ],
+        [
+          "six drawings",
+          "six"
+        ],
+        [
+          "motion of fluids",
+          "fluids"
+        ]
+      ],
+      "related": [
+        "fossils-and-the-flood",
+        "body-of-the-earth",
+        "second-nature",
+        "drawing-as-research"
+      ],
+      "pitfalls": [
+        "Not simply illustrations of Noah’s Flood: in the most developed one, the divine and human actors vanish and the vortices dominate."
+      ],
+      "sources": [
+        {
+          "reading": "w8-kemp",
+          "pages": "161–164"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w8-kemp-q1",
+      "type": "mcq",
+      "prompt": "According to Kemp, what does the evidence about Leonardo’s dissection of the ‘centenarian’ (winter 1507–8) show?",
+      "choices": [
+        "It confirms the legend: Leonardo dissected in secret, outside the Church, and was denounced for it in Florence.",
+        "It was probably his only complete human dissection and was likely sanctioned through the Hospital of Santa Maria Nuova.",
+        "It was one of dozens of whole-body dissections that let him abandon Galenic physiology.",
+        "It supplied the human heart on which his aortic valve studies were based."
+      ],
+      "answer": 1,
+      "explanation": "Kemp calls it the one fully documented complete dissection, presumably part of a hospital consent system—such procedures were ‘more widely sanctioned than legend suggests’. The denunciation came later, in Rome. His great heart studies used (probably ox) hearts, and he kept much inherited physiology.",
+      "terms": [
+        "centenarian-dissection",
+        "functional-anatomy"
+      ],
+      "pages": "93–94"
+    },
+    {
+      "id": "w8-kemp-q2",
+      "type": "mcq",
+      "prompt": "Why, according to Kemp, did Leonardo’s anatomy remain ‘deeply permeated by traditional wisdom’ despite his praise of ‘experience’?",
+      "choices": [
+        "Church censorship forced him to conform to Galen.",
+        "He never actually opened a body, relying on Mondino’s text.",
+        "His anatomy was ‘functional’: he interpreted messy dissected forms through inherited ideas about their functions.",
+        "He lacked the graphic techniques to record what he saw."
+      ],
+      "answer": 2,
+      "explanation": "Kemp says seeing is ‘a highly directed business’, and Leonardo read form through function within natural law—so he could even supply a non-existent spinal cord–penis duct. Censorship is not Kemp’s explanation, and his graphic techniques were unprecedented.",
+      "terms": [
+        "functional-anatomy"
+      ],
+      "pages": "94–95"
+    },
+    {
+      "id": "w8-kemp-q3",
+      "type": "mcq",
+      "prompt": "What does Kemp single out as ‘the most fully satisfying’ of Leonardo’s anatomical expositions?",
+      "choices": [
+        "His analysis of the aortic valve, in which vortices of blood close three cusps—anatomy raised ‘to the level of maths’.",
+        "His discovery that blood circulates continuously through the body.",
+        "His composite ‘great lady’ drawing, a complete map of the ‘lesser world’.",
+        "His demonstration that the heart has two chambers."
+      ],
+      "answer": 0,
+      "explanation": "The valve studies show a four-chambered heart and a geometric mechanism later confirmed by modern imaging. Circulation was Harvey’s, ‘long in the future’. The ‘great lady’ sheet buckles under its ambition and still shows a two-chambered heart.",
+      "terms": [
+        "aortic-valve-studies"
+      ],
+      "pages": "108–109"
+    },
+    {
+      "id": "w8-kemp-q4",
+      "type": "mcq",
+      "prompt": "What did Leonardo mean by the engineer (and artist) becoming a ‘second nature’?",
+      "choices": [
+        "Copying natural forms exactly, as Daedalus did by attaching bird’s wings to his arms.",
+        "Overturning natural law to build machines that nature forbids.",
+        "Painting so realistically that viewers mistake the picture for nature.",
+        "Learning nature’s laws of form and function in order to make new things she never made, such as the crossbow."
+      ],
+      "answer": 3,
+      "explanation": "Kemp: artist and engineer ‘make new things on the basis of the inner workings of nature rather than simply imitating what nature has already done’. Leonardo rejected Daedalus-style imitation and always respected the ‘absolute sovereignty’ of natural law.",
+      "terms": [
+        "second-nature"
+      ],
+      "pages": "112–113"
+    },
+    {
+      "id": "w8-kemp-q5",
+      "type": "mcq",
+      "prompt": "What was new about Leonardo’s ‘elements of machines’?",
+      "choices": [
+        "He was the first to design lifting machines for cathedral domes.",
+        "He designed standard components—bearings, gears, cams, springs—of universal use, whereas earlier engineers designed complete machines.",
+        "He published a printed engineering manual for his patrons.",
+        "He replaced wooden components with steel to eliminate friction."
+      ],
+      "answer": 1,
+      "explanation": "Kemp: ‘Previous engineers had concentrated on complete machines’; Leonardo designed components whose correct mathematics made them universally applicable, like parts of a ‘body’. Lifting machines already existed (Brunelleschi, Francesco di Giorgio).",
+      "terms": [
+        "elements-of-machines",
+        "body-machine"
+      ],
+      "pages": "115, 123"
+    },
+    {
+      "id": "w8-kemp-q6",
+      "type": "mcq",
+      "prompt": "How does Kemp position Leonardo’s engineering relative to Galileo and the Scientific Revolution?",
+      "choices": [
+        "Leonardo revised Aristotelian dynamics, making Galileo’s work largely redundant.",
+        "Leonardo was a pure artist whose machines had no theoretical basis.",
+        "Leonardo already joined bookish physics with practical operations, but could not fundamentally revise the Aristotelian laws of dynamics he inherited.",
+        "Leonardo rejected all ancient authority and relied only on experiment."
+      ],
+      "answer": 2,
+      "explanation": "Kemp sees the ‘abutting of bookish physics and practical operations’ central to Galileo’s revolution as ‘already present’ in Leonardo, but the reform of dynamics ‘was to await Galileo’ and new mathematics. Leonardo kept faith in traditional laws even while qualifying them.",
+      "terms": [
+        "military-architecture",
+        "erosion-of-received-wisdom"
+      ],
+      "pages": "118–119"
+    },
+    {
+      "id": "w8-kemp-q7",
+      "type": "mcq",
+      "prompt": "According to Kemp, what was distinctive about Leonardo’s use of the microcosm–macrocosm analogy?",
+      "choices": [
+        "Not the idea, common ancient and medieval property, but its visual expression, which made analogy an analytical tool at any scale.",
+        "He invented the idea that man is a ‘lesser world’.",
+        "He used it purely as a literary metaphor with no explanatory force.",
+        "He took it only from Dante’s *Divine Comedy*."
+      ],
+      "answer": 0,
+      "explanation": "Kemp calls Leonardo’s espousal ‘unremarkable’; what was remarkable was how drawing made the analogy ‘a theoretical lever’. The idea came from ‘the ancients’ (Kemp cites Plato and Seneca; Leonardo named Ptolemy), and analogy counted as evidence of shared causes.",
+      "terms": [
+        "microcosm-macrocosm",
+        "drawing-as-research"
+      ],
+      "pages": "132–135"
+    },
+    {
+      "id": "w8-kemp-q8",
+      "type": "mcq",
+      "prompt": "What is Leonardo’s rule for branching systems such as trees, bronchi and rivers?",
+      "choices": [
+        "Branches always split symmetrically into two equal halves.",
+        "Each branch is half the length of its parent.",
+        "The total cross-section shrinks at each branching so that the fluid speeds up.",
+        "At every level the total cross-sectional area of the branches equals that of the parent, because flow is proportional to cross-section."
+      ],
+      "answer": 3,
+      "explanation": "Kemp: the total cross-sectional area at any level ‘should equal every other’, since flow is proportional to a tube’s cross-section; a mismatch causes turbulence. Leonardo knew real trees branch asymmetrically—one-third/two-thirds splits also satisfy the rule.",
+      "terms": [
+        "branching-rule"
+      ],
+      "pages": "138–139"
+    },
+    {
+      "id": "w8-kemp-q9",
+      "type": "mcq",
+      "prompt": "What is Kemp’s revisionist claim about the failed attempt to divert the Arno around Pisa?",
+      "choices": [
+        "Leonardo designed it and bears primary responsibility for the fiasco.",
+        "Leonardo was a consultant on what seems to have been Machiavelli’s pet scheme, and forcing the river went against his principles.",
+        "The diversion succeeded and Pisa promptly surrendered.",
+        "Leonardo opposed all canal-building as contrary to nature."
+      ],
+      "answer": 1,
+      "explanation": "Kemp finds ‘nothing to indicate that it was his brainchild’; his instincts opposed interventions that defied the Arno’s ‘natural desire’. Yet he promoted his own grander Florence–sea canal, so he was not against canals as such.",
+      "terms": [
+        "arno-diversion",
+        "master-of-water"
+      ],
+      "pages": "144–146"
+    },
+    {
+      "id": "w8-kemp-q10",
+      "type": "mcq",
+      "prompt": "How does Kemp interpret the landscape behind the *Mona Lisa*?",
+      "choices": [
+        "As an accurate view from the Gherardini villa, with the Ponte di Buriano faithfully recorded.",
+        "As a decorative backdrop unconnected with Leonardo’s science.",
+        "As a distillation of his study of Tuscan waters and geology, in which Leonardo, ‘Godlike’, creates his own earth facing future transformation.",
+        "As a copy of a landscape by Verrocchio."
+      ],
+      "answer": 2,
+      "explanation": "Kemp: ‘Leonardo was concerned to remake nature not to create a portrait of a particular spot’. The high lake and undercut mountain imply radical future change. Identifying a real bridge or villa view misses this distillation.",
+      "terms": [
+        "mona-lisa",
+        "body-of-the-earth"
+      ],
+      "pages": "148–149"
+    },
+    {
+      "id": "w8-kemp-q11",
+      "type": "mcq",
+      "prompt": "How did Leonardo finally explain springs that emerge high in the mountains?",
+      "choices": [
+        "As the earth’s ‘nosebleed’, like sap oozing from a severed vine.",
+        "As siphons formed by the veins of water.",
+        "As water drawn upward by the sun’s heat.",
+        "As rain gathered and expelled from the highest regions of the mountains."
+      ],
+      "answer": 3,
+      "explanation": "He began with the microcosmic ‘nosebleed’ analogy, then tested siphons, still-like condensation and solar heat, finding all wanting; the ‘prosaic’ rainfall answer won. The shift shows his demand for specific mechanisms rather than analogy.",
+      "terms": [
+        "veins-of-water",
+        "erosion-of-received-wisdom"
+      ],
+      "pages": "154–155"
+    },
+    {
+      "id": "w8-kemp-q12",
+      "type": "mcq",
+      "prompt": "Which argument did Leonardo use against the biblical Flood as the cause of fossil shells on mountains?",
+      "choices": [
+        "Shells appear in distinct strata, implying a series of inundations reaching different levels.",
+        "Shells are ‘sports’ of nature produced by astrological influence.",
+        "Shells are found on the very summits, which the Flood covered entirely.",
+        "Molluscs had ample time to crawl inland during the Flood."
+      ],
+      "answer": 0,
+      "explanation": "Strata pointed to several inundations. Leonardo dismissed ‘sports’ of nature ‘out of hand’, noted that shells did not reach the mountaintops, and argued that slow molluscs could not travel so far in the Flood’s 150 days.",
+      "terms": [
+        "fossils-and-the-flood"
+      ],
+      "pages": "159–160"
+    },
+    {
+      "id": "w8-kemp-q13",
+      "type": "mcq",
+      "prompt": "What, for Kemp, is the main limitation of Leonardo’s later critique of traditional physics?",
+      "choices": [
+        "He never tested any theory against experience.",
+        "He replaced Aristotle with a fully mathematical new dynamics that proved wrong.",
+        "He treated traditional laws as abstractions to be qualified, but kept faith in them and never imagined a different mathematics was needed.",
+        "He abandoned natural law altogether in favour of pure description."
+      ],
+      "answer": 2,
+      "explanation": "From about 1507 he saw balances, pulleys and proportional laws as abstractions, but ‘did not doubt that they retained their ultimate validity’. Kemp adds that the limitation was shared by all his contemporaries; Leonardo simply exposed it honestly.",
+      "terms": [
+        "erosion-of-received-wisdom"
+      ],
+      "pages": "156–158"
+    },
+    {
+      "id": "w8-kemp-q14",
+      "type": "mcq",
+      "prompt": "What does the 2003 flight of a glider built from one of Leonardo’s later wing designs show, according to Kemp?",
+      "choices": [
+        "That Leonardo himself built and flew this glider from Monte Cecceri.",
+        "That his insights into how a human inventor might proceed were valid, though he got ‘the right result for the wrong reasons’.",
+        "That Leonardo understood modern aerofoil design and air pressure.",
+        "That his flapping ornithopters from before 1490 could have flown."
+      ],
+      "answer": 1,
+      "explanation": "There is no evidence he built the design, and he ‘knew nothing about aerofoil design in the modern sense’. Still, the cloth wrapped over the leading edge gave enough lift, validating his nature-based approach. He himself saw his early flapping schemes would not work.",
+      "terms": [
+        "uccello"
+      ],
+      "pages": "126–129"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1489,
+      "date": "1489",
+      "event": "Leonardo’s series of skull studies; the frontal sinus recorded for the first time",
+      "termId": "form-and-function",
+      "pages": "97"
+    },
+    {
+      "year": 1489,
+      "date": "before 1490",
+      "event": "First sustained designs for a flapping, human-powered ornithopter",
+      "termId": "uccello",
+      "pages": "125–126"
+    },
+    {
+      "year": 1490,
+      "date": "1490",
+      "event": "Leonardo and Francesco di Giorgio advise the Pavia cathedral authorities",
+      "termId": "francesco-di-giorgio-martini",
+      "pages": "115"
+    },
+    {
+      "year": 1494,
+      "date": "1494",
+      "event": "Charles VIII’s French forces cross Tuscany; the Medici are expelled and Pisa breaks free of Florence",
+      "termId": "arno-diversion",
+      "pages": "145"
+    },
+    {
+      "year": 1500,
+      "date": "1500",
+      "event": "After Ludovico il Moro’s fall, Leonardo works for Venice on the River Isonzo defences against the Turks",
+      "termId": "master-of-water",
+      "pages": "144"
+    },
+    {
+      "year": 1504,
+      "date": "1503–4",
+      "event": "Florence’s failed attempt to divert the Arno around Pisa, with Leonardo as consultant",
+      "termId": "arno-diversion",
+      "pages": "144–146"
+    },
+    {
+      "year": 1505,
+      "date": "1505",
+      "event": "Turin codex on the flight of birds: shift to studying soaring birds and gliding flight",
+      "termId": "uccello",
+      "pages": "126"
+    },
+    {
+      "year": 1507,
+      "date": "winter 1507–8",
+      "event": "Dissection of the ‘centenarian’ at the Hospital of Santa Maria Nuova",
+      "termId": "centenarian-dissection",
+      "pages": "93"
+    },
+    {
+      "year": 1507,
+      "date": "from c. 1507",
+      "event": "Leonardo’s growing erosion of received wisdom across his investigations",
+      "termId": "erosion-of-received-wisdom",
+      "pages": "156"
+    },
+    {
+      "year": 1508,
+      "date": "c. 1508",
+      "event": "Codex Leicester passage on the earth’s ‘vegetative spirit’ written",
+      "termId": "codex-leicester",
+      "pages": "131–132"
+    },
+    {
+      "year": 1510,
+      "date": "1510",
+      "event": "Anatomical series on bones, muscles and tendons—‘to make an end of all this anatomy’",
+      "termId": "body-machine",
+      "pages": "99"
+    },
+    {
+      "year": 2003,
+      "date": "2003",
+      "event": "A glider built to a late Leonardo wing design is flown by Judy Leden on the Sussex Downs",
+      "termId": "uccello",
+      "pages": "128–129"
+    }
+  ]
+}

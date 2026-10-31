@@ -1,0 +1,3236 @@
+{
+  "id": "w9-kuhn-a",
+  "week": 9,
+  "author": "Thomas S. Kuhn",
+  "title": "The Copernican Revolution",
+  "chapter": "Ch. 5, “Copernicus’ Innovation”",
+  "pages": "134–184",
+  "themes": [
+    "continuity-vs-revolution",
+    "mathematics-and-nature",
+    "cosmology",
+    "historiography",
+    "magic-and-the-occult"
+  ],
+  "guide": {
+    "oneLiner": "Kuhn reads *De Revolutionibus* (1543) as a “revolution-making” but not “revolutionary” text: a conservative, Ptolemy-style mathematical treatise whose one novelty, the moving earth, launched a revolution its author barely glimpsed.",
+    "thesis": "Kuhn argues that *De Revolutionibus* is “a revolution-making rather than a revolutionary text”: in every respect except the earth’s motion it is closer to ancient and medieval astronomy than to the Copernicans who followed. Copernicus moved the earth for narrowly technical reasons. He judged Ptolemaic mathematical astronomy a diffuse, inaccurate “monster,” and he wrote for specialists (“Mathematics are for mathematicians”). His physics and cosmology stay Aristotelian: a finite universe, nesting spheres, uniform circular motion, even epicycles and eccentrics. So the finished system was neither simpler nor more accurate than Ptolemy’s. What it offered instead was aesthetic “harmony”: a sun-centered geometry that explains retrograde motion naturally and fixes the order and relative sizes of the orbits. Those arguments persuaded only a small group of mathematical astronomers with a “Neoplatonic ear.” Kuhn concludes that revolutions happen “by degrees.” Copernicus was a “dedicated specialist” whose blinders “may have been functional,” and his followers took from him only the moving earth and the new problems it raised.",
+    "context": "Thomas Kuhn, trained as a physicist, wrote *The Copernican Revolution* (1957) as a history of the overthrow of the earth-centered cosmos for nonspecialist readers, five years before *The Structure of Scientific Revolutions* (1962). Chapter 5 is the hinge of the book. After chapters on ancient astronomy and the late-medieval and Renaissance background, Kuhn turns to Copernicus’ own words, quoting the preface to Pope Paul III and Book One at length with bracketed commentary, then paraphrasing the technical astronomy. It is assigned for the Oct 19 lecture on Copernicus, Brahe, and Kepler to show how a revolution can begin inside the tradition it later destroys.",
+    "sections": [
+      {
+        "title": "Copernicus and the Revolution: a “problem text”",
+        "pages": "134–136",
+        "summary": "*De Revolutionibus* (1543) inaugurates the Copernican Revolution, yet the book itself is “relatively staid, sober, and unrevolutionary.” Kuhn calls it “a revolution-making rather than a revolutionary text.” Its significance can be found only by looking both back to the tradition it came from and forward to the tradition it created.",
+        "points": [
+          "All but the introductory First Book is too mathematical for anyone but a technically proficient astronomer (p. 134).",
+          "Missing from Copernicus’ book: easy and accurate computation of planetary positions, the abolition of epicycles and eccentrics, the dissolution of the spheres, the sun as a star, an infinite universe (p. 135).",
+          "“In every respect except the earth’s motion” the book is closer to ancient and medieval astronomy than to its successors (p. 135).",
+          "A revolution-making work is “at once the culmination of a past tradition and the source of a novel future tradition”; the book is “at once ancient and modern, conservative and radical” (pp. 135–136)."
+        ]
+      },
+      {
+        "title": "Motives for innovation: the preface and the “monster”",
+        "pages": "136–144",
+        "summary": "Copernicus modeled *De Revolutionibus* on the *Almagest* and wrote it to solve the problem of the planets. The earth’s motion began as an “anomalous by-product” of an effort to reform the computation of planetary positions. In his preface to Pope Paul III he charges that the mathematicians are inconsistent and have produced a “monster rather than man.” Kuhn analyzes the monster as diffuseness plus continued inaccuracy, made visible by Copernicus’ Neoplatonism and by scholastic criticism.",
+        "points": [
+          "Dedication to Pope Paul III: he fears being “hissed off the stage” and kept the work back “to a fourth period of nine years” until friends urged publication (pp. 137–138).",
+          "Complaints: the mathematicians cannot fix the constant length of the year; some use homocentric spheres, others eccentrics and epicycles; the equant violates uniform motion (pp. 138–139).",
+          "By Copernicus’ day there were “a dozen or more” variant “Ptolemaic” systems, none better than Ptolemy’s; thirteen more centuries of data, plus corrupt and miscopied records, exposed the errors (pp. 139–141).",
+          "Copernicus found the earth’s motion in ancient authors (Hicetas via Cicero; Philolaus, Heraclides, and Ecphantus via Plutarch) and found that with it nothing “could be moved” without disrupting the whole (p. 142).",
+          "“Mathematics are for mathematicians”: he dismisses Scripture-twisting critics and Lactantius, and offers his work to the calendar reform debated at the Lateran Council under Leo X (p. 143).",
+          "The moving earth was not new (Aristarchus, Oresme, Nicholas of Cusa); what was unprecedented was the detailed mathematical system built on it (p. 144)."
+        ]
+      },
+      {
+        "title": "Copernicus’ physics and cosmology (Book One)",
+        "pages": "144–155",
+        "summary": "Book One is a nontechnical sketch for laymen. Kuhn calls its arguments “profoundly unconvincing” and finds them almost all Aristotelian or scholastic. Copernicus argues that the universe and the earth are spherical, that celestial motion is uniform and circular, and that rotation is natural to any sphere, so the earth can turn without flying apart. Kuhn concludes that the universe of *De Revolutionibus* is classical in every respect compatible with a moving earth.",
+        "points": [
+          "Book I, ch. 3 shows Copernicus knew the recent voyages of discovery (America, Cathay) and their corrections to Ptolemy’s geography (pp. 146–147).",
+          "He is “even more Aristotelian” than many predecessors: he refuses the equant’s violation of uniform circular motion (p. 148).",
+          "Relative motion: a moving observer sees the motion in external bodies, like Aeneas’ ship in Virgil from which “lands and cities retire” (pp. 149, 152).",
+          "Reply to Ptolemy: a natural rotation, unlike a violent one, cannot tear the earth apart; falling bodies have a “double motion,” as Oresme had argued (pp. 151–153).",
+          "Gravity is “a natural inclination” given by the Creator so that parts form spheres, in the sun, moon, and planets too (p. 154).",
+          "Kuhn: this theory of motion is “singularly incongruous” and largely unoriginal; Copernicus did not accept the earth’s motion for reasons drawn from physics (pp. 154–155)."
+        ]
+      },
+      {
+        "title": "Copernican astronomy: the two spheres and the sun",
+        "pages": "155–165",
+        "summary": "Copernicus gives the earth three motions: a daily rotation, an annual orbit, and an annual conical motion of the axis. A rotating earth reproduces the stars’ daily circles, and an orbiting earth reproduces the sun’s annual path and the seasons. For the sun and stars, though, the two systems are equivalent “and the Ptolemaic is simpler.” To keep a moving earth consistent with observation, Copernicus must vastly enlarge the sphere of the stars.",
+        "points": [
+          "Horizon argument: observation only requires the earth to stay within a tiny sphere near the center, so it may orbit if the stellar sphere is huge (pp. 156–159).",
+          "With Aristarchus’ earth–sun distance and 0.1° accuracy, the stellar sphere must be at least 1,528,000 earth radii, against Al Fargani’s 20,110: a volume at least 400,000 times larger (p. 160).",
+          "Stellar parallax should appear but was not seen, even with telescopes, until 1838 (pp. 163–164).",
+          "The third (conical) motion is needed only because Copernicus pictures the earth carried by a sphere, like the sun in the old system (pp. 164–165)."
+        ]
+      },
+      {
+        "title": "Copernican astronomy: the planets",
+        "pages": "165–171",
+        "summary": "Only with the planets does Copernicus’ innovation show a real basis. Retrograde motion, and the unequal times the planets take to circle the ecliptic, become appearances produced by the earth’s motion, with no major epicycles needed. A seven-circle system matches Ptolemy’s twelve for a qualitative account, but it does not work. The full system needed minor epicycles and eccentrics (over thirty circles) and was no more accurate than Ptolemy’s.",
+        "points": [
+          "Planets retrogress only when the earth overtakes them (superior planets) or they overtake the earth (inferior planets), so retrogression coincides with closest approach (p. 167).",
+          "Seven circles against Ptolemy’s twelve is “a propaganda victory” that is “largely an illusion” (p. 169).",
+          "The system is not “really a sun-centered system at all”: the center of the earth’s orbit is displaced from the sun and itself moves (p. 170).",
+          "The moon needs three circles; Mars rides an epicycle on an eccentric whose center moves with the earth’s orbit (pp. 170–171).",
+          "Third incongruity: the preface indicts Ptolemy for inaccuracy, complexity, and inconsistency, and the book convicts itself of the same faults; it does not even agree with the *Commentariolus* (p. 171)."
+        ]
+      },
+      {
+        "title": "The harmony of the Copernican system",
+        "pages": "171–181",
+        "summary": "On practical grounds the system failed; historically it succeeded, because a few successors were won over by its aesthetic appeal. Sun-centered geometry explains the limited elongation of Mercury and Venus, fixes the order of all the planets, and makes the relative sizes of the orbits measurable, so no part can be moved without upsetting the whole. Kuhn reads Book I, ch. 10 (“In the middle of all sits Sun enthroned”) as an argument from harmony that appealed only to a Neoplatonic subgroup of mathematical astronomers.",
+        "points": [
+          "The real appeal was “aesthetic rather than pragmatic,” and the initial choice “could only be a matter of taste” (p. 172).",
+          "Ptolemy ties the epicycle centers of Mercury and Venus to the earth–sun line ad hoc; in Copernicus’ geometry the limit follows automatically (pp. 172–173).",
+          "Periods settle the old debate about Mercury, Venus, and the sun: Mars 687 days, Venus 225, Mercury 88 (pp. 173–174).",
+          "In Ptolemy any planet’s deferent and epicycle can be shrunk or expanded at will; in Copernicus, elongation triangles fix the relative sizes of the orbits (pp. 175–176).",
+          "Copernicus’ ch. 10: fixed stars (immobile), Saturn 30 years, Jupiter 12, Mars 2, earth with moon, Venus 9 months, Mercury 80 days; the sun is “the Lamp, the Mind, the Ruler,” Hermes Trismegistus’ “Visible God” (pp. 177–180).",
+          "Harmony arguments explain nothing Ptolemy could not; they make it more natural, which is “nothing if not impressive. But it may well be nothing” (pp. 180–181)."
+        ]
+      },
+      {
+        "title": "Revolution by degrees",
+        "pages": "181–184",
+        "summary": "Copernicus can be called the first modern or the last great Ptolemaic astronomer. Kuhn calls that debate “in principle absurd”: Copernicus is a Renaissance astronomer in whom two traditions merge, like a bend in a road. His followers took only the threefold motion of the earth and the new problems it raised. Major upheavals occur by degrees, and Copernicus’ specialist blinders may be exactly what let him start one.",
+        "points": [
+          "Only on the position and motion of the earth did Copernicus break with the Ptolemaic tradition; his cosmology, physics, and mathematical devices stayed traditional (pp. 181–182).",
+          "“Modern astronomy looks back to the *De Revolutionibus* as Copernicus had looked back to Hipparchus and Ptolemy” (p. 183).",
+          "*De Revolutionibus* initiates a revolution through a small innovation; Newton’s *Principia* terminates one by integrating many concepts (p. 183).",
+          "Copernicus was “a dedicated specialist”: discrepancies of a few degrees led him to embrace a cosmological heresy, which he kept for its harmony alone (p. 184).",
+          "The later technical books are his real contribution: “Had Copernicus’ cosmological First Book appeared alone,” the Revolution would bear someone else’s name (p. 184)."
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "The book gave rise to a revolution that it had scarcely enunciated. It is a revolution-making rather than a revolutionary text.",
+        "page": "135",
+        "context": "Kuhn’s verdict on *De Revolutionibus*, near the start of Ch. 5.",
+        "whyItMatters": "The most useful line for any ID on *De Revolutionibus* or Copernicus. It casts the book as a hinge between two traditions rather than a clean break."
+      },
+      {
+        "quote": "In every respect except the earth’s motion the *De Revolutionibus* seems more closely akin to the works of ancient and medieval astronomers and cosmologists than to the writings of the succeeding generations",
+        "page": "135",
+        "context": "Kuhn, listing what the “Copernican Revolution” included that Copernicus’ own book lacks.",
+        "whyItMatters": "Direct support for the continuity angle (the instructor’s model ID #1). The revolution was not instantaneous; the founding text belongs more to the past than to the future."
+      },
+      {
+        "quote": "each part excellently drawn, but not related to a single body, and since they in no way match each other, the result would be monster rather than man.",
+        "page": "139",
+        "context": "Copernicus, preface to Pope Paul III, on the astronomy of “the mathematicians.”",
+        "whyItMatters": "Copernicus’ complaint is about coherence and principle, not physics or religion. Pair it with Kuhn’s diagnosis: diffuseness and continued inaccuracy."
+      },
+      {
+        "quote": "It was mathematical planetary astronomy, not cosmology or philosophy, that Copernicus found monstrous, and it was the reform of mathematical astronomy that alone compelled him to move the earth.",
+        "page": "143",
+        "context": "Kuhn, glossing “Mathematics are for mathematicians,” the first essential incongruity.",
+        "whyItMatters": "Use it for the motivation angle: a narrowly technical aim produced a cosmological revolution."
+      },
+      {
+        "quote": "The preface to the *De Revolutionibus* opens with a forceful indictment of Ptolemaic astronomy for its inaccuracy, complexity, and inconsistency, yet before Copernicus’ text closes, it has convicted itself of exactly the same shortcomings.",
+        "page": "171",
+        "context": "Kuhn on the “third great incongruity” and “the immense irony of Copernicus’ lifework.”",
+        "whyItMatters": "Evidence for the practical-advantages angle (model ID #2): the system was neither simpler nor more accurate, so other factors drove its adoption."
+      },
+      {
+        "quote": "the real appeal of sun-centered astronomy was aesthetic rather than pragmatic. To astronomers the initial choice between Copernicus’ system and Ptolemy’s could only be a matter of taste",
+        "page": "172",
+        "context": "Kuhn, opening “The Harmony of the Copernican System.”",
+        "whyItMatters": "Supports model ID #3 on harmony: a scientific tradition includes shared values and taste, not just a model that fits data."
+      },
+      {
+        "quote": "In the middle of all sits Sun enthroned. In this most beautiful temple could we place this luminary in any better position from which he can illuminate the whole at once?",
+        "page": "179",
+        "context": "Copernicus, *De Revolutionibus* Book I, ch. 10, “Of the Order of the Heavenly Bodies.”",
+        "whyItMatters": "Shows Neoplatonic and Hermetic sun imagery inside a technical treatise. It goes on to cite Hermes Trismegistus’ “Visible God” (p. 180). Good for essays on magic, Neoplatonism, and science."
+      },
+      {
+        "quote": "Had Copernicus’ cosmological First Book appeared alone, the Copernican Revolution would and should be known by someone else’s name.",
+        "page": "184",
+        "context": "Kuhn’s final sentence on Copernicus as a “dedicated specialist.”",
+        "whyItMatters": "Locates Copernicus’ real contribution in the detailed mathematics of the later books, not in bold cosmology. Useful against heroic, idea-centered stories."
+      }
+    ],
+    "beforeYouRead": [
+      "If *De Revolutionibus* launched the Copernican Revolution, why might a historian call it “unrevolutionary”?",
+      "What was wrong with Ptolemaic astronomy around 1500, in Copernicus’ own view?",
+      "Did putting the sun at the center make astronomy simpler or more accurate? Guess, then check pp. 169–171.",
+      "If a new system is not more accurate, what else could persuade astronomers to adopt it?",
+      "Should Copernicus be called the first modern astronomer or the last Ptolemaic one?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What does Kuhn mean by calling *De Revolutionibus* a “revolution-making rather than a revolutionary” text?",
+        "a": "Its consequences were revolutionary, but the book itself is classical in every respect except the earth’s motion. It is both the culmination of the ancient tradition and the source of a new one, and it shifted the direction of astronomy in ways its author did not foresee.",
+        "pages": "135–136"
+      },
+      {
+        "q": "What two features made Ptolemaic astronomy a “monster,” and why could Copernicus see it when earlier astronomers had not?",
+        "a": "Diffuseness (a dozen or more variant “Ptolemaic” systems, so the tradition no longer specified techniques or results) and continued inaccuracy, exposed by thirteen centuries of extra data. He could see it because of the wider climate of opinion: his Neoplatonic bias toward simple mathematical order and the tradition of scholastic criticism.",
+        "pages": "139–141"
+      },
+      {
+        "q": "Was the earth’s motion Copernicus’ original idea? If not, what was original?",
+        "a": "No. He cites Pythagoreans, Heraclides, and Hicetas, refers elsewhere to Aristarchus, and probably knew of Nicholas of Cusa. What was unprecedented was a detailed mathematical system built on the earth’s motion, using it to solve an existing astronomical problem.",
+        "pages": "142–144"
+      },
+      {
+        "q": "In what ways does Copernicus’ universe remain traditional?",
+        "a": "It is finite and spherical; nesting spheres still carry the planets; all motions are uniform circles or compounds of circles; his physics of natural motion is Aristotelian and scholastic; he rejects the equant for violating uniform motion; and he still needs epicycles and eccentrics. The sun simply takes over the earth’s old central role.",
+        "pages": "148–155"
+      },
+      {
+        "q": "How does a moving earth explain retrograde motion?",
+        "a": "Retrogression is only apparent. A planet seems to move westward when the earth overtakes a superior planet, or when an inferior planet overtakes the earth. So retrogression happens only when the planet is nearest the earth, and no major epicycles are needed.",
+        "pages": "165–167"
+      },
+      {
+        "q": "Was the Copernican system simpler or more accurate than Ptolemy’s?",
+        "a": "Neither. The seven-circle version gives only a qualitative account. To match Ptolemy’s accuracy Copernicus needed minor epicycles and eccentrics, over thirty circles, as Ptolemy did, and his results were as accurate as Ptolemy’s but no more.",
+        "pages": "169–171"
+      },
+      {
+        "q": "What can Copernicus’ system determine that Ptolemy’s could not?",
+        "a": "The order and relative sizes of all the planetary orbits, directly from observation. Periods settle the order (Mercury 88 days, Venus 225), and maximum-elongation triangles give relative distances. In Ptolemy’s system any planet’s deferent and epicycle could be shrunk or expanded at will without changing the appearances.",
+        "pages": "173–176"
+      },
+      {
+        "q": "Why does Kuhn think Copernicus’ narrowness as a specialist may have been an advantage?",
+        "a": "His “blinders” made him so troubled by small errors of prediction that he embraced the heresy of a moving earth, kept it for its harmony alone, ignored its nonastronomical consequences, and worked out its mathematics in painstaking detail in the later books that launched a new tradition.",
+        "pages": "184"
+      }
+    ],
+    "bigPicture": [
+      "Continuity vs. revolution: Kuhn’s Copernicus is “neither an ancient nor a modern but rather a Renaissance astronomer in whose work the two traditions merge,” the classic case for revolutions happening “by degrees” (pp. 182–183). Kuhn later recast such episodes in *The Structure of Scientific Revolutions* (1962), the source of the paradigm vocabulary used in the instructor’s model IDs; here he already calls the moving earth an “anomaly” (pp. 137, 155).",
+      "Mathematics and nature: Copernicus insists “Mathematics are for mathematicians,” yet treats his geometry as the real structure of the cosmos; an orderly Creator implies a mathematically neat universe. The Revolution “was not primarily a revolution in the mathematical techniques … but it began as one” (pp. 142–144).",
+      "Magic and the occult: Neoplatonism (the Pythagorean secrecy of the letter of Lysis, the sun as Hermes Trismegistus’ “Visible God,” the “Neoplatonic ear for mathematical harmonies”) shaped both why Copernicus saw a monster and who was persuaded (pp. 137, 141, 180–181).",
+      "Links: backward to Ptolemy’s *Almagest* (the book’s model), Aristotle’s physics of natural motion, Martianus Capella, and medieval critics like Oresme; forward to Kuhn Ch. 6 (the companion reading: the book’s reception, Osiander’s preface, Brahe, Kepler, Galileo), whose figures “began their research from the point at which Copernicus had stopped” (p. 183)."
+    ],
+    "examAngles": [
+      "ID on *De Revolutionibus* or Copernicus: identify it (1543, sun-centered, dedicated to Paul III, modeled on the *Almagest*), then argue with Kuhn that it is “revolution-making,” not “revolutionary,” traditional in everything but the earth’s motion.",
+      "Practical comparison for a surprising Y: seven circles against twelve was “largely an illusion”; both full systems used over thirty circles and neither was more accurate, so taste and harmony, not data, drove adoption.",
+      "Motivation angle: Copernicus moved the earth to reform mathematical astronomy (the “monster”), not for physical or cosmological reasons; his physics stayed Aristotelian.",
+      "Essay on continuity vs. revolution, or on whether there was a Scientific Revolution: use Kuhn’s bend-in-the-road image and his claim that “major upheavals in the fundamental concepts of science occur by degrees.”",
+      "Essay on Neoplatonism or aesthetics in science: the harmony arguments appealed to a “limited and perhaps irrational subgroup” of mathematical astronomers with a “Neoplatonic ear.”"
+    ]
+  },
+  "terms": [
+    {
+      "id": "copernicus",
+      "term": "Nicholas Copernicus",
+      "aka": [
+        "Copernicus",
+        "Nicolaus Copernicus",
+        "Mikołaj Kopernik"
+      ],
+      "category": "person",
+      "when": "1473–1543",
+      "year": 1473,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "mathematics-and-nature",
+        "cosmology"
+      ],
+      "identification": "Nicholas Copernicus (1473–1543), Polish astronomer and church canon, among the first Europeans to revive the full Hellenistic tradition of mathematical astronomy. In *De Revolutionibus* (1543) he built the first detailed astronomical system on a moving earth circling a central sun, to solve the “problem of the planets” Ptolemy left unsolved.",
+      "significance": [
+        {
+          "x": "Copernicus’ reasons for moving the earth",
+          "y": "he did it to reform the computation of planetary positions, not for physical or cosmological reasons; the earth’s motion began as an “anomalous by-product” of technical astronomy",
+          "z": "though few aspects of Western thought escaped the innovation’s consequences, the revolution began as a specialist’s repair of mathematical technique, not as a new worldview",
+          "pages": "136–137, 143"
+        },
+        {
+          "x": "Kuhn’s portrait of Copernicus as a “dedicated specialist” wearing “blinders”",
+          "y": "his narrow focus may have been functional: it made a few degrees of predictive error worth a cosmological heresy and let him ignore that heresy’s earthly absurdities",
+          "z": "it suggests that the person who starts a revolution need not grasp it; Copernicus could hardly “assimilate the Revolution born from his work”",
+          "pages": "155, 184"
+        },
+        {
+          "x": "the debate over whether Copernicus was the first modern or the last great Ptolemaic astronomer",
+          "y": "Kuhn finds the debate “in principle absurd”: Copernicus is a Renaissance astronomer in whom two traditions merge, like a bend belonging to both stretches of a road",
+          "z": "it rejects sorting historical figures into “ancients” and “moderns,” showing how a turning point can be continuous with both what precedes and what follows",
+          "pages": "181–182"
+        }
+      ],
+      "keyFacts": [
+        "Modeled *De Revolutionibus* (1543) on Ptolemy’s *Almagest* and aimed it at the few astronomers able to read Ptolemy (p. 136)",
+        "Dedicated the book to Pope Paul III, saying he had kept it back “to a fourth period of nine years” (pp. 137–138)",
+        "Circulated an earlier sun-centered version in the manuscript *Commentariolus* (p. 138)",
+        "Studied solar and lunar motions for calendar reform on the advice of Paul, Bishop of Sempronia, after the question was left undecided at the Lateran Council under Leo X (p. 143)",
+        "Cited ancient precedents for the earth’s motion (Hicetas, Philolaus, Heraclides, Ecphantus; Aristarchus in an earlier manuscript) (pp. 142, 144)",
+        "Gave the earth three motions: daily rotation, annual orbit, and annual conical motion of the axis (p. 155)",
+        "Rejected the equant as a violation of uniform circular motion, making him “even more Aristotelian” than many predecessors (p. 148)"
+      ],
+      "keywords": [
+        [
+          "1543"
+        ],
+        [
+          "de revolutionibus",
+          "on the revolutions"
+        ],
+        [
+          "moving earth",
+          "motion of the earth",
+          "earth moves",
+          "sun-centered",
+          "heliocentric"
+        ],
+        [
+          "problem of the planets",
+          "planetary position",
+          "mathematical astronomy"
+        ],
+        [
+          "harmony",
+          "harmonious",
+          "aesthetic"
+        ],
+        [
+          "revolution-making",
+          "traditional",
+          "conservative",
+          "last great ptolemaic",
+          "ancient and modern"
+        ],
+        [
+          "ptolemy",
+          "ptolemaic",
+          "almagest"
+        ],
+        [
+          "specialist",
+          "blinders"
+        ]
+      ],
+      "related": [
+        "de-revolutionibus",
+        "heliocentrism",
+        "ptolemy",
+        "preface-to-pope-paul-iii",
+        "copernicus-monster",
+        "revolution-making-text",
+        "copernicus-as-specialist",
+        "rheticus",
+        "osiander",
+        "kuhn"
+      ],
+      "pitfalls": [
+        "Copernicus was not the first to propose a moving earth, and he cites ancient advocates himself; his novelty was the detailed mathematical system (p. 144).",
+        "He did not abolish epicycles, eccentrics, the spheres, or the finite universe; those changes came from his successors (pp. 135, 155).",
+        "His motive was not physics or a new cosmology but the reform of mathematical astronomy (p. 143)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "134–184"
+        }
+      ]
+    },
+    {
+      "id": "de-revolutionibus",
+      "term": "De Revolutionibus",
+      "aka": [
+        "De Revolutionibus Orbium Caelestium",
+        "De revolutionibus orbium coelestium",
+        "On the Revolutions of the Heavenly Spheres"
+      ],
+      "category": "text",
+      "when": "1543",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "cosmology",
+        "mathematics-and-nature"
+      ],
+      "identification": "*De Revolutionibus Orbium Caelestium* (1543), Copernicus’ treatise, dedicated to Pope Paul III and modeled on Ptolemy’s *Almagest*. It presented a sun-centered astronomy in which the earth spins daily and circles the sun yearly; all but its introductory First Book was too mathematical for non-astronomers.",
+      "significance": [
+        {
+          "x": "the technical content of *De Revolutionibus* set against ancient and medieval astronomy",
+          "y": "in every respect except the earth’s motion it is closer to ancient and medieval astronomy than to its Copernican successors; spheres, circles, epicycles, and a finite universe all remain",
+          "z": "Kuhn calls it “revolution-making” rather than “revolutionary”: it shifted the direction of astronomy without itself containing the Revolution, so scientific revolutions are not instantaneous",
+          "pages": "135, 155"
+        },
+        {
+          "x": "the practical performance of the full system in the later books",
+          "y": "it was neither simpler nor more accurate than Ptolemy’s, since both used over thirty circles, so the book convicts itself of the faults its preface charges against Ptolemy",
+          "z": "something other than accuracy or economy, namely the aesthetic “harmony” of sun-centered geometry, won the first converts, so empirical success alone cannot explain theory choice",
+          "pages": "169–172"
+        },
+        {
+          "x": "what Copernicus’ followers actually took from the book",
+          "y": "they treated its traditional framework as inessential: Copernicanism meant “the threefold motion of the earth and, initially, that alone,” plus the new problems it raised",
+          "z": "a book’s historical meaning is made partly by its readers; it could be the starting point of a new tradition as well as the culmination of an old one",
+          "pages": "182–183"
+        }
+      ],
+      "keyFacts": [
+        "Published 1543; full title *De Revolutionibus Orbium Caelestium* (p. 134)",
+        "Modeled on the *Almagest* and written for the small group able to read Ptolemy (p. 136)",
+        "Opens with Copernicus’ prefatory letter to Pope Paul III (p. 137)",
+        "Book One is a nontechnical sketch for laymen whose arguments Kuhn calls “profoundly unconvincing” (p. 145)",
+        "Book One, ch. 10 gives the order of the planets and the “Sun enthroned” passage (pp. 177–180)",
+        "The later books give the full quantitative system with minor epicycles and eccentrics, over thirty circles (pp. 169–171)",
+        "Not consistent with the earlier *Commentariolus* version of the system (p. 171)"
+      ],
+      "keywords": [
+        [
+          "1543"
+        ],
+        [
+          "copernicus"
+        ],
+        [
+          "paul iii",
+          "pope"
+        ],
+        [
+          "almagest",
+          "ptolemy"
+        ],
+        [
+          "revolution-making",
+          "not revolutionary",
+          "unrevolutionary"
+        ],
+        [
+          "moving earth",
+          "motion of the earth",
+          "earth moves",
+          "sun-centered",
+          "heliocentric"
+        ],
+        [
+          "neither simpler nor more accurate",
+          "not simpler",
+          "not more accurate",
+          "thirty circles"
+        ],
+        [
+          "first book",
+          "book one",
+          "book i"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "preface-to-pope-paul-iii",
+        "revolution-making-text",
+        "incongruities-of-de-revolutionibus",
+        "commentariolus",
+        "almagest",
+        "osiander",
+        "rheticus",
+        "heliocentrism"
+      ],
+      "pitfalls": [
+        "The preface Kuhn quotes is Copernicus’ own signed letter to Pope Paul III, not the anonymous “To the Reader” preface that Osiander inserted; Ch. 5 does not discuss Osiander (Kuhn takes him up in Ch. 6).",
+        "The famous seven-circle system appears only in the First Book; the working system of the later books used over thirty circles (p. 169).",
+        "Its consequences are revolutionary; its contents mostly are not (p. 135)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "134–184"
+        }
+      ]
+    },
+    {
+      "id": "copernican-revolution",
+      "term": "Copernican Revolution",
+      "category": "event",
+      "when": "1543 onward (16th–17th centuries)",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "cosmology",
+        "historiography"
+      ],
+      "identification": "Kuhn’s name for the upheaval in astronomical and cosmological thought inaugurated by Copernicus’ *De Revolutionibus* (1543): the shift from an earth-centered to a sun-centered universe. It was completed only by successors who abolished epicycles and spheres, made the sun a star, and expanded the universe toward infinity.",
+      "significance": [
+        {
+          "x": "where the defining features of the Copernican Revolution actually appear",
+          "y": "most of them (accurate computation, abolition of epicycles and eccentrics, dissolution of the spheres, the sun as a star, an infinite universe) are absent from Copernicus’ own book",
+          "z": "a revolution named for one person and one text was in fact a multi-generation process; Kuhn calls this the “second essential incongruity” of *De Revolutionibus*",
+          "pages": "135, 155"
+        },
+        {
+          "x": "how the Revolution began",
+          "y": "it “was not primarily a revolution in the mathematical techniques employed to compute planetary position, but it began as one”",
+          "z": "a transformation of cosmology and worldview can start from a narrow technical problem inside a specialist discipline",
+          "pages": "143–144"
+        }
+      ],
+      "keyFacts": [
+        "Inaugurated by the publication of *De Revolutionibus* in 1543 (p. 134)",
+        "Kuhn treats it as “in many respects typical” of major conceptual upheavals in science (p. 134)",
+        "Required a vastly larger stellar sphere, “a first step” toward the infinite universe of Copernicus’ successors (p. 157)",
+        "Completed by followers who began “from the point at which Copernicus had stopped” (p. 183)",
+        "Copernicus’ legacy was the new problems raised by a moving earth, not the book’s traditional elements (pp. 182–183)",
+        "Newton’s *Principia* “terminates” such a revolution by integrating concepts from many sources (p. 183)"
+      ],
+      "keywords": [
+        [
+          "1543",
+          "de revolutionibus"
+        ],
+        [
+          "copernicus"
+        ],
+        [
+          "by degrees",
+          "gradual",
+          "not instantaneous"
+        ],
+        [
+          "epicycles",
+          "spheres",
+          "infinite universe"
+        ],
+        [
+          "successors",
+          "followers",
+          "later copernicans"
+        ],
+        [
+          "newton",
+          "principia"
+        ],
+        [
+          "planetary position",
+          "mathematical technique"
+        ]
+      ],
+      "related": [
+        "de-revolutionibus",
+        "copernicus",
+        "revolution-making-text",
+        "incongruities-of-de-revolutionibus",
+        "scientific-revolution",
+        "principia",
+        "newton",
+        "kuhn"
+      ],
+      "pitfalls": [
+        "Do not equate the Copernican Revolution with the contents of *De Revolutionibus*; Kuhn says it is “scarcely to be found” there (p. 155).",
+        "It was not a sudden event of 1543: “Major upheavals in the fundamental concepts of science occur by degrees” (p. 183)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "134–135, 143–144, 155, 181–184"
+        }
+      ]
+    },
+    {
+      "id": "revolution-making-text",
+      "term": "Revolution-making (vs. revolutionary) text",
+      "aka": [
+        "revolution-making work",
+        "revolution-making rather than revolutionary"
+      ],
+      "category": "concept",
+      "when": "Kuhn, 1957",
+      "year": 1957,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "historiography"
+      ],
+      "identification": "Kuhn’s term (*The Copernican Revolution*, 1957) for a work like *De Revolutionibus* that gives rise to a revolution it “had scarcely enunciated”: a text that shifts the direction of scientific thought, being “at once the culmination of a past tradition and the source of a novel future tradition.”",
+      "significance": [
+        {
+          "x": "Kuhn’s distinction between “revolution-making” and “revolutionary” texts",
+          "y": "the book that launched the Copernican Revolution is itself “staid, sober, and unrevolutionary”; its importance lies “less in what it says itself than in what it caused others to say”",
+          "z": "it moves historical attention from a text’s contents to its consequences and reception, explaining how a revolution can be born inside the tradition it destroys",
+          "pages": "135"
+        },
+        {
+          "x": "Kuhn’s closing reassessment of the book’s “incongruities”",
+          "y": "what looked like contradictions (Aristotelian physics, spheres, epicycles) are “essential and typical characteristics of any revolution-making work,” since no individual can replace all the tools of a traditional education",
+          "z": "it reframes conservatism as a condition of innovation rather than a failure: revolutions proceed “by degrees” through small innovations that pose new problems",
+          "pages": "183"
+        },
+        {
+          "x": "Kuhn’s contrast between *De Revolutionibus* and Newton’s *Principia*",
+          "y": "a single work can be preeminent either by initiating a revolution with a small innovation that presents new problems or by terminating one through integrating many concepts",
+          "z": "it gives a model of scientific change in which books play different roles at the start and end of a revolution, rather than one heroic text doing it all",
+          "pages": "183"
+        }
+      ],
+      "keyFacts": [
+        "Defined as texts “that shift the direction in which scientific thought develops” (p. 135)",
+        "Such texts are “a relatively frequent and extremely significant phenomenon” in science (p. 135)",
+        "*De Revolutionibus* has a “dual nature”: “at once ancient and modern, conservative and radical” (p. 136)",
+        "It must be read by looking “simultaneously to its past and to its future” (p. 136)",
+        "Kuhn’s analogy: Copernicus’ work is like the bend in a road, belonging to both sections or to neither (p. 182)",
+        "Contrast: Newton’s *Principia* “terminates revolution by integrating concepts derived from many sources” (p. 183)"
+      ],
+      "keywords": [
+        [
+          "revolution-making",
+          "revolution making"
+        ],
+        [
+          "not revolutionary",
+          "unrevolutionary",
+          "staid",
+          "sober"
+        ],
+        [
+          "culmination",
+          "past tradition"
+        ],
+        [
+          "new tradition",
+          "future tradition"
+        ],
+        [
+          "consequences",
+          "caused others to say"
+        ],
+        [
+          "by degrees",
+          "bend in the road",
+          "bend"
+        ],
+        [
+          "principia",
+          "newton"
+        ]
+      ],
+      "related": [
+        "de-revolutionibus",
+        "copernican-revolution",
+        "incongruities-of-de-revolutionibus",
+        "kuhn",
+        "paradigm",
+        "principia"
+      ],
+      "pitfalls": [
+        "“Revolution-making” is not praise for radical content; it means the book caused a revolution its own pages scarcely state (p. 135).",
+        "Ch. 5 never uses the word “paradigm”; Kuhn introduced it as a technical term later, in *The Structure of Scientific Revolutions* (1962)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "135–136, 181–184"
+        }
+      ]
+    },
+    {
+      "id": "incongruities-of-de-revolutionibus",
+      "term": "Kuhn’s three “incongruities” of De Revolutionibus",
+      "aka": [
+        "incongruities of the De Revolutionibus",
+        "essential incongruities"
+      ],
+      "category": "concept",
+      "when": "Kuhn, 1957",
+      "year": 1957,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "historiography",
+        "mathematics-and-nature"
+      ],
+      "identification": "Kuhn’s organizing device in Ch. 5: three gaps between *De Revolutionibus* and its historical role. (1) A narrowly technical work (“Mathematics are for mathematicians”) had vast consequences; (2) the Copernican Revolution is “scarcely to be found” in it; (3) it indicts Ptolemy’s complexity and inaccuracy yet is no simpler or more accurate.",
+      "significance": [
+        {
+          "x": "the third incongruity, the “immense irony” of Copernicus’ lifework",
+          "y": "the faults Copernicus charged against Ptolemaic astronomy (inaccuracy, complexity, inconsistency) reappear in his own system: “A new Copernicus could have turned the identical arguments against him”",
+          "z": "Copernicus “did not solve the problem of the planets,” so his success must be explained by something other than better results",
+          "pages": "169, 171"
+        },
+        {
+          "x": "how Kuhn finally resolves the incongruities in “Revolution by Degrees”",
+          "y": "he concludes they “are not really incongruities at all”; they only look odd to readers who expect the whole Copernican Revolution inside the book that names it",
+          "z": "it warns against reading later outcomes back into a founding text, an expectation Kuhn says “derives from a misunderstanding” of how new scientific thought is produced",
+          "pages": "183"
+        }
+      ],
+      "keyFacts": [
+        "First: “the disproportion between the objective that motivated Copernicus’ innovation and the innovation itself” (p. 137)",
+        "First, restated: “‘Mathematics are for mathematicians.’ There is the first essential incongruity” (p. 143)",
+        "Second: “The Copernican Revolution, as we know it, is scarcely to be found in the *De Revolutionibus*” (p. 155)",
+        "Third: “Copernicus’ system is neither simpler nor more accurate than Ptolemy’s” (p. 171)",
+        "*De Revolutionibus* is not even consistent with the earlier *Commentariolus* (p. 171)",
+        "Resolution: they are “essential and typical characteristics of any revolution-making work” (p. 183)"
+      ],
+      "keywords": [
+        [
+          "incongruity",
+          "incongruities"
+        ],
+        [
+          "mathematics are for mathematicians",
+          "technical",
+          "specialist"
+        ],
+        [
+          "scarcely to be found",
+          "classical universe",
+          "aristotelian"
+        ],
+        [
+          "neither simpler nor more accurate",
+          "not simpler",
+          "not more accurate"
+        ],
+        [
+          "irony",
+          "same shortcomings",
+          "convicted itself"
+        ],
+        [
+          "revolution-making",
+          "typical"
+        ]
+      ],
+      "related": [
+        "de-revolutionibus",
+        "revolution-making-text",
+        "copernicus-monster",
+        "whig-history",
+        "copernican-revolution",
+        "problem-of-the-planets"
+      ],
+      "pitfalls": [
+        "Kuhn calls two passages the “first” incongruity (pp. 137, 143), but both make one point: a narrowly technical aim produced a world-changing innovation.",
+        "Kuhn ends by denying these are true contradictions, so don’t present them as Copernicus’ mistakes (p. 183)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "137, 143, 155, 169–171, 183"
+        }
+      ]
+    },
+    {
+      "id": "preface-to-pope-paul-iii",
+      "term": "Copernicus’ Preface to Pope Paul III",
+      "aka": [
+        "dedication to Paul III",
+        "prefatory letter",
+        "Copernicus’ preface"
+      ],
+      "category": "text",
+      "when": "1543 (printed with De Revolutionibus)",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "mathematics-and-nature",
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "Copernicus’ signed dedicatory letter to Pope Paul III at the opening of *De Revolutionibus* (1543). It explains his motive (the mathematicians’ inconsistency had produced a “monster”), his sources (ancient advocates of a moving earth), and his intended audience: “Mathematics are for mathematicians.”",
+      "significance": [
+        {
+          "x": "the complaints Copernicus lists in his preface",
+          "y": "they are purely technical (inconsistent methods, the equant, an uncertain year length, a “monster” of mismatched parts), not physical, cosmological, or religious objections to an earth-centered universe",
+          "z": "Kuhn reads this as the first time a competent astronomer rejected the tradition “for reasons internal to his science,” so the Revolution began inside professional astronomy",
+          "pages": "138–139"
+        },
+        {
+          "x": "Copernicus’ dismissal of critics “ignorant of mathematics” who twist Scripture",
+          "y": "he stakes the question on specialist mathematical judgment rather than Scripture or common sense, so converts would have to trust abstruse mathematics over “the first evidence of their senses”",
+          "z": "it shows Copernicus claiming authority for mathematicians over laymen and theologians, a boundary that shaped both the book’s form and who could judge it",
+          "pages": "143"
+        },
+        {
+          "x": "the Pythagorean allusions in the preface (the letter of Lysis to Hipparchus)",
+          "y": "Copernicus nearly withheld his theory like the Pythagoreans who shared “philosophic mysteries only to intimates,” having held it back “to a fourth period of nine years”",
+          "z": "Kuhn reads this as Copernicus’ participation in the Renaissance revival of Neoplatonism, which also underlies his equation of an “orderly” cosmos with a mathematically neat one",
+          "pages": "137–138, 142"
+        }
+      ],
+      "keyFacts": [
+        "Addressed “To the Most Holy Lord, Pope Paul III” (p. 137)",
+        "Fears being “hissed off the stage” for ascribing motion to the earth (p. 137)",
+        "Friends urged publication of a work kept back “to a fourth period of nine years” (p. 138)",
+        "Charges: the mathematicians cannot fix the constant length of the year, mix homocentric spheres with eccentrics and epicycles, and use admissions like the equant that violate uniform motion (pp. 138–139)",
+        "Image of a “monster rather than man” assembled from mismatched body parts (p. 139)",
+        "Found the earth’s motion in Cicero (Hicetas) and Plutarch (Philolaus, Heraclides, Ecphantus) (p. 142)",
+        "Dismisses Lactantius, who ridiculed a spherical earth, and invokes the calendar reform debated under Leo X at the Lateran Council (p. 143)"
+      ],
+      "keywords": [
+        [
+          "paul iii",
+          "pope paul",
+          "pope"
+        ],
+        [
+          "monster"
+        ],
+        [
+          "mathematics are for mathematicians",
+          "mathematicians"
+        ],
+        [
+          "inconsistent",
+          "inconsistency"
+        ],
+        [
+          "equant",
+          "uniform motion"
+        ],
+        [
+          "calendar",
+          "lateran",
+          "leo x"
+        ],
+        [
+          "pythagorean",
+          "lysis",
+          "hicetas",
+          "philolaus"
+        ]
+      ],
+      "related": [
+        "copernicus-monster",
+        "de-revolutionibus",
+        "calendar-reform",
+        "pythagoreans",
+        "equant",
+        "osiander"
+      ],
+      "pitfalls": [
+        "This is Copernicus’ own signed dedication, not the anonymous preface by Osiander that presents the system as a mere calculating device (Osiander is discussed only in Ch. 6).",
+        "Copernicus does not argue from physics or religion here; his case is technical and addressed to mathematicians (p. 143)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "136–144"
+        }
+      ]
+    },
+    {
+      "id": "copernicus-monster",
+      "term": "Copernicus’ “monster” (diffuse, inaccurate Ptolemaic astronomy)",
+      "aka": [
+        "the monster",
+        "monster rather than man"
+      ],
+      "category": "concept",
+      "when": "1543 (preface); analyzed by Kuhn, 1957",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "mathematics-and-nature",
+        "magic-and-the-occult"
+      ],
+      "identification": "Copernicus’ image, in his preface to Pope Paul III, for the earth-centered astronomy of his day: like an artist assembling hands, feet, and head from different models, the mathematicians produced “monster rather than man.” Kuhn analyzes the monster as diffuseness plus continued inaccuracy.",
+      "significance": [
+        {
+          "x": "what Kuhn identifies as the monster’s two faces",
+          "y": "diffuseness (“a dozen or more” variant “Ptolemaic” systems, so the tradition no longer specified techniques or results) and continued inaccuracy exposed by thirteen more centuries of data",
+          "z": "a scientific tradition loses authority not only by failing predictions but by fragmenting, which deprived astronomy of “its principal source of internal strength”",
+          "pages": "139–141"
+        },
+        {
+          "x": "why Copernicus perceived a monster when earlier astronomers had not",
+          "y": "the tradition had been diffuse and inaccurate before; what changed was partly “in the eye of the beholder”: his Neoplatonic bias and the tradition of scholastic criticism",
+          "z": "Kuhn insists Copernicus is “incomprehensible” without both the internal state of astronomy and the wider intellectual climate: “Both together produced the monster”",
+          "pages": "141"
+        },
+        {
+          "x": "the role of bad inherited data in the monster",
+          "y": "many Renaissance records were miscopied or poorly observed, a “counterfeit problem” that no simple system (Ptolemy’s, Copernicus’, Kepler’s, or Newton’s) could have fit",
+          "z": "error in the evidence ironically helped discredit Ptolemy, and Copernicus himself became “a victim of the data” that had helped him reject the old system",
+          "pages": "140–141"
+        }
+      ],
+      "keyFacts": [
+        "Preface image: parts drawn “from diverse models … the result would be monster rather than man” (p. 139)",
+        "“The mathematicians” are the Islamic and a few European astronomers who had modified Ptolemy’s system (p. 139)",
+        "By Copernicus’ time there were “a dozen or more” Ptolemaic systems (p. 140)",
+        "Clock analogy: a clock losing 1 second per decade is almost 2 minutes off after a millennium (p. 140)",
+        "Renaissance astronomers had data spanning thirteen centuries more than Ptolemy’s (p. 140)",
+        "“Diffuseness and continued inaccuracy” are the monster’s “two principal characteristics” (p. 141)",
+        "“A felt necessity was the mother of Copernicus’ invention. But the feeling of necessity was a new one.” (p. 139)"
+      ],
+      "keywords": [
+        [
+          "monster"
+        ],
+        [
+          "diffuse",
+          "diffuseness",
+          "dozen or more",
+          "variant systems"
+        ],
+        [
+          "inaccurate",
+          "inaccuracy",
+          "errors"
+        ],
+        [
+          "mathematicians",
+          "inconsistent"
+        ],
+        [
+          "neoplaton",
+          "scholastic criticism",
+          "intellectual climate"
+        ],
+        [
+          "bad data",
+          "counterfeit",
+          "miscopied"
+        ]
+      ],
+      "related": [
+        "preface-to-pope-paul-iii",
+        "ptolemy",
+        "neoplatonism",
+        "problem-of-the-planets",
+        "anomaly",
+        "copernicus"
+      ],
+      "pitfalls": [
+        "The monster was Ptolemaic planetary astronomy, not Aristotelian cosmology or physics (p. 143).",
+        "Ptolemaic astronomy had not suddenly gotten worse; what was new was the perception of it as monstrous (pp. 139, 141)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "138–141"
+        }
+      ]
+    },
+    {
+      "id": "heliocentrism",
+      "term": "Heliocentrism (Copernicus’ sun-centered system)",
+      "aka": [
+        "heliocentric system",
+        "sun-centered astronomy",
+        "Copernican system"
+      ],
+      "category": "concept",
+      "when": "1543 (De Revolutionibus)",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution",
+        "mathematics-and-nature"
+      ],
+      "identification": "The model Copernicus developed in *De Revolutionibus* (1543): the sun rests near the center of a finite universe, and the earth, now a planet, rotates daily and orbits yearly between Venus and Mars, carrying the moon. The planets’ chief irregularities become appearances produced by the earth’s motion.",
+      "significance": [
+        {
+          "x": "the detailed geometry of Copernicus’ full system",
+          "y": "it was not “really a sun-centered system at all”: the center of the earth’s orbit is displaced from the sun and itself moves on a second circle",
+          "z": "the eccentric, a Ptolemaic device, was needed to make the moving earth match observation; the new idea arrived wrapped in the old astronomy’s techniques",
+          "pages": "170"
+        },
+        {
+          "x": "the practical advantages of heliocentrism over the Ptolemaic system",
+          "y": "the economical seven-circle version “does not work”; matching Ptolemy’s accuracy took over thirty circles, so heliocentrism was neither simpler nor more accurate",
+          "z": "the earliest converts must have been moved by harmony and taste, implying that more than empirical accuracy governs theory choice",
+          "pages": "169–172"
+        },
+        {
+          "x": "what heliocentrism does that geocentrism cannot",
+          "y": "it fixes the order and relative sizes of all the planetary orbits from observation, whereas Ptolemy could shrink or expand any planet’s circles at will without changing appearances",
+          "z": "this coherence, not accuracy, is the difference Copernicus “particularly emphasizes,” the heart of his appeal to aesthetic harmony",
+          "pages": "142, 174–177"
+        }
+      ],
+      "keyFacts": [
+        "The sun is at rest, and “near the Sun is the center of the Universe” (p. 179)",
+        "The earth has three motions: daily rotation, annual orbit, annual conical motion of the axis (p. 155)",
+        "Copernicus’ order outward: Mercury (80 days), Venus (9 months), earth with moon, Mars (2 years), Jupiter (12), Saturn (30), then the immobile sphere of fixed stars (p. 179)",
+        "Retrograde motion becomes an apparent motion caused by the earth (pp. 166–167)",
+        "Seven circles give a qualitative account, against Ptolemy’s twelve (p. 169)",
+        "The full system has over thirty circles and is as accurate as Ptolemy’s, but not more (p. 169)",
+        "Still finite, with concentric nesting spheres moving the planets (p. 155)"
+      ],
+      "keywords": [
+        [
+          "sun-centered",
+          "sun at the center",
+          "heliocentric",
+          "central sun"
+        ],
+        [
+          "moving earth",
+          "earth moves",
+          "earth orbits",
+          "motion of the earth"
+        ],
+        [
+          "1543",
+          "de revolutionibus"
+        ],
+        [
+          "retrograde"
+        ],
+        [
+          "order",
+          "relative sizes",
+          "relative distances"
+        ],
+        [
+          "not simpler",
+          "not more accurate",
+          "thirty circles"
+        ],
+        [
+          "spheres",
+          "finite",
+          "epicycles"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "de-revolutionibus",
+        "geocentrism",
+        "retrograde-motion",
+        "order-of-the-planets",
+        "harmony-arguments",
+        "aristarchus",
+        "threefold-motion-of-the-earth",
+        "eccentric"
+      ],
+      "pitfalls": [
+        "Copernicus’ sun is not exactly at the center: the center of the earth’s orbit is displaced from it (p. 170).",
+        "In Copernicus’ hands heliocentrism eliminated neither epicycles nor spheres (p. 155).",
+        "Copernicus’ sun is not a star; it is the unique central body that “inherits the old functions of the earth” (p. 155)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "144–181"
+        }
+      ]
+    },
+    {
+      "id": "retrograde-motion",
+      "term": "Retrograde motion",
+      "aka": [
+        "retrogression",
+        "westward motion of the planets"
+      ],
+      "category": "concept",
+      "when": "ancient problem; Copernican explanation 1543",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "cosmology",
+        "mathematics-and-nature"
+      ],
+      "identification": "The periodic westward (backward) motion of a planet against the stars. Ptolemy explained it with a major epicycle on each planet’s deferent. Copernicus explained it as an appearance produced when the earth overtakes a superior planet, or an inferior planet overtakes the earth.",
+      "significance": [
+        {
+          "x": "Copernicus’ explanation of retrograde motion",
+          "y": "the motion Ptolemy explained with major epicycles “was really the motion of the earth, attributed to the planets by a terrestrial observer who thought himself stationary”",
+          "z": "it was “the most immediate advantage for astronomers” of a moving earth, turning a major irregularity into a natural consequence of sun-centered geometry",
+          "pages": "149, 166"
+        },
+        {
+          "x": "the qualitative regularities of retrogression in the Copernican system",
+          "y": "retrogression must coincide with a planet’s closest approach (superior planets brightest and opposite the sun) whatever its speed, whereas Ptolemy gets this only from specially chosen rates",
+          "z": "this “more natural” explanation of the same appearances is a model case of Copernicus’ argument from harmony rather than accuracy",
+          "pages": "167, 178–179"
+        },
+        {
+          "x": "the gap between Copernicus’ lay First Book and his technical later books on retrogression",
+          "y": "he never clearly demonstrates the retrograde advantage for lay readers, burying it in planet-by-planet quantitative detail, perhaps deliberately in the Pythagorean spirit of withholding secrets",
+          "z": "the advantage was visible only to the “astronomically initiate,” and this obscurity “helps explain the way in which his work was received”",
+          "pages": "150"
+        }
+      ],
+      "keyFacts": [
+        "In Ptolemy, each planet on a major epicycle carried by a deferent traces looped paths (p. 165)",
+        "In Copernicus, “no major epicycles are required” (p. 166)",
+        "Superior planets retrogress when the faster earth overtakes them; inferior planets when they overtake the earth (p. 167)",
+        "Retrogression occurs only when the planet is nearest the earth; superior planets are then most brilliant (p. 167)",
+        "The moving earth also explains why successive trips around the ecliptic take unequal times (pp. 167–168)",
+        "Planets whose orbits are closer to the earth’s show larger retrograde arcs (p. 180)",
+        "Venus retrogresses every 584 days, Mercury every 116 (p. 174)"
+      ],
+      "keywords": [
+        [
+          "retrograde",
+          "retrogression",
+          "westward",
+          "backward"
+        ],
+        [
+          "epicycle",
+          "major epicycle"
+        ],
+        [
+          "apparent",
+          "appearance",
+          "only apparent"
+        ],
+        [
+          "overtakes",
+          "overtake",
+          "laps"
+        ],
+        [
+          "moving earth",
+          "motion of the earth",
+          "earth moves"
+        ],
+        [
+          "nearest",
+          "closest",
+          "opposition",
+          "brightest"
+        ]
+      ],
+      "related": [
+        "epicycle",
+        "heliocentrism",
+        "harmony-arguments",
+        "ptolemy",
+        "deferent",
+        "problem-of-the-planets"
+      ],
+      "pitfalls": [
+        "Copernicus removed the major epicycles used for retrogression, not all epicycles; minor epicycles remained (pp. 166, 169).",
+        "Ptolemy could also explain retrogression; Copernicus’ version is more natural, not more accurate (p. 178)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "149–150, 165–169, 174, 178–180"
+        }
+      ]
+    },
+    {
+      "id": "epicycle",
+      "term": "Epicycle",
+      "aka": [
+        "major epicycle",
+        "minor epicycle"
+      ],
+      "category": "concept",
+      "when": "ancient device (Hipparchus, Ptolemy); still used by Copernicus, 1543",
+      "year": -150,
+      "importance": 3,
+      "themes": [
+        "mathematics-and-nature",
+        "continuity-vs-revolution",
+        "cosmology"
+      ],
+      "identification": "A small circle whose center rides on a larger circle (the deferent), used since Hipparchus and Ptolemy to model planetary irregularities such as retrograde motion. Copernicus’ moving earth removed the major epicycles, but his working system still needed minor epicycles and eccentrics.",
+      "significance": [
+        {
+          "x": "the circles Copernicus still needed after moving the earth",
+          "y": "“moving the earth does not even enable Copernicus to dispense with epicycles”: minor epicycles and eccentrics remained, and both his and Ptolemy’s systems used over thirty circles",
+          "z": "the “abolition of epicycles” often credited to Copernicus was his successors’ work, so technically his system belongs with the tradition it challenged",
+          "pages": "135, 155, 169"
+        },
+        {
+          "x": "the difference between major and minor epicycles in Copernicus’ system",
+          "y": "the moving earth eliminated only the major epicycles that produced retrograde loops; the minor ones, needed for quantitative accuracy, survived",
+          "z": "the celebrated economy of Copernicanism (seven circles against twelve) held only for a qualitative sketch, a “propaganda victory” that Kuhn calls “largely an illusion”",
+          "pages": "166, 169"
+        }
+      ],
+      "keyFacts": [
+        "In Ptolemy, a major epicycle on a deferent produces each planet’s retrograde loops (p. 165)",
+        "Hipparchus and Ptolemy needed twelve circles for a qualitative account (p. 169)",
+        "Copernicus needed only seven circles for the same qualitative account (p. 169)",
+        "For accuracy Ptolemy added minor epicycles, eccentrics, and equants; Copernicus added minor epicycles and eccentrics (p. 169)",
+        "In Copernicus, Mars rides an epicycle on an eccentric, and the moon needs three circles (pp. 170–171)",
+        "Kuhn lists “the abolition of epicycles and eccentrics” among things not found in Copernicus’ work (p. 135)"
+      ],
+      "keywords": [
+        [
+          "epicycle",
+          "epicycles"
+        ],
+        [
+          "deferent"
+        ],
+        [
+          "major epicycle",
+          "minor epicycle",
+          "minor epicycles"
+        ],
+        [
+          "thirty circles",
+          "over thirty"
+        ],
+        [
+          "seven circles",
+          "twelve circles"
+        ],
+        [
+          "retrograde"
+        ],
+        [
+          "eccentric",
+          "eccentrics"
+        ]
+      ],
+      "related": [
+        "deferent",
+        "eccentric",
+        "equant",
+        "retrograde-motion",
+        "ptolemy",
+        "heliocentrism",
+        "hipparchus"
+      ],
+      "pitfalls": [
+        "Copernicus did not abolish epicycles; he removed only the major ones (pp. 155, 166).",
+        "The seven-circle Copernican system of the First Book (and of many modern textbooks) “does not work” for prediction (p. 169)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "135, 155, 165–171"
+        }
+      ]
+    },
+    {
+      "id": "harmony-arguments",
+      "term": "Copernicus’ harmony arguments",
+      "aka": [
+        "harmony of the Copernican system",
+        "aesthetic arguments",
+        "admirable symmetry"
+      ],
+      "category": "concept",
+      "when": "1543 (De Revolutionibus, Book I, ch. 10)",
+      "year": 1543,
+      "importance": 3,
+      "themes": [
+        "mathematics-and-nature",
+        "magic-and-the-occult",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Copernicus’ main case for the earth’s motion, especially in Book I, ch. 10 of *De Revolutionibus* (1543): sun-centered geometry reveals “an admirable symmetry” and “a clear bond of harmony in the motion and magnitude of the Spheres,” explaining naturally what Ptolemy explained only with ad hoc devices.",
+      "significance": [
+        {
+          "x": "Copernicus’ motivation for accepting the heliocentric model",
+          "y": "his real case was aesthetic, not pragmatic: harmony and coherence, not accuracy or simplicity, which the full system did not improve",
+          "z": "it shows that a scientific tradition includes shared values about what counts as a good explanation, not just a model of the universe",
+          "pages": "172, 180–181"
+        },
+        {
+          "x": "who was actually persuaded by the harmony arguments",
+          "y": "not laymen, unwilling to trade “minor celestial harmonies for major terrestrial discord,” nor necessarily astronomers, but a “limited and perhaps irrational subgroup” with a “Neoplatonic ear”",
+          "z": "the Revolution hinged on a few astronomers’ taste: had the new “neatness and coherence” gone unrecognized, “there might have been no Revolution”",
+          "pages": "172, 181"
+        },
+        {
+          "x": "the logical structure of each harmony argument",
+          "y": "each explains an appearance Ptolemy also explained (limited elongation, retrogression at opposition) only more naturally, so the evidence is “nothing if not impressive. But it may well be nothing”",
+          "z": "it reveals that choosing between empirically equivalent systems was “a matter of taste,” and that matters of taste “are not negligible” in science",
+          "pages": "172, 181"
+        }
+      ],
+      "keyFacts": [
+        "Kuhn: “the real appeal of sun-centered astronomy was aesthetic rather than pragmatic” (p. 172)",
+        "The limited elongation of Mercury and Venus follows from geometry; Ptolemy needed an ad hoc alignment of their epicycle centers with the sun (pp. 172–173)",
+        "The order and relative sizes of the planetary orbits become fixed by observation (pp. 173–177)",
+        "Retrograde arcs are larger for planets nearer the earth’s orbit, and superior planets are nearest the earth at opposition (p. 180)",
+        "“All these phenomena proceed from the same cause, namely Earth’s motion” (p. 180)",
+        "Copernicus: Nature, “producing nothing vain or superfluous often prefers to endow one cause with many effects” (p. 179)",
+        "Galileo was among the few who valued qualitative neatness over quantitative accuracy (p. 172)"
+      ],
+      "keywords": [
+        [
+          "harmony",
+          "harmonious",
+          "symmetry"
+        ],
+        [
+          "aesthetic",
+          "taste",
+          "neatness",
+          "coherence"
+        ],
+        [
+          "neoplaton"
+        ],
+        [
+          "not pragmatic",
+          "not more accurate",
+          "not simpler"
+        ],
+        [
+          "elongation",
+          "mercury and venus"
+        ],
+        [
+          "order",
+          "relative sizes"
+        ],
+        [
+          "book i",
+          "chapter 10",
+          "sun enthroned"
+        ]
+      ],
+      "related": [
+        "neoplatonism",
+        "heliocentrism",
+        "order-of-the-planets",
+        "retrograde-motion",
+        "copernicus",
+        "galileo"
+      ],
+      "pitfalls": [
+        "Harmony arguments did not prove the earth moves; Kuhn notes that Copernicus’ remarks “do not actually ‘prove’ a thing” (p. 178).",
+        "“Harmony” here means geometric coherence among appearances, not better predictions (p. 181)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "171–181"
+        }
+      ]
+    },
+    {
+      "id": "order-of-the-planets",
+      "term": "Order and relative sizes of the planetary orbits",
+      "aka": [
+        "order of the planets",
+        "order of the heavenly bodies",
+        "planetary distances"
+      ],
+      "category": "concept",
+      "when": "1543 (De Revolutionibus, Book I, ch. 10)",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "mathematics-and-nature"
+      ],
+      "identification": "A central Copernican result (1543): if the planets circle the sun, observation fixes both the order of their orbits and their sizes relative to the earth’s orbit, without extra assumptions. In Ptolemy’s system each planet’s circles could be shrunk or expanded at will, and the order of Mercury, Venus, and the sun was long debated.",
+      "significance": [
+        {
+          "x": "how the Ptolemaic and Copernican systems handle planetary distances",
+          "y": "Ptolemy’s appearances do not depend on the order or sizes of the orbits, while in Copernicus’ system any change in order or relative size “will upset the whole system”",
+          "z": "Kuhn calls this “the single most striking difference” between the systems: a moving earth turned planetary arrangement from convention into an observable, interlocking structure",
+          "pages": "142, 175"
+        },
+        {
+          "x": "Copernicus’ claim that nothing “could be moved from its place without producing confusion of all the other parts”",
+          "y": "it is the cure for the preface’s “monster”: where Ptolemaic parts were “not related to a single body,” his planets’ orders and magnitudes are “bound together”",
+          "z": "it ties a technical result to the Neoplatonic ideal of an orderly, mathematically unified creation, the “new and aesthetic harmony” Copernicus emphasizes",
+          "pages": "139, 142, 176–177"
+        }
+      ],
+      "keyFacts": [
+        "In Ptolemy, Mercury, Venus, and the sun all take 1 year on average to circle the ecliptic, so their order “had therefore always been a source of debate” (p. 173)",
+        "Copernicus cites Plato’s *Timaeus* (Venus and Mercury beyond the sun), Ptolemy (nearer), and Alpetragius (Venus nearer, Mercury farther) (p. 177)",
+        "Kuhn’s periods: Mars 687 days; Venus 225 (from its 584-day retrogression cycle); Mercury 88 (from its 116-day cycle) (p. 174)",
+        "Copernicus’ ch. 10: Saturn 30 years, Jupiter 12, Mars 2, earth 1 (with the moon), Venus 9 months, Mercury 80 days (p. 179)",
+        "For an inferior planet, the right triangle at maximum elongation gives the ratio of its orbit to the earth’s (p. 175)",
+        "For superior planets a more complex timing-and-angle method gives the same ratio (pp. 175–176)",
+        "All distances follow in units of the earth–sun distance (p. 176)"
+      ],
+      "keywords": [
+        [
+          "order of the planets",
+          "order",
+          "ordering"
+        ],
+        [
+          "relative sizes",
+          "relative distances",
+          "relative dimensions"
+        ],
+        [
+          "period",
+          "periods",
+          "orbital period"
+        ],
+        [
+          "elongation",
+          "right triangle"
+        ],
+        [
+          "mercury",
+          "venus"
+        ],
+        [
+          "bound together",
+          "confusion of all",
+          "upset the whole"
+        ]
+      ],
+      "related": [
+        "heliocentrism",
+        "harmony-arguments",
+        "martianus-capella",
+        "ptolemy",
+        "timaeus",
+        "copernicus-monster"
+      ],
+      "pitfalls": [
+        "Ordering by period was an assumption in both systems (“initially arbitrary”); what is new is that Copernican geometry lets observation fix order and relative size without it (pp. 174–175).",
+        "Copernicus’ rounded periods (Mercury 80 days, Venus 9 months) differ from Kuhn’s computed ones (88 and 225 days); say which you mean (pp. 174, 179)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "142, 173–180"
+        }
+      ]
+    },
+    {
+      "id": "equant",
+      "term": "Equant",
+      "aka": [
+        "equant point"
+      ],
+      "category": "concept",
+      "when": "Ptolemy (2nd century CE); rejected by Copernicus, 1543",
+      "year": 150,
+      "importance": 2,
+      "themes": [
+        "mathematics-and-nature",
+        "continuity-vs-revolution"
+      ],
+      "identification": "A Ptolemaic device: a point off the center of a planet’s circle from which its motion appears uniform. Copernicus’ preface lists it among “admissions” that “seem to violate the first principle of uniformity in motion,” and he refused to use it. Ptolemy’s full system used equants; Copernicus’ did not.",
+      "significance": [
+        {
+          "x": "Copernicus’ refusal to use the equant",
+          "y": "the would-be revolutionary was in this respect “even more Aristotelian” than many predecessors, insisting on strictly uniform circular motion",
+          "z": "part of what drove the innovation was loyalty to an ancient principle, so conservatism and radicalism coexist in the same choice",
+          "pages": "139, 148"
+        },
+        {
+          "x": "the equant’s place in Copernicus’ complaint about “the mathematicians”",
+          "y": "Copernicus charged that astronomers using eccentrics matched the phenomena only through such admissions and still could not deduce the universe’s shape and “unchangeable symmetry”",
+          "z": "the critique was about principle and coherence as much as accuracy, foreshadowing his final reliance on harmony rather than better predictions",
+          "pages": "138–139"
+        }
+      ],
+      "keyFacts": [
+        "Preface: astronomers made “admissions [like the use of the equant] which seem to violate the first principle of uniformity in motion” (pp. 138–139)",
+        "Copernicus will not “consent to the violation of the uniform and symmetric motion of a sphere” implied by the equant (p. 148)",
+        "Ptolemy’s full system used minor epicycles, eccentrics, and equants; Copernicus’ used minor epicycles and eccentrics (p. 169)",
+        "Book I, ch. 4: celestial motion is “Uniform, Circular, and Perpetual, or Composed of Circular Motions” (p. 147)"
+      ],
+      "keywords": [
+        [
+          "equant"
+        ],
+        [
+          "uniform",
+          "uniformity",
+          "uniform circular motion"
+        ],
+        [
+          "ptolemy",
+          "ptolemaic"
+        ],
+        [
+          "violate",
+          "violation"
+        ],
+        [
+          "aristotelian",
+          "more aristotelian"
+        ]
+      ],
+      "related": [
+        "uniform-circular-motion",
+        "ptolemy",
+        "epicycle",
+        "copernicus-monster",
+        "preface-to-pope-paul-iii"
+      ],
+      "pitfalls": [
+        "Rejecting the equant was a conservative move, not a modern one: Copernicus defended ancient uniform circular motion more strictly than Ptolemy (p. 148)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "138–139, 148, 169"
+        }
+      ]
+    },
+    {
+      "id": "uniform-circular-motion",
+      "term": "Uniform circular motion",
+      "aka": [
+        "perfect circular motion",
+        "compounded circular motions"
+      ],
+      "category": "concept",
+      "when": "ancient principle; restated by Copernicus, 1543",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution",
+        "mathematics-and-nature"
+      ],
+      "identification": "The ancient principle that celestial motions must be uniform circles or compounds of circles. In *De Revolutionibus* Book I, ch. 4 (1543), Copernicus gives what Kuhn calls “the fullest and most forceful version” of the argument: only circles can make irregularities recur at fixed intervals.",
+      "significance": [
+        {
+          "x": "Copernicus’ defense of uniform circular motion in Book I",
+          "y": "the man who moved the earth gave the most forceful version yet of this ancient argument, and “so far every one of Copernicus’ arguments is Aristotelian or scholastic”",
+          "z": "it shows the revolution’s author was a “thoroughgoing conservative” on everything except the earth’s place, so the break with tradition was narrow",
+          "pages": "148"
+        },
+        {
+          "x": "how Copernicus used circular motion to justify the earth’s motion",
+          "y": "he argued that because the earth is a sphere, rotation is natural to it, turning a traditional argument about celestial bodies into a reason to move the earth",
+          "z": "Kuhn notes how quickly the terrestrial–celestial distinction “must disappear when the earth becomes a planet,” an unintended consequence of a conservative argument",
+          "pages": "148, 153"
+        }
+      ],
+      "keyFacts": [
+        "Book I, ch. 4: “That the Motion of the Heavenly Bodies is Uniform, Circular, and Perpetual, or Composed of Circular Motions” (p. 147)",
+        "“A circle alone can thus restore the place of a body as it was” (p. 147)",
+        "Irregular motion would require unevenness in the moving force or the body, which “the mind abhors” (p. 147)",
+        "Motions only seem irregular because of differing axes or because “Earth is not the center of the circles” (p. 148)",
+        "Copernicus rejects the equant as a violation of uniform motion (p. 148)",
+        "Circular motion, “the nearest thing to rest,” can be natural to the earth too (p. 153)"
+      ],
+      "keywords": [
+        [
+          "uniform"
+        ],
+        [
+          "circular",
+          "circles",
+          "compounded circles"
+        ],
+        [
+          "aristotelian",
+          "scholastic",
+          "conservative"
+        ],
+        [
+          "equant"
+        ],
+        [
+          "natural to a sphere",
+          "sphere",
+          "natural motion"
+        ],
+        [
+          "recur",
+          "regular recurrence"
+        ]
+      ],
+      "related": [
+        "equant",
+        "copernicus-theory-of-motion",
+        "aristotle",
+        "natural-motion",
+        "epicycle"
+      ],
+      "pitfalls": [
+        "Copernicus did not abandon perfect circles; in his system “all motions must be compounded of circles” (p. 155)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "147–148, 153, 155"
+        }
+      ]
+    },
+    {
+      "id": "copernicus-theory-of-motion",
+      "term": "Copernicus’ theory of motion (Book One physics)",
+      "aka": [
+        "Copernicus’ physics",
+        "physics of the First Book"
+      ],
+      "category": "concept",
+      "when": "1543 (De Revolutionibus, Book I, chs. 5–9)",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution"
+      ],
+      "identification": "The physics Copernicus offered in Book I, chs. 5–9 of *De Revolutionibus* (1543) to make a moving earth plausible: matter naturally gathers into spheres and spheres naturally rotate, so the earth’s rotation is natural, not violent, and falling bodies combine circular and straight motion. Kuhn calls it “singularly incongruous” and largely unoriginal.",
+      "significance": [
+        {
+          "x": "the physical arguments Copernicus offered for the earth’s motion",
+          "y": "they are Aristotelian and scholastic in form, largely borrowed (especially from Oresme), and “profoundly unconvincing” to anyone without other reasons to believe the earth moves",
+          "z": "Copernicus did not move the earth for reasons drawn from physics; his physics was designed to transpose earth and sun without tearing apart “an essentially Aristotelian universe”",
+          "pages": "145, 154"
+        },
+        {
+          "x": "Copernicus’ redefinition of gravity in Book I, ch. 9",
+          "y": "he made gravity “a natural inclination” from the Creator by which parts form spheres, in the sun, moon, and planets too, not a tendency toward the universe’s center",
+          "z": "an astronomical innovation forced changes in terrestrial physics, showing how its consequences “transcend the astronomical problem from which the innovation was derived”",
+          "pages": "154–155"
+        },
+        {
+          "x": "why, for Kuhn, the weakness of Copernicus’ physics does not discredit him",
+          "y": "the physical and cosmological problems of the First Book “are of his making, but they are not really his problems”; he would have avoided them if he could",
+          "z": "it separates the astronomer’s technical achievement from the worldview others built on it, and shows “how little the author of the innovation” could assimilate his own revolution",
+          "pages": "154–155"
+        }
+      ],
+      "keyFacts": [
+        "Reply to Ptolemy: a natural rotation, unlike a violent one, cannot tear the earth apart, and the far faster heavens would be in more danger (pp. 151–152)",
+        "Relative motion: Aeneas’ ship in Virgil, from which “lands and cities retire” (p. 152)",
+        "Air and clouds share the earth’s motion, perhaps because the air is mixed with earthy or watery matter (p. 152)",
+        "Falling bodies have a “double motion,” circular plus straight, “the analysis advocated earlier by Oresme” (p. 152)",
+        "Kuhn’s image: the resulting path is a spiral, like a bug crawling toward the center of a rotating potter’s wheel (pp. 152–153)",
+        "Leaves to natural philosophers the question whether the universe is finite (p. 152)",
+        "Kuhn: “most of the essential elements” can be found in earlier scholastics, “particularly in Oresme” (p. 154)"
+      ],
+      "keywords": [
+        [
+          "natural",
+          "not violent",
+          "natural motion"
+        ],
+        [
+          "sphere",
+          "spheres",
+          "rotate"
+        ],
+        [
+          "aristotelian",
+          "scholastic"
+        ],
+        [
+          "oresme"
+        ],
+        [
+          "double motion",
+          "circular and rectilinear",
+          "spiral"
+        ],
+        [
+          "gravity",
+          "natural inclination"
+        ],
+        [
+          "first book",
+          "book one",
+          "book i"
+        ]
+      ],
+      "related": [
+        "nicole-oresme",
+        "uniform-circular-motion",
+        "natural-motion",
+        "violent-motion",
+        "aristotle",
+        "ptolemy",
+        "de-revolutionibus"
+      ],
+      "pitfalls": [
+        "Copernicus did not invent a new physics; his theory of motion is a modified Aristotelian theory of natural motion (p. 154).",
+        "He did not accept the earth’s motion because of these physical arguments; they came after the astronomical motive (p. 154)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "144–155"
+        }
+      ]
+    },
+    {
+      "id": "stellar-parallax",
+      "term": "Stellar parallax (and the size of the Copernican universe)",
+      "aka": [
+        "annual parallax",
+        "parallactic motion"
+      ],
+      "category": "concept",
+      "when": "predicted by a moving earth, 1543; first observed with telescopes, 1838",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "experiment-and-evidence"
+      ],
+      "identification": "The small annual shift in a star’s apparent position that an orbiting earth should produce. Since none could be seen (it was not detected, even with telescopes, until 1838), Copernicus had to place the stars immensely far away, making his universe vastly larger than the traditional one.",
+      "significance": [
+        {
+          "x": "the missing stellar parallax",
+          "y": "observation could not confirm the earth’s orbit; Copernicus could only reply that the stars are so distant that the shift is invisible",
+          "z": "a moving earth forced a far larger universe, “a first step toward the conception of an infinite universe,” even though Copernicus kept a finite sphere of stars",
+          "pages": "157, 163–164, 180"
+        },
+        {
+          "x": "the size Copernicanism demanded for the sphere of the stars",
+          "y": "with 0.1° observations it must be at least 1,528,000 earth radii, against Al Fargani’s 20,110, a volume at least 400,000 times greater",
+          "z": "the immense space beyond Saturn broke the “neat functional coherence” of the nesting spheres, a break of which, Kuhn says, Copernicus “seems to remain sublimely unaware”",
+          "pages": "160"
+        }
+      ],
+      "keyFacts": [
+        "Horizon argument: observation only requires the earth to stay within a tiny sphere near the center of the stellar sphere (pp. 158–159)",
+        "With Aristarchus’ earth–sun distance (764 earth diameters) and 0.1° accuracy, the stellar sphere is at least 1,000 times the radius of the earth’s orbit (p. 160)",
+        "Brahe’s observations were “if anything slightly more accurate than 0.1°” (p. 160)",
+        "Al Fargani’s traditional radius was 20,110 earth radii, “more than seventy-five times smaller” (p. 160)",
+        "Parallax was not seen even with telescopes until 1838 (p. 163)",
+        "Parallax is a more sensitive test than the horizon, since it need not be measured near the horizon (p. 164)",
+        "Copernicus: the absence of such phenomena for the fixed stars “proves their immeasurable distance,” and twinkling shows a vast gap beyond Saturn (p. 180)"
+      ],
+      "keywords": [
+        [
+          "parallax",
+          "parallactic"
+        ],
+        [
+          "1838"
+        ],
+        [
+          "immeasurable distance",
+          "distance of the stars",
+          "far away",
+          "vast"
+        ],
+        [
+          "sphere of the stars",
+          "stellar sphere"
+        ],
+        [
+          "larger universe",
+          "400,000",
+          "infinite"
+        ],
+        [
+          "al fargani",
+          "fargani"
+        ]
+      ],
+      "related": [
+        "heliocentrism",
+        "aristarchus",
+        "tycho-brahe",
+        "two-sphere-universe",
+        "telescope"
+      ],
+      "pitfalls": [
+        "Copernicus did not make the universe infinite; it remained finite, bounded by an immobile sphere of stars (pp. 155, 179).",
+        "The absence of observed parallax was a real difficulty for a moving earth, not evidence for it (pp. 163–164)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "156–164, 180"
+        }
+      ]
+    },
+    {
+      "id": "threefold-motion-of-the-earth",
+      "term": "Threefold motion of the earth",
+      "aka": [
+        "three motions of the earth",
+        "conical motion of the axis"
+      ],
+      "category": "concept",
+      "when": "1543",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Copernicus gave the earth three simultaneous circular motions: a daily eastward axial rotation, an annual orbit around the sun, and an annual conical motion of the axis that keeps it pointing in a fixed direction. For his followers, Copernicanism meant “the threefold motion of the earth and, initially, that alone.”",
+      "significance": [
+        {
+          "x": "Copernicus’ need for a third, conical motion of the earth’s axis",
+          "y": "it exists only because he pictured the earth carried by a sphere like the one that once carried the sun, which would otherwise swing the axis around",
+          "z": "even his description of the earth’s orbit was shaped by sphere-based cosmology, “another significant illustration” of how bound his thought was to Aristotelian patterns",
+          "pages": "164–165"
+        },
+        {
+          "x": "what Copernicus’ followers took to be the essence of his work",
+          "y": "for them Copernicanism meant only the threefold motion of the earth; the traditional apparatus around it was not his contribution and so not essential",
+          "z": "a revolution-making text is read selectively: successors began “from the point at which Copernicus had stopped,” founding a new tradition",
+          "pages": "182–183"
+        }
+      ],
+      "keyFacts": [
+        "Three motions: diurnal axial rotation, annual orbital motion, annual conical motion of the axis (p. 155)",
+        "The daily rotation, once in 23 hours 56 minutes, accounts for the diurnal circles of all bodies (p. 161)",
+        "The annual orbit reproduces the sun’s eastward motion along the ecliptic and the seasons (pp. 161–162)",
+        "The axis is tilted 23½° and stays parallel to itself (p. 162)",
+        "The conical motion carries the north end of the axis once westward each year (p. 165)",
+        "Kuhn: “the motion of the sun has simply been transferred to the earth” (p. 155)"
+      ],
+      "keywords": [
+        [
+          "three motions",
+          "threefold",
+          "triple motion"
+        ],
+        [
+          "rotation",
+          "daily",
+          "diurnal",
+          "axis"
+        ],
+        [
+          "annual",
+          "orbit",
+          "orbital"
+        ],
+        [
+          "conical",
+          "third motion"
+        ],
+        [
+          "sphere",
+          "carried by a sphere"
+        ],
+        [
+          "followers",
+          "copernicanism"
+        ]
+      ],
+      "related": [
+        "heliocentrism",
+        "copernicus",
+        "de-revolutionibus",
+        "two-sphere-universe"
+      ],
+      "pitfalls": [
+        "Don’t give Copernicus’ earth only two motions: he describes the single physical orbital motion as two mathematical motions, three in all (p. 164)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "155–165, 182–183"
+        }
+      ]
+    },
+    {
+      "id": "problem-of-the-planets",
+      "term": "The problem of the planets",
+      "aka": [
+        "problem of planetary position"
+      ],
+      "category": "concept",
+      "when": "ancient problem; Copernicus’ target in 1543",
+      "year": 1543,
+      "importance": 2,
+      "themes": [
+        "mathematics-and-nature",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Kuhn’s phrase for the central technical task of mathematical astronomy: devising a system of circles that predicts planetary positions, including retrograde motion and unequal trips around the ecliptic. Copernicus wrote *De Revolutionibus* (1543) to solve it, believing Ptolemy and his successors had left it unsolved.",
+      "significance": [
+        {
+          "x": "the problem Copernicus set out to solve",
+          "y": "he aimed only to fix the computation of planetary positions, yet his solution required a cosmological heresy and still “did not solve the problem of the planets”",
+          "z": "the gap between motive and outcome is what Kuhn calls “the first significant incongruity” of *De Revolutionibus*",
+          "pages": "136–137, 169"
+        },
+        {
+          "x": "who finally solved the problem of the planets",
+          "y": "Copernicus’ successors, convinced by *De Revolutionibus* that sun-centered astronomy “held the key,” finally provided the “simple and accurate solution” he had sought",
+          "z": "a theory can win converts and launch research before it pays off empirically; its promise, not its results, made the Revolution",
+          "pages": "171–172"
+        }
+      ],
+      "keyFacts": [
+        "*De Revolutionibus* “was written to solve the problem of the planets” (p. 136)",
+        "Ptolemy’s successors produced “a dozen or more” variant systems without solving it (p. 140)",
+        "Its two gross irregularities: retrograde motion and the varying time to circle the ecliptic (pp. 168–169)",
+        "“Copernicus did not solve the problem of the planets” (p. 169)",
+        "His successors “finally provided the simple and accurate solution that Copernicus had sought” (p. 172)"
+      ],
+      "keywords": [
+        [
+          "problem of the planets"
+        ],
+        [
+          "planetary position",
+          "predict",
+          "computation"
+        ],
+        [
+          "retrograde",
+          "irregularities"
+        ],
+        [
+          "did not solve",
+          "unsolved"
+        ],
+        [
+          "successors",
+          "followers"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "retrograde-motion",
+        "epicycle",
+        "ptolemy",
+        "copernicus-monster",
+        "incongruities-of-de-revolutionibus"
+      ],
+      "pitfalls": [
+        "Copernicus’ system did not solve the problem; its accuracy only matched Ptolemy’s (p. 169)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "136–137, 140, 168–172"
+        }
+      ]
+    },
+    {
+      "id": "neoplatonism",
+      "term": "Neoplatonism (in Copernicus)",
+      "aka": [
+        "Renaissance Neoplatonism",
+        "Neoplatonic ear"
+      ],
+      "category": "concept",
+      "when": "Renaissance revival, 15th–16th centuries",
+      "year": 1450,
+      "importance": 2,
+      "themes": [
+        "magic-and-the-occult",
+        "mathematics-and-nature"
+      ],
+      "identification": "A philosophical tradition, revived in the Renaissance, that prized mathematical harmony, esoteric wisdom, and the sun as an image of the divine. Kuhn finds it throughout Copernicus: his “Neoplatonic bias,” his equation of an “orderly” Creator’s world with a mathematically neat one, and his praise of the sun as Hermes Trismegistus’ “Visible God.”",
+      "significance": [
+        {
+          "x": "Copernicus’ Neoplatonism",
+          "y": "it was needed for him to see a “monster” at all; without that bias an astronomer might conclude the planets had no solution “simultaneously simple and precise”",
+          "z": "it shows external intellectual currents shaping a technical judgment: Copernicus “was carried by these philosophical currents” without seeming aware of them",
+          "pages": "141"
+        },
+        {
+          "x": "the audience that heliocentrism first persuaded",
+          "y": "it won over a “limited and perhaps irrational subgroup” of mathematical astronomers whose “Neoplatonic ear for mathematical harmonies” survived pages of complex mathematics",
+          "z": "the Revolution depended on philosophical and aesthetic commitments often labeled unscientific, complicating any purely empirical story of scientific progress",
+          "pages": "181"
+        },
+        {
+          "x": "Copernicus’ hymn to the sun in Book I, ch. 10",
+          "y": "a technical astronomer praises the sun’s central place by calling it “the Lamp, the Mind, the Ruler of the Universe” and Hermes Trismegistus’ “Visible God”",
+          "z": "Hermetic and Neoplatonic sun symbolism operates inside a mathematical treatise, so occult traditions and technical astronomy were not separate worlds for Copernicus",
+          "pages": "179–180"
+        }
+      ],
+      "keyFacts": [
+        "The letter of Lysis to Hipparchus states the Pythagorean and Neoplatonic injunction against revealing nature’s secrets to non-initiates (p. 137)",
+        "Kuhn: Copernicus equates “orderly” with “mathematically neat,” from which “any good Aristotelian would have vehemently dissented” (p. 142)",
+        "Nicholas of Cusa derived the earth’s motion from the plurality of worlds in “an unbounded Neoplatonic universe” (p. 144)",
+        "Copernicus’ obscurity may echo the Pythagorean withholding of secrets from those not purified by mathematics (p. 150)",
+        "The sun is “the Lamp, the Mind, the Ruler of the Universe,” Hermes Trismegistus’ “Visible God,” and the “All-seeing” of Sophocles’ *Electra* (pp. 179–180)",
+        "Harmony arguments appealed to astronomers with a “Neoplatonic ear for mathematical harmonies” (p. 181)"
+      ],
+      "keywords": [
+        [
+          "neoplaton"
+        ],
+        [
+          "harmony",
+          "harmonies",
+          "mathematically neat"
+        ],
+        [
+          "hermes trismegistus",
+          "hermetic",
+          "visible god"
+        ],
+        [
+          "sun enthroned",
+          "lamp",
+          "temple"
+        ],
+        [
+          "pythagorean",
+          "lysis",
+          "secrets"
+        ],
+        [
+          "orderly"
+        ]
+      ],
+      "related": [
+        "hermeticism",
+        "pythagoreans",
+        "harmony-arguments",
+        "copernicus-monster",
+        "nicholas-of-cusa",
+        "plato"
+      ],
+      "pitfalls": [
+        "Kuhn does not say Neoplatonism alone caused heliocentrism: the internal state of astronomy and the intellectual climate “together produced the monster” (p. 141).",
+        "Neoplatonism was not mere decoration: Kuhn makes it the reason a small group accepted a system that was not more accurate (p. 181)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "137, 141–144, 150, 179–181"
+        }
+      ]
+    },
+    {
+      "id": "ptolemy",
+      "term": "Ptolemy (and the Ptolemaic tradition)",
+      "aka": [
+        "Claudius Ptolemy",
+        "Ptolemaic astronomy",
+        "Ptolemaic system"
+      ],
+      "category": "person",
+      "when": "fl. c. 150 CE",
+      "year": 150,
+      "importance": 2,
+      "themes": [
+        "continuity-vs-revolution",
+        "mathematics-and-nature",
+        "authority-and-credibility"
+      ],
+      "identification": "Ptolemy (fl. c. 150 CE), Alexandrian astronomer whose *Almagest* crowned Hellenistic mathematical astronomy with an earth-centered system of deferents, epicycles, eccentrics, and equants. Copernicus modeled *De Revolutionibus* on it, and Kuhn suggests Copernicus could as well be called “the last great Ptolemaic astronomer.”",
+      "significance": [
+        {
+          "x": "the state of the “Ptolemaic” tradition by Copernicus’ day",
+          "y": "there was no longer one Ptolemaic system but “a dozen or more,” so the label had lost much of its meaning and the tradition no longer specified techniques or results",
+          "z": "Copernicus rebelled less against Ptolemy himself than against a diffuse tradition of variants, one of the two major sources of the Revolution within astronomy",
+          "pages": "139–141"
+        },
+        {
+          "x": "how Copernicus relates to Ptolemy",
+          "y": "he broke with Ptolemaic astronomy only over the earth’s position and motion; his cosmology, physics, and mathematical devices all stayed in the ancient tradition",
+          "z": "Kuhn says one could as persuasively call Copernicus “the last great Ptolemaic astronomer” as the first modern one, undermining heroic origin stories",
+          "pages": "181–182"
+        },
+        {
+          "x": "the comparison between Ptolemy’s and Copernicus’ systems in practice",
+          "y": "for the sun and stars the systems are equivalent “and the Ptolemaic is simpler,” and for the planets neither is more accurate or more economical",
+          "z": "Ptolemaic astronomy was not overthrown for failing where Copernicus succeeded, so the switch cannot be told as better data defeating worse",
+          "pages": "163, 169"
+        }
+      ],
+      "keyFacts": [
+        "*De Revolutionibus* was modeled on the *Almagest* (p. 136)",
+        "Ptolemy needed twelve circles for a qualitative account of the sun, moon, and five planets (p. 169)",
+        "For accuracy he added minor epicycles, eccentrics, and equants (p. 169)",
+        "Ptolemaic order: a planet’s distance increases with the time it takes to circle the ecliptic, which leaves Mercury, Venus, and the sun ambiguous (p. 173)",
+        "Ptolemy ties the epicycle centers of Mercury and Venus to the earth–sun line (p. 172)",
+        "Copernicus elaborates and rebuts Ptolemy’s argument that a rotating earth would fly apart (pp. 151–152)",
+        "Ptolemy’s geographical *Cosmography* had to be corrected by the voyages of discovery (p. 146)"
+      ],
+      "keywords": [
+        [
+          "ptolemy",
+          "ptolemaic"
+        ],
+        [
+          "almagest"
+        ],
+        [
+          "earth-centered",
+          "geocentric",
+          "stationary earth"
+        ],
+        [
+          "epicycle",
+          "deferent",
+          "equant"
+        ],
+        [
+          "dozen or more",
+          "variant",
+          "diffuse"
+        ],
+        [
+          "last great ptolemaic"
+        ]
+      ],
+      "related": [
+        "almagest",
+        "geocentrism",
+        "epicycle",
+        "equant",
+        "copernicus",
+        "copernicus-monster",
+        "hipparchus"
+      ],
+      "pitfalls": [
+        "Ptolemy’s system was not less accurate than Copernicus’; Copernicus’ results were “as accurate as Ptolemy’s” but not more (p. 169).",
+        "By Copernicus’ day “Ptolemaic” meant many modified systems, including Islamic ones, not just Ptolemy’s own (pp. 139–140)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "136, 139–141, 146, 151–152, 163, 165–175, 181–182"
+        }
+      ]
+    },
+    {
+      "id": "aristarchus",
+      "term": "Aristarchus of Samos",
+      "aka": [
+        "Aristarchus"
+      ],
+      "category": "person",
+      "when": "3rd century BCE",
+      "year": -280,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Aristarchus of Samos (3rd century BCE), Greek astronomer whose sun-centered universe “very closely resembles” Copernicus’ own; Copernicus referred to him in an earlier manuscript. Kuhn uses Aristarchus’ measurement of the earth–sun distance (764 earth diameters) to estimate the size of the Copernican universe.",
+      "significance": [
+        {
+          "x": "Copernicus’ ancient predecessors such as Aristarchus",
+          "y": "a sun-centered universe was not new (Aristarchus’ “very closely resembles” Copernicus’), and Copernicus did not claim to have rediscovered the idea for himself",
+          "z": "Copernicus’ originality lay in the mathematics: with the possible exception of Aristarchus, he was first to see that the earth’s motion might solve an existing astronomical problem",
+          "pages": "144"
+        }
+      ],
+      "keyFacts": [
+        "Copernicus refers to Aristarchus “in an earlier manuscript,” not in the preface (p. 144)",
+        "Aristarchus’ sun-centered universe “very closely resembles” Copernicus’ (p. 144)",
+        "“Even including Aristarchus,” Copernicus was the first to develop a detailed account of the astronomical consequences of the earth’s motion (p. 144)",
+        "Aristarchus’ method gives an earth–sun distance of 764 earth diameters (1,528 earth radii) (p. 160)"
+      ],
+      "keywords": [
+        [
+          "aristarchus",
+          "samos"
+        ],
+        [
+          "sun-centered",
+          "heliocentric"
+        ],
+        [
+          "ancient",
+          "greek",
+          "precedent"
+        ],
+        [
+          "earth-sun distance",
+          "764"
+        ],
+        [
+          "mathematical system",
+          "detailed account"
+        ]
+      ],
+      "related": [
+        "heliocentrism",
+        "copernicus",
+        "pythagoreans",
+        "stellar-parallax"
+      ],
+      "pitfalls": [
+        "Don’t treat Aristarchus’ idea as a working planetary astronomy: “even including Aristarchus,” Copernicus was the first to work out the earth’s motion’s astronomical consequences in detail (p. 144)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "144, 160"
+        }
+      ]
+    },
+    {
+      "id": "pythagoreans",
+      "term": "Pythagoreans (as Copernicus’ precedents)",
+      "aka": [
+        "Pythagorean tradition",
+        "Pythagorean school"
+      ],
+      "category": "group",
+      "when": "5th–4th centuries BCE",
+      "year": -450,
+      "importance": 2,
+      "themes": [
+        "authority-and-credibility",
+        "magic-and-the-occult",
+        "cosmology"
+      ],
+      "identification": "Ancient followers of Pythagoras whom Copernicus cites in his preface: Philolaus (5th century BCE), who had the earth circle a central fire, and Ecphantus (4th century BCE), who had it rotate. Copernicus also invokes their custom of sharing “philosophic mysteries only to intimates,” as in the letter of Lysis to Hipparchus.",
+      "significance": [
+        {
+          "x": "Copernicus’ appeal to Pythagorean and other ancient authorities in his preface",
+          "y": "he justified considering a moving earth by ancient precedents found in Cicero and Plutarch, and by the freedom astronomers had always had “to imagine such circles as they chose”",
+          "z": "the license for a radical innovation came from recovering ancient texts, not new observations: innovation presented as a return to ancient authority",
+          "pages": "142"
+        },
+        {
+          "x": "Copernicus’ allusions to Pythagorean secrecy",
+          "y": "Kuhn suspects Copernicus’ obscurity toward lay readers “may have been deliberate,” echoing the Pythagorean rule of withholding nature’s secrets from those not purified by mathematics",
+          "z": "it links his specialist exclusivity (“Mathematics are for mathematicians”) to a mystical tradition, and the obscurity “helps explain the way in which his work was received”",
+          "pages": "137, 143, 150"
+        }
+      ],
+      "keyFacts": [
+        "Via Cicero: Hicetas of Syracuse (5th century BCE) held that the earth moved (p. 142)",
+        "Via Plutarch: Philolaus the Pythagorean had the earth move around the central fire “on an oblique circle” (p. 142)",
+        "Heraclides of Pontus and Ecphantus the Pythagorean (4th century BCE) had the earth rotate on its axis (p. 142)",
+        "Philolaus, “no mean mathematician,” was said to have been sought out by Plato in Italy (p. 149)",
+        "The letter of Lysis to Hipparchus: Pythagoreans taught “only to intimates and friends” and “by word of mouth” (p. 137)",
+        "Kuhn: the reference to it “exemplifies Copernicus’ participation in the Renaissance revival of Neoplatonism” (p. 137)"
+      ],
+      "keywords": [
+        [
+          "pythagorean",
+          "pythagoreans"
+        ],
+        [
+          "philolaus"
+        ],
+        [
+          "ecphantus",
+          "hicetas",
+          "heraclides"
+        ],
+        [
+          "cicero",
+          "plutarch"
+        ],
+        [
+          "central fire"
+        ],
+        [
+          "secret",
+          "secrecy",
+          "lysis",
+          "initiates"
+        ]
+      ],
+      "related": [
+        "pythagoras",
+        "neoplatonism",
+        "preface-to-pope-paul-iii",
+        "aristarchus",
+        "copernicus"
+      ],
+      "pitfalls": [
+        "Hicetas and Heraclides are cited alongside the Pythagoreans, but Copernicus labels only Philolaus and Ecphantus “the Pythagorean” (p. 142).",
+        "Philolaus’ earth circled a central fire, not the sun (p. 142)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "137–138, 142, 149–150"
+        }
+      ]
+    },
+    {
+      "id": "nicole-oresme",
+      "term": "Nicole Oresme",
+      "aka": [
+        "Oresme"
+      ],
+      "category": "person",
+      "when": "14th century (c. 1320–1382)",
+      "year": 1320,
+      "importance": 2,
+      "themes": [
+        "continuity-vs-revolution",
+        "cosmology"
+      ],
+      "identification": "Nicole Oresme (c. 1320–1382), French scholastic who developed the model of a daily-rotating earth at the center of a fixed sphere of stars. Kuhn finds that most essential elements of Copernicus’ criticism of Aristotle and of his theory of motion, including falling bodies’ “double motion,” already appear in earlier scholastics, “particularly in Oresme.”",
+      "significance": [
+        {
+          "x": "the scholastic sources of Copernicus’ physics",
+          "y": "most essential elements of Copernicus’ critique of Aristotle and his theory of motion appear in earlier scholastics, “particularly in Oresme,” whom Copernicus may not even have known",
+          "z": "the Revolution drew on medieval scholastic criticism; an astronomer “unacquainted with the tradition of scholastic criticism” might never have criticized his own field",
+          "pages": "141, 144, 154"
+        },
+        {
+          "x": "the difference between Oresme’s and Copernicus’ use of the same arguments",
+          "y": "Oresme applied them to a “more limited problem” (a rotating earth at the center), where they were “less implausible” than when stretched to cover an orbiting earth",
+          "z": "identical arguments can carry very different weight depending on the theory they serve; Copernicus’ larger claim strained a physics borrowed from a smaller one",
+          "pages": "154, 157"
+        }
+      ],
+      "keyFacts": [
+        "Copernicus “may not … have known of Oresme’s contributions” (p. 144)",
+        "The “double motion” of falling bodies (circular plus straight) was “the analysis advocated earlier by Oresme” (p. 152)",
+        "Elements of Copernicus’ physics are found in earlier scholastics, “particularly in Oresme” (p. 154)",
+        "The rotating earth at the center of a fixed stellar sphere was the model “suggested by Heraclides and developed by Oresme” (p. 157)"
+      ],
+      "keywords": [
+        [
+          "oresme"
+        ],
+        [
+          "scholastic",
+          "medieval",
+          "fourteenth century"
+        ],
+        [
+          "rotation",
+          "rotating earth",
+          "diurnal rotation"
+        ],
+        [
+          "double motion"
+        ],
+        [
+          "criticism of aristotle",
+          "critique of aristotle"
+        ]
+      ],
+      "related": [
+        "copernicus-theory-of-motion",
+        "nicholas-of-cusa",
+        "scholasticism",
+        "aristotle"
+      ],
+      "pitfalls": [
+        "Oresme’s problem was a rotating earth at the center, not an earth orbiting the sun (pp. 154, 157)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "141, 144, 152, 154, 156–157"
+        }
+      ]
+    },
+    {
+      "id": "commentariolus",
+      "term": "Commentariolus",
+      "aka": [
+        "Little Commentary"
+      ],
+      "category": "text",
+      "when": "c. 1510–1514 (manuscript)",
+      "year": 1514,
+      "importance": 2,
+      "themes": [
+        "transmission-and-translation",
+        "continuity-vs-revolution"
+      ],
+      "identification": "A short manuscript that Copernicus circulated among friends some years before *De Revolutionibus* (written c. 1510–1514), describing an earlier version of his sun-centered astronomy. It is the single surviving early version of his system, and, Kuhn notes, the later book is not consistent with it.",
+      "significance": [
+        {
+          "x": "the differences between the *Commentariolus* and *De Revolutionibus*",
+          "y": "even Copernicus could not derive one unique combination of circles from his hypothesis; his own early and final versions disagree",
+          "z": "heliocentrism alone did not cure the inconsistency Copernicus condemned in Ptolemaic astronomy, part of Kuhn’s “third great incongruity”",
+          "pages": "171"
+        }
+      ],
+      "keyFacts": [
+        "A short manuscript circulated among Copernicus’ friends (p. 138)",
+        "It described an earlier version of his sun-centered astronomy (p. 138)",
+        "Rheticus’ *Narratio Prima* (1540, 1541) followed as a second advance report (p. 138)",
+        "“The single surviving early version of the system” (p. 171)",
+        "*De Revolutionibus* is not consistent with it (p. 171)"
+      ],
+      "keywords": [
+        [
+          "commentariolus",
+          "little commentary"
+        ],
+        [
+          "manuscript"
+        ],
+        [
+          "earlier version",
+          "early version",
+          "advance report"
+        ],
+        [
+          "sun-centered",
+          "heliocentric"
+        ],
+        [
+          "not consistent",
+          "inconsistent"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "de-revolutionibus",
+        "rheticus",
+        "incongruities-of-de-revolutionibus"
+      ],
+      "pitfalls": [
+        "The *Commentariolus* was a private manuscript, not a printed book (p. 138)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "138, 171"
+        }
+      ]
+    },
+    {
+      "id": "rheticus",
+      "term": "Georg Joachim Rheticus",
+      "aka": [
+        "Rheticus"
+      ],
+      "category": "person",
+      "when": "1514–1574; Narratio Prima 1540",
+      "year": 1514,
+      "importance": 1,
+      "themes": [
+        "transmission-and-translation"
+      ],
+      "identification": "Georg Joachim Rheticus (1514–1574), Copernicus’ student, whose *Narratio Prima* (“First Account”), published in 1540 and again in 1541, was the second advance report of Copernicus’ sun-centered astronomy, appearing before *De Revolutionibus* itself (1543).",
+      "significance": [
+        {
+          "x": "how Copernicus’ ideas reached readers before 1543",
+          "y": "the new astronomy was announced first through a private manuscript (the *Commentariolus*) and a student’s printed report (the *Narratio Prima*), not through Copernicus’ own book",
+          "z": "a revolution can circulate through disciples and advance reports, so its reception had begun before the founding text appeared",
+          "pages": "138"
+        }
+      ],
+      "keyFacts": [
+        "Copernicus’ student (p. 138)",
+        "Author of the *Narratio Prima*, published in 1540 and again in 1541 (p. 138)",
+        "The *Narratio Prima* was the second advance report of Copernicus’ major work, after the *Commentariolus* (p. 138)",
+        "Kuhn cites both reports to gloss Copernicus’ remark that he had “already not scrupled to commit to writing” his thoughts on the earth’s motion (p. 138)"
+      ],
+      "keywords": [
+        [
+          "rheticus"
+        ],
+        [
+          "narratio prima",
+          "first account"
+        ],
+        [
+          "1540",
+          "1541"
+        ],
+        [
+          "student",
+          "disciple"
+        ],
+        [
+          "advance report"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "commentariolus",
+        "de-revolutionibus",
+        "osiander"
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "138"
+        }
+      ]
+    },
+    {
+      "id": "calendar-reform",
+      "term": "Calendar reform (Lateran Council under Leo X)",
+      "aka": [
+        "reform of the ecclesiastical calendar"
+      ],
+      "category": "event",
+      "when": "1510s, under Pope Leo X (Fifth Lateran Council, 1512–1517)",
+      "year": 1513,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions",
+        "mathematics-and-nature"
+      ],
+      "identification": "The Church’s effort to correct the ecclesiastical calendar, debated at the Lateran Council under Pope Leo X and left undecided because the lengths of the year and month and the motions of the sun and moon were not known precisely enough. Copernicus’ preface offers his work as a contribution to it.",
+      "significance": [
+        {
+          "x": "Copernicus’ appeal to calendar reform in his preface",
+          "y": "he presents his abstruse astronomy as useful to “the Commonwealth of the Church,” tying it to the unresolved calendar question rather than to cosmology",
+          "z": "the Church was a consumer of mathematical astronomy, so a practical ecclesiastical need helped frame and legitimate Copernicus’ technical project",
+          "pages": "143"
+        },
+        {
+          "x": "the first complaint in Copernicus’ preface",
+          "y": "astronomers were “so unsure of the movements of the Sun and Moon that they cannot even explain or observe the constant length of the seasonal year”",
+          "z": "a practical, calendrical failure rather than a philosophical objection was among the symptoms that convinced Copernicus traditional astronomy was broken",
+          "pages": "138"
+        }
+      ],
+      "keyFacts": [
+        "Debated “in the Council of the Lateran” under Leo X (p. 143)",
+        "Left undecided because the lengths of years and months and the motions of the sun and moon were not determined “with sufficient exactness” (p. 143)",
+        "Copernicus says he studied these motions on the advice of Paul, Bishop of Sempronia, who was in charge of the calendar business (p. 143)",
+        "He offers his labors to “the Commonwealth of the Church,” of which Paul III is “Prince” (p. 143)",
+        "The preface’s first complaint: the mathematicians cannot determine the constant length of the year (p. 138)"
+      ],
+      "keywords": [
+        [
+          "calendar"
+        ],
+        [
+          "lateran",
+          "council"
+        ],
+        [
+          "leo x"
+        ],
+        [
+          "length of the year",
+          "seasonal year"
+        ],
+        [
+          "sempronia",
+          "bishop"
+        ],
+        [
+          "church",
+          "commonwealth of the church"
+        ]
+      ],
+      "related": [
+        "preface-to-pope-paul-iii",
+        "copernicus",
+        "copernicus-monster"
+      ],
+      "pitfalls": [
+        "Don’t confuse this debate under Leo X with the Gregorian reform of 1582, which the reading does not discuss."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "138, 143"
+        }
+      ]
+    },
+    {
+      "id": "copernicus-as-specialist",
+      "term": "Copernicus as a “dedicated specialist” (Kuhn’s “blinders”)",
+      "aka": [
+        "Copernicus’ blinders",
+        "dedicated specialist"
+      ],
+      "category": "concept",
+      "when": "Kuhn, 1957",
+      "year": 1957,
+      "importance": 2,
+      "themes": [
+        "historiography",
+        "mathematics-and-nature",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Kuhn’s closing portrait of Copernicus as a member of the revived Hellenistic tradition of mathematical astronomy who put mathematical and celestial detail first. He wore “blinders” that hid the cosmological absurdities of a moving earth, and so could launch a revolution that broader thinkers rejected.",
+      "significance": [
+        {
+          "x": "Kuhn’s claim that Copernicus’ blinders “may have been functional”",
+          "y": "the narrowness that made his view of the universe seem distorted is what let him embrace the earth’s motion, keep it “for its harmony alone,” and ignore its nonastronomical consequences",
+          "z": "it inverts the heroic image of the broad-minded genius: revolutions may come from specialists absorbed in a technical puzzle",
+          "pages": "184"
+        },
+        {
+          "x": "Kuhn’s comparison of Copernicus with more radical cosmologists",
+          "y": "thinkers before and after him sketched “an infinite and multipopulated universe,” but only Copernicus’ detailed later books showed “the astronomer’s job could be done … from a moving earth”",
+          "z": "it locates his “real contribution” in painstaking technical work, not bold cosmology: had Book One appeared alone, the Revolution would bear someone else’s name",
+          "pages": "184"
+        }
+      ],
+      "keyFacts": [
+        "“Copernicus was a dedicated specialist,” belonging to the revived Hellenistic tradition of mathematical astronomy (p. 184)",
+        "Like Hellenistic predecessors indifferent to the physical incongruity of epicycles, he ignored the incongruities of a moving earth in a traditional universe (p. 184)",
+        "His blinders made him so perturbed by “discrepancies of a few degrees” that he could embrace a cosmological heresy (p. 184)",
+        "His dedication produced the painstaking detail of the later books, “Copernicus’ real contribution” (p. 184)",
+        "Earlier, Kuhn calls his work “narrowly technical and professional” (p. 143)"
+      ],
+      "keywords": [
+        [
+          "specialist",
+          "dedicated specialist"
+        ],
+        [
+          "blinders",
+          "narrow"
+        ],
+        [
+          "functional"
+        ],
+        [
+          "mathematical astronomy",
+          "hellenistic tradition"
+        ],
+        [
+          "few degrees",
+          "discrepancies"
+        ],
+        [
+          "later books",
+          "technical detail",
+          "real contribution"
+        ]
+      ],
+      "related": [
+        "copernicus",
+        "de-revolutionibus",
+        "harmony-arguments",
+        "incongruities-of-de-revolutionibus"
+      ],
+      "pitfalls": [
+        "Kuhn does not present Copernicus as a bold cosmological thinker; more radical cosmologists existed, but their work did not launch the Revolution (p. 184)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "143, 184"
+        }
+      ]
+    },
+    {
+      "id": "nicholas-of-cusa",
+      "term": "Nicholas of Cusa",
+      "aka": [
+        "Cusanus",
+        "Nicolaus Cusanus"
+      ],
+      "category": "person",
+      "when": "15th century (1401–1464)",
+      "year": 1401,
+      "importance": 1,
+      "themes": [
+        "cosmology",
+        "magic-and-the-occult"
+      ],
+      "identification": "Nicholas of Cusa (1401–1464), fifteenth-century cardinal whose “very influential treatise” derived the earth’s motion from the plurality of worlds in an unbounded Neoplatonic universe. Kuhn thinks Copernicus had probably at least heard of it, though, as was customary in the Renaissance, he did not name such recent predecessors.",
+      "significance": [
+        {
+          "x": "Nicholas of Cusa’s earlier case for a moving earth",
+          "y": "a fifteenth-century cardinal had already moved the earth on Neoplatonic, philosophical grounds, so by the sixteenth century the idea “was scarcely unprecedented”",
+          "z": "the earth’s motion as an idea was not Copernicus’ contribution; his was the first detailed mathematical use of it to solve an astronomical problem",
+          "pages": "144"
+        }
+      ],
+      "keyFacts": [
+        "A fifteenth-century cardinal (p. 144)",
+        "Derived the earth’s motion from the plurality of worlds in an unbounded Neoplatonic universe (p. 144)",
+        "Copernicus “had probably at least heard of” his treatise (p. 144)",
+        "Copernicus, as was customary in the Renaissance, did not mention such recent predecessors (p. 144)"
+      ],
+      "keywords": [
+        [
+          "cusa",
+          "cusanus"
+        ],
+        [
+          "cardinal"
+        ],
+        [
+          "plurality of worlds"
+        ],
+        [
+          "unbounded",
+          "infinite universe"
+        ],
+        [
+          "neoplaton"
+        ]
+      ],
+      "related": [
+        "neoplatonism",
+        "nicole-oresme",
+        "copernicus"
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "144"
+        }
+      ]
+    },
+    {
+      "id": "martianus-capella",
+      "term": "Martianus Capella",
+      "category": "person",
+      "when": "5th century CE",
+      "year": 420,
+      "importance": 1,
+      "themes": [
+        "transmission-and-translation",
+        "cosmology"
+      ],
+      "identification": "Martianus Capella, fifth-century Roman encyclopedist who recorded the view (probably first suggested by Heraclides) that Venus and Mercury circle the sun rather than the earth. Copernicus calls it an “ingenious view” and extends it to Saturn, Jupiter, and Mars, making the sun the common center.",
+      "significance": [
+        {
+          "x": "Copernicus’ use of Martianus Capella in Book I, ch. 10",
+          "y": "a late-Roman encyclopedia supplied a key step (Venus and Mercury circle the sun), which Copernicus then extends to Saturn, Jupiter, and Mars",
+          "z": "Copernicus built his innovation partly from inherited Latin texts, showing continuity between ancient and early medieval learning and the Revolution",
+          "pages": "178"
+        }
+      ],
+      "keyFacts": [
+        "Kuhn: “a Roman encyclopedist of the fifth century” (p. 178)",
+        "He recorded a theory of the inferior planets “probably first suggested by Heraclides” (p. 178)",
+        "Venus and Mercury “run their courses with the Sun as center” (p. 178)",
+        "Copernicus: Mercury’s circle must lie within Venus’s, which is “more than twice as great” (p. 178)",
+        "Copernicus extends the hypothesis to Saturn, Jupiter, and Mars (p. 178)"
+      ],
+      "keywords": [
+        [
+          "martianus capella",
+          "capella"
+        ],
+        [
+          "encyclopedist",
+          "fifth century"
+        ],
+        [
+          "venus and mercury",
+          "inferior planets"
+        ],
+        [
+          "sun as center",
+          "around the sun"
+        ],
+        [
+          "heraclides"
+        ]
+      ],
+      "related": [
+        "order-of-the-planets",
+        "heliocentrism",
+        "copernicus"
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "178"
+        }
+      ]
+    },
+    {
+      "id": "voyages-of-discovery",
+      "term": "Voyages of discovery (in Copernicus’ Book One)",
+      "aka": [
+        "Age of Discovery"
+      ],
+      "category": "event",
+      "when": "late 15th–early 16th centuries",
+      "year": 1492,
+      "importance": 1,
+      "themes": [
+        "authority-and-credibility",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "The recent voyages under “the Princes of Spain and Portugal,” including the discovery of America and the extension of known land to Cathay. Copernicus cites them in Book I, ch. 3 of *De Revolutionibus* to show that the earth is mostly land and that Ptolemy’s geography needed correction.",
+      "significance": [
+        {
+          "x": "Copernicus’ use of the voyages of discovery in Book I, ch. 3",
+          "y": "the astronomer cites new geography (America and Cathay) to correct Ptolemy’s *Cosmography* and to show that earth and water form one sphere",
+          "z": "Kuhn notes Copernicus’ “acquaintance with the recent voyages of discovery”; an ancient authority was already being corrected in a neighboring field",
+          "pages": "146–147"
+        },
+        {
+          "x": "why Copernicus insisted that earth and water form a single, mostly solid sphere",
+          "y": "he was “looking ahead”: a solid globe is more plausibly moved than a liquid one, and both elements must share the sphere’s natural circular motion",
+          "z": "even his geography was recruited to make the earth’s motion physically reasonable within an Aristotelian framework",
+          "pages": "146"
+        }
+      ],
+      "keyFacts": [
+        "Book I, ch. 3: “How Earth, with the Water on it, forms one Sphere” (p. 146)",
+        "Ptolemy’s *Cosmography* confined habitable land to one hemisphere, but “modern discovery has added Cathay” (p. 146)",
+        "Islands “found in our own time under the Princes of Spain and Portugal, particularly America” (p. 147)",
+        "America is, Copernicus says, named “after the Captain who discovered it” (p. 147)",
+        "Geometry puts America diametrically opposite the Ganges basin in India (p. 147)"
+      ],
+      "keywords": [
+        [
+          "voyages",
+          "discovery",
+          "explorers"
+        ],
+        [
+          "america"
+        ],
+        [
+          "spain",
+          "portugal"
+        ],
+        [
+          "cosmography",
+          "geography"
+        ],
+        [
+          "earth and water",
+          "one sphere"
+        ]
+      ],
+      "related": [
+        "ptolemy",
+        "copernicus-theory-of-motion",
+        "de-revolutionibus"
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "146–147"
+        }
+      ]
+    },
+    {
+      "id": "two-sphere-universe",
+      "term": "Two-sphere universe",
+      "aka": [
+        "two-sphere cosmology",
+        "geocentric cosmos"
+      ],
+      "category": "concept",
+      "when": "Antiquity–16th century",
+      "year": -350,
+      "importance": 3,
+      "themes": [
+        "cosmology",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Kuhn's name for the cosmology that dominated ancient and medieval thought: a small spherical earth at rest in the center of a vast sphere of stars that turns daily, with the sun, moon and planets moving between them. Copernicus kept a finite stellar sphere but stopped it and spun the earth instead.",
+      "significance": [
+        {
+          "x": "Kuhn's side-by-side diagrams of the old two-sphere universe and Copernicus' version with a rotating earth and a stationary sphere of stars",
+          "y": "the daily motions of the heavens look exactly the same in both — nothing an observer can see in the sky decides between them",
+          "z": "it shows the earth's motion could not be settled by observation alone, so arguments from harmony, physics and theology carried the debate",
+          "pages": "156–157"
+        },
+        {
+          "x": "what Copernicus kept of the old cosmos",
+          "y": "his universe was “still finite,” bounded by a sphere of stars now at rest, which he had to enlarge vastly to explain the missing stellar parallax",
+          "z": "a “revolutionary” system preserved the old cosmic frame while taking a first step toward an infinite universe — revolution by degrees",
+          "pages": "154–157"
+        }
+      ],
+      "keyFacts": [
+        "Central, stationary spherical earth inside a rotating sphere of stars",
+        "Sun, moon and planets move in the space between the two spheres",
+        "Copernicus: the outer sphere is “now at rest”; the earth spins eastward daily",
+        "Copernicus' universe is “still finite”",
+        "He had to increase vastly the size of the sphere of the stars",
+        "Builds on Aristotle's division of the sublunar and celestial regions (Lindberg, wk 4)"
+      ],
+      "keywords": [
+        [
+          "sphere of the stars",
+          "stellar sphere",
+          "sphere of stars",
+          "outer sphere"
+        ],
+        [
+          "center",
+          "central",
+          "centre"
+        ],
+        [
+          "earth"
+        ],
+        [
+          "finite"
+        ],
+        [
+          "rotat",
+          "spin",
+          "turn"
+        ],
+        [
+          "aristotle",
+          "ptolemy",
+          "ancient"
+        ]
+      ],
+      "related": [
+        "aristotelian-cosmos",
+        "heliocentrism",
+        "copernicus",
+        "stellar-parallax",
+        "crystalline-spheres",
+        "infinite-universe",
+        "celestial-terrestrial-distinction"
+      ],
+      "pitfalls": [
+        "Copernicus did not abolish the sphere of the stars or make the universe infinite — he kept it finite and stationary (infinite-universe ideas came later, e.g. Bruno)."
+      ],
+      "sources": [
+        {
+          "reading": "w9-kuhn-a",
+          "pages": "154–157"
+        },
+        {
+          "reading": "w4-lindberg",
+          "pages": "52–56"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w9-kuhn-a-q1",
+      "type": "mcq",
+      "prompt": "Why does Kuhn call *De Revolutionibus* a “revolution-making” rather than a “revolutionary” text?",
+      "choices": [
+        "It presented a complete new cosmology that later astronomers merely refined.",
+        "Its consequences were revolutionary, though the book itself is classical in every respect except the earth’s motion.",
+        "Copernicus deliberately hid his radical views to avoid Church censorship.",
+        "It was the first astronomical book to be printed rather than circulated in manuscript."
+      ],
+      "answer": 1,
+      "explanation": "Kuhn says the book “gave rise to a revolution that it had scarcely enunciated”; apart from the moving earth it stays within the ancient tradition. The “complete new cosmology” option is the tempting error: abandoning the spheres, making the sun a star, and infinite space all came from Copernicus’ successors.",
+      "terms": [
+        "revolution-making-text",
+        "de-revolutionibus"
+      ],
+      "pages": "135"
+    },
+    {
+      "id": "w9-kuhn-a-q2",
+      "type": "mcq",
+      "prompt": "According to Copernicus’ preface and Kuhn’s reading of it, what led Copernicus to consider a moving earth?",
+      "choices": [
+        "Telescopic observations of the planets that refuted Ptolemy",
+        "Physical arguments showing that a stationary earth was impossible",
+        "The inconsistency of the mathematicians, whose systems formed a “monster” rather than a coherent whole",
+        "Passages of Scripture suggesting that the sun stands at the center"
+      ],
+      "answer": 2,
+      "explanation": "Copernicus says he was induced by nothing else than “the knowledge that the Mathematicians are inconsistent.” Physics is tempting, but Kuhn says Copernicus “did not conceive or accept the earth’s motion for reasons drawn from physics”; the physics of Book One came afterward and is “profoundly unconvincing.”",
+      "terms": [
+        "preface-to-pope-paul-iii",
+        "copernicus-monster"
+      ],
+      "pages": "138–139, 145, 154"
+    },
+    {
+      "id": "w9-kuhn-a-q3",
+      "type": "mcq",
+      "prompt": "Which pair does Kuhn name as the “two principal characteristics” of the monster Copernicus described?",
+      "choices": [
+        "Diffuseness and continued inaccuracy",
+        "Excessive complexity and theological error",
+        "Reliance on the equant and on homocentric spheres",
+        "Lack of observational data and lack of patronage"
+      ],
+      "answer": 0,
+      "explanation": "Kuhn: “Diffuseness and continued inaccuracy — these are the two principal characteristics of the monster.” There were “a dozen or more” variant Ptolemaic systems, none better than Ptolemy’s own results. The equant and homocentric spheres appear among Copernicus’ complaints, but they are not Kuhn’s summary diagnosis.",
+      "terms": [
+        "copernicus-monster",
+        "ptolemy"
+      ],
+      "pages": "139–141"
+    },
+    {
+      "id": "w9-kuhn-a-q4",
+      "type": "mcq",
+      "prompt": "How did the full system in the later books of *De Revolutionibus* compare with Ptolemy’s?",
+      "choices": [
+        "It used only seven circles and was far more accurate.",
+        "It eliminated epicycles but was less accurate.",
+        "It was more accurate but used more circles.",
+        "Like Ptolemy’s, it needed over thirty circles, and it was as accurate as Ptolemy’s but no more."
+      ],
+      "answer": 3,
+      "explanation": "Kuhn: both systems “employed over thirty circles,” and Copernicus’ gave results “as accurate as Ptolemy’s, but it did not give more accurate results.” The seven-circle system appears only in the First Book and “does not work” for prediction; its economy was “largely an illusion.”",
+      "terms": [
+        "heliocentrism",
+        "epicycle",
+        "de-revolutionibus"
+      ],
+      "pages": "169–171"
+    },
+    {
+      "id": "w9-kuhn-a-q5",
+      "type": "mcq",
+      "prompt": "What does Kuhn identify as the most immediate advantage, for astronomers, of a moving earth?",
+      "choices": [
+        "It explained the observed annual parallax of the stars.",
+        "It explained retrograde motion and the unequal times of planets’ trips around the ecliptic without major epicycles.",
+        "It eliminated the need for any circular motions.",
+        "It made calendar calculations exact."
+      ],
+      "answer": 1,
+      "explanation": "An orbiting earth turns retrogression and the varying time to circle the ecliptic into appearances produced by the earth’s own motion. Parallax is a trap: it was predicted but not observed (not even with telescopes until 1838), so it was a difficulty for Copernicus, not an advantage.",
+      "terms": [
+        "retrograde-motion",
+        "stellar-parallax"
+      ],
+      "pages": "149–150, 163–168"
+    },
+    {
+      "id": "w9-kuhn-a-q6",
+      "type": "mcq",
+      "prompt": "In the Copernican system, when does a superior planet such as Mars retrogress?",
+      "choices": [
+        "When it lies on the far side of the sun from the earth",
+        "When it reaches the part of its major epicycle nearest the earth",
+        "When the faster-moving earth overtakes it, so the planet is then nearest the earth and opposite the sun",
+        "When it overtakes the earth from an inner orbit"
+      ],
+      "answer": 2,
+      "explanation": "Superior planets retrogress when the earth, moving faster, overtakes them, so retrogression coincides with closest approach and opposition, as observed. Overtaking the earth describes inferior planets. The major-epicycle answer is Ptolemy’s mechanism, which Copernicus replaced.",
+      "terms": [
+        "retrograde-motion",
+        "heliocentrism"
+      ],
+      "pages": "167, 178–179"
+    },
+    {
+      "id": "w9-kuhn-a-q7",
+      "type": "mcq",
+      "prompt": "What does Kuhn call “the single most striking difference” between Copernicus’ system and Ptolemy’s?",
+      "choices": [
+        "In Copernicus’ system the order and relative sizes of all the orbits are fixed by observation; no orbit can be resized at will.",
+        "Copernicus’ system predicts the moon’s position more accurately.",
+        "Copernicus’ system dispenses with celestial spheres.",
+        "Copernicus’ system is the first to use eccentric circles."
+      ],
+      "answer": 0,
+      "explanation": "Kuhn notes that in Copernicus’ system “it is no longer possible to shrink or expand the orbit of any one planet at will,” so observation determines the order and relative dimensions of the orbits. Spheres are a trap: concentric nesting spheres still carry the planets in *De Revolutionibus*.",
+      "terms": [
+        "order-of-the-planets",
+        "heliocentrism"
+      ],
+      "pages": "142, 155, 175"
+    },
+    {
+      "id": "w9-kuhn-a-q8",
+      "type": "mcq",
+      "prompt": "Why, according to Kuhn, did Copernicus give the earth’s axis a third, annual conical motion?",
+      "choices": [
+        "To produce the seasons, which the orbit alone could not explain",
+        "To account for stellar parallax",
+        "Because the equant required it",
+        "Because he pictured the earth carried by a rotating sphere, which would otherwise swing the axis around"
+      ],
+      "answer": 3,
+      "explanation": "For Copernicus the earth is carried around the sun by a sphere “just like the one that used to carry the sun,” so a compensating conical motion keeps the axis parallel. Kuhn treats this as evidence that his thought was bound to Aristotelian patterns. The seasons come from the parallel axis, which the third motion merely preserves.",
+      "terms": [
+        "threefold-motion-of-the-earth"
+      ],
+      "pages": "164–165"
+    },
+    {
+      "id": "w9-kuhn-a-q9",
+      "type": "mcq",
+      "prompt": "Kuhn calls Copernicus’ Book One theory of motion “singularly incongruous” and largely unoriginal. Where does he say most of its essential elements can be found?",
+      "choices": [
+        "In Aristarchus of Samos",
+        "In earlier scholastic writers, particularly Oresme",
+        "In Ptolemy’s *Almagest*",
+        "In the Hermetic writings"
+      ],
+      "answer": 1,
+      "explanation": "Kuhn: “most of the essential elements in both his criticism of Aristotle and his theory of motion can be found in earlier scholastic writers, particularly in Oresme.” Aristarchus anticipated the sun-centered universe, not this physics. Ptolemy supplied the arguments for a stationary earth that Copernicus tried to rebut.",
+      "terms": [
+        "copernicus-theory-of-motion",
+        "nicole-oresme"
+      ],
+      "pages": "151–154"
+    },
+    {
+      "id": "w9-kuhn-a-q10",
+      "type": "mcq",
+      "prompt": "Why did a moving earth force Copernicus to make the sphere of the stars vastly larger than traditional estimates?",
+      "choices": [
+        "Because no annual shift in the stars’ positions was seen, the earth’s orbit had to be tiny compared with the distance to the stars.",
+        "Because he believed the universe was infinite.",
+        "Because Saturn’s 30-year period required a larger universe.",
+        "Because Al Fargani’s measurements showed the stars were farther away than Ptolemy thought."
+      ],
+      "answer": 0,
+      "explanation": "Observation keeps the earth within a tiny sphere near the center, so an orbiting earth requires a huge stellar sphere: at least 1,528,000 earth radii, against Al Fargani’s 20,110. The infinite-universe option is wrong: Copernicus’ universe stayed finite, a “first step” toward the infinite universe of his successors.",
+      "terms": [
+        "stellar-parallax"
+      ],
+      "pages": "157–160, 163–164"
+    },
+    {
+      "id": "w9-kuhn-a-q11",
+      "type": "mcq",
+      "prompt": "According to Kuhn, what kind of appeal did Copernicus’ harmony arguments have, and to whom?",
+      "choices": [
+        "A pragmatic appeal to practicing astronomers, because harmony improved predictions",
+        "A popular appeal to laymen, who found a moving earth commonsensical",
+        "An aesthetic appeal, chiefly to a small group of mathematical astronomers with a “Neoplatonic ear”",
+        "A theological appeal to the Pope, who endorsed the sun’s central position"
+      ],
+      "answer": 2,
+      "explanation": "The arguments appealed “not to the utilitarian sense of the practicing astronomer but to his aesthetic sense,” winning a “limited and perhaps irrational subgroup.” They were not pragmatic, since “new harmonies did not increase accuracy or simplicity,” and laymen would not trade “minor celestial harmonies for major terrestrial discord.”",
+      "terms": [
+        "harmony-arguments",
+        "neoplatonism"
+      ],
+      "pages": "172, 181"
+    },
+    {
+      "id": "w9-kuhn-a-q12",
+      "type": "mcq",
+      "prompt": "How does the Copernican system explain why Mercury and Venus never appear far from the sun?",
+      "choices": [
+        "By tying their epicycle centers to the line between the earth and the sun",
+        "It cannot explain it; Copernicus left the fact unexplained.",
+        "By placing both planets beyond the sun, as Plato did",
+        "Their orbits lie inside the earth’s, so geometry alone limits how far they can appear from the sun."
+      ],
+      "answer": 3,
+      "explanation": "With an inferior planet’s orbit inside the earth’s, maximum elongation occurs when the line of sight is tangent to that orbit, so no extra assumption is needed. Tying epicycle centers to the earth–sun line is Ptolemy’s solution, which Kuhn calls “an ad hoc addition” to earth-centered geometry.",
+      "terms": [
+        "harmony-arguments",
+        "order-of-the-planets"
+      ],
+      "pages": "172–173"
+    },
+    {
+      "id": "w9-kuhn-a-q13",
+      "type": "mcq",
+      "prompt": "Kuhn writes: “‘Mathematics are for mathematicians.’ There is the first essential incongruity of the *De Revolutionibus*.” What is the incongruity?",
+      "choices": [
+        "Copernicus distrusted mathematics yet wrote a mathematical book.",
+        "A narrowly technical, professional work had consequences that few areas of Western thought escaped.",
+        "Copernicus attacked the Church while dedicating his book to the Pope.",
+        "The book’s mathematics contradicted its stated cosmology."
+      ],
+      "answer": 1,
+      "explanation": "It was “mathematical planetary astronomy, not cosmology or philosophy, that Copernicus found monstrous,” yet “few aspects of Western thought were long unaffected” by his work. He did not attack the Church: he offered his labors to “the Commonwealth of the Church” and its calendar reform.",
+      "terms": [
+        "incongruities-of-de-revolutionibus",
+        "preface-to-pope-paul-iii"
+      ],
+      "pages": "143"
+    },
+    {
+      "id": "w9-kuhn-a-q14",
+      "type": "mcq",
+      "prompt": "Why does Kuhn call the debate over whether Copernicus was the last ancient or the first modern astronomer “in principle absurd”?",
+      "choices": [
+        "Because Copernicus was really a medieval astronomer",
+        "Because modern astronomy owes little to Copernicus",
+        "Because, like a bend in a road, his work belongs equally to the tradition before it and the one after it",
+        "Because too few sources about Copernicus’ life survive to settle it"
+      ],
+      "answer": 2,
+      "explanation": "Copernicus “is neither an ancient nor a modern but rather a Renaissance astronomer in whose work the two traditions merge,” like a bend that “belongs equally to both sections” of a road. The other options pick one side or dodge the question, which is exactly what Kuhn rejects.",
+      "terms": [
+        "copernicus",
+        "revolution-making-text"
+      ],
+      "pages": "181–182"
+    },
+    {
+      "id": "w9-kuhn-a-q15",
+      "type": "mcq",
+      "prompt": "What did Copernicus’ sixteenth- and seventeenth-century followers take as the essence of Copernicanism?",
+      "choices": [
+        "His full system of minor epicycles and eccentrics",
+        "His Aristotelian theory of natural motion",
+        "His finite universe bounded by an immobile sphere of stars",
+        "The threefold motion of the earth and the new harmonies derived from it"
+      ],
+      "answer": 3,
+      "explanation": "Kuhn: “To them Copernicanism meant the threefold motion of the earth and, initially, that alone.” The traditional elements in the other options “were not Copernicus’ contribution,” so his followers began from the earth’s motion and the new problems it raised.",
+      "terms": [
+        "threefold-motion-of-the-earth",
+        "copernican-revolution"
+      ],
+      "pages": "182–183"
+    }
+  ],
+  "timeline": [
+    {
+      "year": -450,
+      "date": "5th century BCE",
+      "event": "Philolaus the Pythagorean has the earth move around a central fire; Hicetas of Syracuse holds that the earth moves (both later cited by Copernicus)",
+      "termId": "pythagoreans",
+      "pages": "142"
+    },
+    {
+      "year": -350,
+      "date": "4th century BCE",
+      "event": "Heraclides of Pontus and Ecphantus the Pythagorean have the earth rotate on its axis",
+      "termId": "pythagoreans",
+      "pages": "142"
+    },
+    {
+      "year": -280,
+      "date": "3rd century BCE",
+      "event": "Aristarchus of Samos proposes a sun-centered universe that closely resembles Copernicus’",
+      "termId": "aristarchus",
+      "pages": "144"
+    },
+    {
+      "year": 150,
+      "date": "c. 150 CE",
+      "event": "Ptolemy’s *Almagest*, the model on which *De Revolutionibus* was built",
+      "termId": "ptolemy",
+      "pages": "136"
+    },
+    {
+      "year": 420,
+      "date": "5th century CE",
+      "event": "Martianus Capella records that Venus and Mercury circle the sun",
+      "termId": "martianus-capella",
+      "pages": "178"
+    },
+    {
+      "year": 1350,
+      "date": "14th century",
+      "event": "Nicole Oresme develops the model of a rotating earth at the center and the “double motion” of falling bodies",
+      "termId": "nicole-oresme",
+      "pages": "152, 157"
+    },
+    {
+      "year": 1440,
+      "date": "15th century",
+      "event": "Cardinal Nicholas of Cusa derives the earth’s motion from the plurality of worlds in an unbounded universe",
+      "termId": "nicholas-of-cusa",
+      "pages": "144"
+    },
+    {
+      "year": 1492,
+      "date": "late 15th–early 16th centuries",
+      "event": "Voyages of discovery under Spain and Portugal (America, Cathay), later cited by Copernicus to correct Ptolemy’s geography",
+      "termId": "voyages-of-discovery",
+      "pages": "146–147"
+    },
+    {
+      "year": 1513,
+      "date": "1510s (under Pope Leo X)",
+      "event": "Calendar reform is debated and left undecided at the Lateran Council",
+      "termId": "calendar-reform",
+      "pages": "143"
+    },
+    {
+      "year": 1514,
+      "date": "c. 1510–1514",
+      "event": "Copernicus circulates the manuscript *Commentariolus*, an early version of his sun-centered astronomy",
+      "termId": "commentariolus",
+      "pages": "138"
+    },
+    {
+      "year": 1540,
+      "date": "1540 (again 1541)",
+      "event": "Rheticus publishes the *Narratio Prima*, an advance report of Copernicus’ system",
+      "termId": "rheticus",
+      "pages": "138"
+    },
+    {
+      "year": 1543,
+      "date": "1543",
+      "event": "*De Revolutionibus*, dedicated to Pope Paul III, is published, inaugurating the Copernican Revolution",
+      "termId": "de-revolutionibus",
+      "pages": "134, 137"
+    },
+    {
+      "year": 1687,
+      "date": "1687",
+      "event": "Newton’s *Principia*, which in Kuhn’s account “terminates” the revolution by integrating concepts from many sources",
+      "termId": "principia",
+      "pages": "183"
+    },
+    {
+      "year": 1838,
+      "date": "1838",
+      "event": "Stellar parallax, predicted by a moving earth, is first observed with telescopes",
+      "termId": "stellar-parallax",
+      "pages": "163"
+    }
+  ]
+}

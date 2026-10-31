@@ -1,0 +1,1440 @@
+{
+  "id": "w15-findlen",
+  "week": 15,
+  "author": "Paula Findlen",
+  "title": "Science as a Career in Enlightenment Italy: The Strategies of Laura Bassi",
+  "chapter": "Journal article, *Isis* 84 (1993)",
+  "pages": "441–469",
+  "themes": ["gender-and-access", "patronage-and-institutions", "experiment-and-evidence", "authority-and-credibility", "science-and-religion", "historiography"],
+  "guide": {
+    "oneLiner": "Findlen reconstructs how Laura Bassi (1711–1778), Bologna's celebrated “learned woman,” turned a ceremonial university post into a real career in Newtonian experimental physics by skillfully working the patronage system.",
+    "thesis": "Findlen argues that Laura Bassi became Europe's first woman university professor (1732) and built a lasting scientific career not through publications—she published little—but by mastering the patronage system, just as male natural philosophers did. Enlightenment Italy offered unusual openings: academies that included women, a tradition of celebrating learned women, and a declining Bologna that “needed Bassi as much as she needed” it as an emblem of scientific renewal. That emblematic role cut both ways: Bologna cast her as Minerva and a “most learned virgin,” and the Senate restricted her public teaching “because of [her] Sex” to ceremonial occasions. Bassi's strategy was to “regularize” her exceptional position—teaching at home, petitioning like other professors, and using brokers such as Flaminio Scarselli to reach her chief patron, Benedict XIV—until she won a seat among the Benedettini, the Institute's highest salary, and its chair of experimental physics (1776). By the end she was both client and patron of the new science, speeding the institutionalization of Newtonian experimental physics in Italy, though she was remembered more for her exceptional circumstances than for her ideas.",
+    "context": "Paula Findlen, a historian of early modern Italian science (then at UC Davis), published this article in 1993 in *Isis*, the journal of the History of Science Society. It is social and cultural history: because few of Bassi's writings survive, Findlen rebuilds her career from letters, Senate and Institute records, and reports of ceremonies, applying the patronage approach that historians such as Mario Biagioli used for Galileo. Assigned in the course's last week, it shows what came “beyond the Scientific Revolution”: how the new Newtonian, experimental science was institutionalized, and who could make a career in it.",
+    "sections": [
+      {
+        "title": "Introduction: the woman best at entering academic science",
+        "pages": "441–443",
+        "summary": "In 1732 Laura Bassi (1711–1778) became the second woman to earn a university degree and the first offered an official university teaching post in Europe. Others such as Cavendish, Merian, and Du Châtelet published more, but Bassi “was best at inserting herself within the academic world of science.” Findlen asks what made this possible and how Bassi used patronage “as both patron and emblem of the new science.” Because few of Bassi's writings survive, the essay relies on her correspondence and contemporary reports.",
+        "points": [
+          "Graduate and lecturer of the University of Bologna; member of the Academy of the Institute for Sciences; its chair of experimental physics 1776–1778",
+          "Praised in the *Encyclopédie* article “Woman” and the *Journal des Dames* (1775); Voltaire (1744): “There is no Bassi in London”",
+          "Corresponded with Boscovich, Bonnet, Nollet, Beccaria, Frisi, and Volta; her cousin Lazzaro Spallanzani was her pupil",
+          "Trained in Aristotelian and Cartesian philosophy; learned Newton in the mid-1730s from the mathematician Gabriele Manfredi; among the first in Italy to teach Newtonian natural philosophy, starting with the *Opticks*",
+          "Dissertations on gravity (1749) and refrangibility (1763), a hydraulics paper (1757); with her husband Giuseppe Veratti made Bologna a center of electrical research from the 1760s",
+          "Published only four works in her lifetime while raising eight children (five survived); won recognition “through her actions rather than her pen”"
+        ]
+      },
+      {
+        "title": "Learned women and the Italian difference",
+        "pages": "443–446",
+        "summary": "By the early eighteenth century science was a legitimate pursuit for “exceptional women of unquestionable virtue,” mainly as patrons and audiences. Cartesianism and Italian debates about women's education widened the opening, and Italian academies, unlike the Royal Society or the Paris Academy, made women's presence part of their tradition. Universities still excluded women almost everywhere, so Bologna's wish for its own woman graduate built on only a handful of precedents.",
+        "points": [
+          "Female patrons of science at court: Grand Duchess Christina of Lorraine, Queen Christina of Sweden",
+          "Descartes dedicated his *Principles of Philosophy* (1644) to Elizabeth of Bohemia; Giuseppa-Eleonora Barbapiccola translated it into Italian (1722) for women readers",
+          "1723: Padua's Accademia de' Ricovrati debated whether women should study the sciences; its president, the anatomist Antonio Vallisneri, encouraged them",
+          "In France women's participation centered on salons; Bologna's Institute academy admitted Émilie du Châtelet in 1746",
+          "Elena Cornaro Piscopia's Padua degree (1678) drew over 20,000 spectators, after which Padua admitted no more women; at Utrecht Anna Maria van Schurman heard lectures behind a curtain",
+          "1722: Maria Vittoria Delfini Dosi defended legal theses but was refused a degree; by the 1750s a critic complained of Bologna's “platoon of women teachers”",
+          "The idea of a “career” as an experimental philosopher was only beginning to emerge, leaving “ambiguous parameters” that Bassi exploited"
+        ]
+      },
+      {
+        "title": "Bassi takes her degree: Bologna's civic theater",
+        "pages": "446–450",
+        "summary": "Scientific careers were made within “a dense network of patrons, brokers, and clients,” in which women were expected to be facilitators or patrons rather than clients. Bologna's university had declined, the Institute (founded 1714) had lost its patron Marsili in 1730, and the great patrician families had thinned, so the city “needed Bassi as much as she needed” it. Her public disputation and degree were staged as civic ritual that turned a private citizen into a “public ornament.”",
+        "points": [
+          "Daughter of a lawyer, tutored by the family physician Gaetano Tacconi; reputed a “monster in philosophy”",
+          "For Italian women, science supplemented rather than replaced classical learning, linking Renaissance and Enlightenment ideals of learned women",
+          "Early 1732: private disputations before Francesco Maria Zanotti and Archbishop Prospero Lambertini",
+          "20 March 1732 elected to the Institute academy; 17 April public dispute of 49 theses against five professors; 12 May degree; 29 October the Senate grants her a chair",
+          "Held in the Palazzo Pubblico (seat of civic and papal government), not the university's Archiginnasio, before the legate, archbishop, senators, and “all the Ladies of Bologna”",
+          "Matteo Bazzani's oration praised her in “the most prosperous civic theater” as heir to a medieval Bolognese tradition of learned women",
+          "Her first lecture (18 December 1732) thanked the Senate as her patron"
+        ]
+      },
+      {
+        "title": "Misplaced expectations? A ceremonial professor",
+        "pages": "450–453",
+        "summary": "The Senate paid Bassi 100 scudi a year but forbade her to lecture in the public schools except when her superiors commanded, “because of [her] Sex.” Her duties became command performances: disputations for visiting dignitaries, Institute anniversaries, noble soirées, and above all the annual carnival anatomy. There, before masked crowds, a learned woman embodied the festive “world turned upside down.”",
+        "points": [
+          "1733: the university's governing board recommended one lecture “every Trimester,” so her appearances “marked the rhythm of the academic year”",
+          "Carnival anatomy every year 1734–1778; 105 public disputes mandated by the university; one Institute dissertation a year 1746–1777",
+          "Command performances: a new legate (1734), Cristina Roccati's degree (1751), the Institute's fortieth anniversary (1754)",
+          "Benedict XIV and the Institute hoped to stage a dispute between Bassi and Maria Gaetana Agnesi, who never came to Bologna",
+          "1736: at Senator Filippo Aldrovandi's “Sunday evenings” she debated in Italian and Latin before “over 120 Ladies”",
+          "First carnival anatomy: 23 February 1734, debating Domenico Gusmano Galeazzi on sight before the new legate",
+          "Organizers linked the “virtue” of her presence with the “honor” of the carnival festivities"
+        ]
+      },
+      {
+        "title": "Crafting an image: virgin, Minerva, Muse",
+        "pages": "453–456",
+        "summary": "Bassi's laurea broke with custom: she received the degree gratis and was given gifts—a jeweled silver laurel crown, a ring signifying her virtual “marriage” to the city and the Studium, and a medal depicting her as Minerva. These images tied learning to virginity and civic virtue, so her 1738 marriage to Veratti provoked murmurs. As the “quintessential Enlightenment Muse” she was also expected to write occasional poetry, a burden she came to resent.",
+        "points": [
+          "Bazzani compared her crowning with laurels to Ovid's chaste Daphne",
+          "Beccari hailed her during the defense as “virgo sapientissima” (most learned virgin)",
+          "Precedents: Piscopia celebrated as the “Venetian Minerva”; Voltaire described Du Châtelet in similar terms",
+          "Called the “new light of philosophy” and compared to Vittoria Colonna and Petrarch's Laura",
+          "1737: poems for the wedding of Carlo Emanuele, King of Sardinia; by February 1737 she wanted never “to compose poetry ever again”",
+          "1744: Gian Lodovico Bianconi still cared more about her “poetic Academies” than her science"
+        ]
+      },
+      {
+        "title": "Testing the limits: home teaching and the 1739 petition",
+        "pages": "456–457",
+        "summary": "Newly married and well established, Bassi began testing the limits of her authority. From 1738 she gave private lessons at home, which became a lively salon for nobles, scholars, and foreign visitors; in 1739 she petitioned, as other professors did, for a raise and broader duties, winning 160 lire and fewer restrictions. Findlen credits her allies in the Senate more than the 1737 university reform.",
+        "points": [
+          "Charles de Brosses (1739): public lectures were rare because “it was not considered decent for a woman to show the hidden things of nature to all-comers daily”",
+          "Her petition cited disputes before “Cardinals, Princes” and foreigners received at home, plus a “Course in the Experiments of Newton regarding light and color”",
+          "The 1737 reform opened the curriculum to experimental sciences; her colleague Beccari received the first university chair in chemistry",
+          "Visitors included Joseph II and the son of the Polish king",
+          "Patrons reciprocated with concessions and money for costly equipment for the experiments she and Veratti did at home"
+        ]
+      },
+      {
+        "title": "Enter the patron: Benedict XIV and educational reform",
+        "pages": "457–460",
+        "summary": "Prospero Lambertini (1678–1758), archbishop of Bologna 1731–1740 and Pope Benedict XIV 1740–1758, shaped the most significant stages of Bassi's career. A reformer who had backed Marsili's “modern” program, he urged her degree, joined her examination, lavished gifts on the Institute, and protected her place in it, though as an “absent patron.” He saw learned women such as Bassi and Agnesi as proof that the new learning could revitalize the Catholic world.",
+        "points": [
+          "Custodian of the Vatican Library 1712–1726; arbitrated the 1726 dispute between Luigi Ferdinando Marsili and the Senate in Marsili's favor",
+          "As pope, loosened the restrictions censuring Copernicus and Galileo and added a chair of experimental physics at La Sapienza in Rome",
+          "Never an Institute member; appeared there formally only twice (1736, 1745); bequeathed it his enormous library",
+          "Veratti (1748): thanks to Benedict XIV the Institute could be said to have been “refounded”",
+          "After reading Agnesi's *Analytical Institutions* (1749) he urged her to teach; the Senate gave her an honorary chair in mathematics (1750)",
+          "Admitting Du Châtelet (1746) and then Agnesi looked like “the act of a society in search of external luster”"
+        ]
+      },
+      {
+        "title": "Channels of communication: brokers and the Benedettini",
+        "pages": "460–464",
+        "summary": "Bassi reached her patron only through intermediaries, chiefly Flaminio Scarselli, secretary to Bologna's ambassador at the papal court. Her letters used the language of patronage to oblige scholars such as Morgagni. When Benedict XIV created 24 salaried Benedettini in 1745 and left her off, she and Scarselli discreetly arranged her addition as a 25th member, and a later papal ruling confirmed her right to vote.",
+        "points": [
+          "Following Ruth Perry: letter-writing was as much a female as a male prerogative",
+          "Benedettini: a 50-lire stipend for one dissertation a year on new work, modeled partly on the Paris Academy of Sciences",
+          "Bassi (21 April 1745) objected to being placed “per straordinaria, that is, as an extra”",
+          "The proposal came from Scarselli, since she could not seek the honor “without a trace of presumption”",
+          "November 1745: some members wanted her “segregated” from elections; the pope ruled in her favor",
+          "Scarselli urged sounding out the pope before dedicating printed dissertations to him, a pattern Galileo had exploited; Bassi instead helped publish Veratti's electricity treatise"
+        ]
+      },
+      {
+        "title": "From client to patron",
+        "pages": "464–466",
+        "summary": "From 1749 Bassi taught experimental physics at home and ran a costly domestic laboratory with Veratti. When the Senate stalled on her stipend in 1755, Scarselli was guarded, yet by 1760 she earned 1,200 lire, more than any Institute colleague. By mid-career she also dispensed patronage to younger scholars and foreigners, and Findlen credits her negotiations with Lambertini and Scarselli for the institutionalization of experimental physics in Italy.",
+        "points": [
+          "Abbé Nollet visited and was “singularly unimpressed” by Veratti's theories of medical electricity",
+          "Bassi (1755): “Everywhere else but here one teaches with that method … giving entire courses annually”",
+          "Raise of 140 lire in March 1759, a year after Lambertini's death; the president Beccari and secretary Zanotti earned 800 lire",
+          "Zanotti called her the “arbiter of all his sentences”; Beccaria called her “always my esteemed patron”",
+          "Voltaire asked her to propose him for the Institute academy (1744); Spallanzani introduced Bonnet (1770) and Volta (1771)",
+          "1784: Italy was “now, perhaps more than Britain, the home of true physics”"
+        ]
+      },
+      {
+        "title": "The chair of experimental physics, death, and legacy",
+        "pages": "466–469",
+        "summary": "After Paolo Balbi died in 1772, Bassi lobbied for the Institute's chair of experimental physics and won it in 1776, at sixty-five, keeping Veratti as her assistant. After her death in 1778 the Institute retired her Benedettini seat, and a marble monument returned her to “the realm of mythology.” Findlen closes by contrasting Bassi with Galileo and by admitting how hard it is to recover women's intellectual presence in early modern science.",
+        "points": [
+          "1776 options: promote Veratti, promote Lorenzo Bonacorsi, or consider Bassi, who had “no right” to the post but merited “benign attention”",
+          "Veratti succeeded her in 1778; their son Paolo held the chair until 1796",
+          "Bassi never held Institute office; Veratti was vice-president six times and president twice",
+          "Next women: the obstetrician Maria Dalle Donne (professorship 1800) and the classicist Clotilde Tambroni (Institute member 1802)",
+          "Unlike Galileo, she moved “into, rather than out of,” the institutional world and strove to “regularize” her unique position",
+          "Remembered “for her exceptional circumstances rather than her ideas,” yet a symbol of Italy's shift from Cartesianism to Newtonianism",
+          "She fought for recognition of her own work, not for women “in some abstract sense”"
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "I also wish to indicate how Bassi used the patronage system and her unique role within it as both patron and emblem of the new science to carve a niche for herself in the scientific community of the eighteenth century.",
+        "page": "442",
+        "context": "Findlen's statement of purpose in the introduction.",
+        "whyItMatters": "The thesis in one sentence: Bassi was both patron and emblem, and she used both roles strategically. Use it to frame an ID on Bassi or an essay on patronage and scientific careers."
+      },
+      {
+        "quote": "Aspiring natural philosophers could no more make their way in the world without patrons than they could lay claim to the title of “philosopher” without having read Aristotle.",
+        "page": "447",
+        "context": "Findlen describing the patronage system Bassi entered after her 1732 degree.",
+        "whyItMatters": "States the general rule that makes Bassi comparable to Galileo: early modern scientific careers required patrons as much as learning. Useful for linking Biagioli's Galileo to the eighteenth century."
+      },
+      {
+        "quote": "Thus the university, the academy, and the city needed Bassi as much as she needed them.",
+        "page": "448",
+        "context": "Findlen explaining why declining Bologna promoted Bassi after Marsili's death and the thinning of its patrician families.",
+        "whyItMatters": "Captures the reciprocity of patronage and the civic-emblem argument in one line—a ready-made “we can see” clause for an ID on Bassi or the Institute."
+      },
+      {
+        "quote": "on the condition, however, that she should not read in the public schools except on those occasions when her Superiors commanded her, because of [her] Sex.",
+        "page": "450",
+        "context": "The Bologna Senate's 1732 terms for Bassi's annual stipend of 100 scudi (Findlen's translation).",
+        "whyItMatters": "The clearest evidence of the limits on Bassi: honored and paid, but confined to ceremonial lecturing because she was a woman. Pair it with her later petitions to show her strategy."
+      },
+      {
+        "quote": "Without the support of Lambertini, Bassi undoubtedly would have been a woman of note, but not someone who excited the admiration of princes and philosophes and earned a position in the Republic of Letters.",
+        "page": "458",
+        "context": "Findlen on the importance of Prospero Lambertini (later Pope Benedict XIV) to Bassi's career.",
+        "whyItMatters": "Shows how decisive one patron was, and that this patron was a churchman—useful for essays on patronage and on science and religion."
+      },
+      {
+        "quote": "Unlike Galileo, searching for recognition and legitimation at the most powerful courts, Bassi began in the world of the scientific and literary salons and moved into, rather than out of, the institutional world of science.",
+        "page": "468",
+        "context": "Findlen's concluding comparison of Bassi with Galileo.",
+        "whyItMatters": "The key line for a comparative essay: courtly versus institutional strategies. Add Findlen's twist that Galileo left the lasting intellectual imprint, while Bassi receded into obscurity outside Bologna."
+      },
+      {
+        "quote": "She fought her battles not because she believed that women, in some abstract sense, deserved intellectual recognition … but because she felt that her work as a teacher and experimental philosopher merited recognition.",
+        "page": "469",
+        "context": "Findlen's conclusion on Bassi's motives; the omitted clause says such an abstract claim “would have been inconceivable” to Bassi and most contemporaries.",
+        "whyItMatters": "A guard against anachronism: do not present Bassi as a feminist campaigner. Citing it shows careful historical reasoning."
+      },
+      {
+        "quote": "By the end of her career Bassi had, in essence, become the patron of the “new” science in Bologna, and it was in this capacity that she rightfully claimed the role of Minerva in the Alma mater studiorum.",
+        "page": "469",
+        "context": "The article's final sentence.",
+        "whyItMatters": "Ties Findlen's two threads together—emblem (Minerva) and patron—showing the symbolic role became real authority. A strong closing line for an essay on women and the new science."
+      }
+    ],
+    "beforeYouRead": [
+      "What did it take to have a “career” in science in the 1700s besides being learned?",
+      "Why might a city government want to celebrate a woman philosopher—and what might it expect from her in return?",
+      "Why might Italy, rather than France or England, have produced Europe's first woman professor?",
+      "How does a client win favors from a powerful patron who lives far away?",
+      "If a scientist published very little, how can a historian reconstruct her work?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What made Bassi's position unique in early modern Europe?",
+        "a": "In 1732 she became the second woman to earn a university degree and the first offered an official university teaching post. Unlike earlier learned women, she held a permanent, salaried position and did what male colleagues did, as professor, lecturer, and experimenter.",
+        "pages": "441, 445"
+      },
+      {
+        "q": "Why did Bologna “need” Bassi in 1732?",
+        "a": "The university's reputation had declined, the Institute had lost its founder-patron Marsili in 1730, and the great patrician families had thinned. Celebrating a learned woman restored the city's luster in the Republic of Letters, making her an emblem of Bologna's scientific and cultural regeneration.",
+        "pages": "447–449"
+      },
+      {
+        "q": "What restrictions did the Senate place on Bassi, and how did she push back?",
+        "a": "Her 100-scudi stipend came on condition that she lecture publicly only when commanded, “because of [her] Sex,” mostly at ceremonies like the carnival anatomy. From 1738 she taught private lessons at home, and her 1739 petition won a 160-lire raise and substantially reduced restrictions.",
+        "pages": "450–457"
+      },
+      {
+        "q": "How did Prospero Lambertini (Benedict XIV) shape Bassi's career?",
+        "a": "As archbishop (1731–1740) he urged her degree and took part in her exam; as pope (1740–1758) he showered the Institute with gifts, created the Benedettini (1745), and ruled in her favor when academicians tried to limit her—though as an “absent patron” working through intermediaries.",
+        "pages": "457–459, 463"
+      },
+      {
+        "q": "Who was Flaminio Scarselli, and why does Findlen emphasize him?",
+        "a": "Secretary to Bologna's ambassador in Rome, he was the main channel between Benedict XIV and Bologna. He quietly arranged Bassi's addition as the 25th Benedettina and the papal ruling on her vote, showing that patronage ran through brokers and etiquette.",
+        "pages": "460–463"
+      },
+      {
+        "q": "In what sense did Bassi become a patron herself?",
+        "a": "By mid-career she helped younger scholars and foreigners into Bologna's learned world: Beccaria called her “my esteemed patron,” Voltaire asked her to propose him to the Institute academy, and Spallanzani steered Bonnet and Volta toward her.",
+        "pages": "465"
+      },
+      {
+        "q": "How does Findlen compare Bassi with Galileo?",
+        "a": "Both cared about advancement and image, but Galileo sought legitimation at powerful courts, while Bassi moved “into, rather than out of,” institutions and tried to “regularize” her unique post. Galileo failed socially but left a lasting intellectual imprint; Bassi succeeded in life but receded into obscurity outside Bologna.",
+        "pages": "468"
+      },
+      {
+        "q": "How did the Institute treat women after Bassi's death?",
+        "a": "Her 25th Benedettini seat was retired until Maria Dalle Donne in 1800. Having seen how far Bassi could “insinuate herself,” members were reluctant to give another woman such latitude, though only at century's end did they imagine an ideal scientific society without women.",
+        "pages": "467"
+      }
+    ],
+    "bigPicture": [
+      "Patronage a century after Galileo: Findlen builds on Mario Biagioli's patronage scholarship (compare his “Galileo as court philosopher,” week 10) and compares Bassi directly with Galileo—courtly myth-making versus moving “into” institutions.",
+      "The triumph of the new science: Bassi's career tracks Italy's slow shift from Cartesianism to Newtonianism (compare Iliffe on Newton, week 13) and the institutionalization of experimental physics in universities and academies.",
+      "Gender and access: Italian academies and universities admitted a few women when the Royal Society and Paris Academy admitted none—yet the Senate restricted Bassi “because of [her] Sex,” and the Institute grew wary of women after her death.",
+      "Science and religion: a pope, Benedict XIV, was the chief patron of Bologna's experimental science, loosened the censures of Copernicus and Galileo, and promoted learned women—another challenge to a simple “conflict” story.",
+      "Historiography: Findlen writes social history from letters and civic records because Bassi's ideas barely survive, and warns that women's social roles in early modern science are easier to recover than their intellectual presence."
+    ],
+    "examAngles": [
+      "Likely IDs: Laura Bassi, Benedict XIV (Prospero Lambertini), the Istituto delle Scienze, the Benedettini, the carnival anatomy, Bassi as Minerva, Du Châtelet, Agnesi, Piscopia. Anchor answers with dates (1732 degree, 1745 Benedettini, 1776 chair) and Bologna.",
+      "Surprising “we can see” clauses: the Senate paid her yet restricted her teaching; she out-earned every Institute colleague by 1760; a pope was her key patron; she became a patron herself; her fame came from actions, not publications.",
+      "Essay on patronage and careers: pair Bassi with Galileo (Biagioli)—courts versus institutions, myth-making versus efforts to “regularize” a unique post, lifetime success versus lasting intellectual imprint.",
+      "Essay on who could do science: contrast Italian academies with the Royal Society and Paris Academy, but avoid anachronism—Bassi fought for recognition of her own work, not for women's rights in the abstract.",
+      "Essay on the end of the Scientific Revolution: use Bassi to show that Newtonian, experimental science “triumphed” slowly, through teaching, institutions, money, and patronage."
+    ]
+  },
+  "terms": [
+    {
+      "id": "laura-bassi",
+      "term": "Laura Bassi",
+      "aka": ["Laura Maria Caterina Bassi", "Laura Bassi Veratti", "the filosofessa", "la Dottoressa"],
+      "category": "person",
+      "when": "1711–1778",
+      "year": 1711,
+      "importance": 3,
+      "themes": ["gender-and-access", "patronage-and-institutions", "experiment-and-evidence", "historiography"],
+      "identification": "Laura Bassi (1711–1778) was a Bolognese natural philosopher who in 1732 became the second woman to earn a university degree and the first offered an official university teaching post in Europe; she taught Newtonian experimental physics in Bologna and won the Institute for Sciences' chair of experimental physics in 1776.",
+      "significance": [
+        {
+          "x": "how Bassi built her reputation while publishing only four works in her lifetime",
+          "y": "her standing rested on actions—public disputations, teaching, experiments, and letters—rather than on publications, unlike the more prolific Du Châtelet",
+          "z": "it shows that a scientific career in Enlightenment Italy could be built through institutions and patronage networks rather than through printed contributions",
+          "pages": "443"
+        },
+        {
+          "x": "the Senate's restrictions on her lectureship and her decades of petitions against them",
+          "y": "her degree was meant to make her a civic ornament, and she had to fight to turn a ceremonial post into a working career",
+          "z": "it reveals both the limits institutions placed on women and how a skilled client could ‘regularize’ an exceptional position",
+          "pages": "450–457, 468"
+        },
+        {
+          "x": "Findlen's conclusion that Bassi became ‘the patron of the “new” science in Bologna’",
+          "y": "a woman first displayed as an emblem ended her career dispensing patronage and helping institutionalize Newtonian experimental physics in Italy",
+          "z": "it shows that women could shape the triumph of the new science from inside its institutions, not merely as audiences or symbols",
+          "pages": "465, 469"
+        }
+      ],
+      "keyFacts": [
+        "Born 1711, daughter of a lawyer; tutored at home by the family physician Gaetano Tacconi",
+        "1732: elected to the Institute academy (20 March), public disputation of 49 theses (17 April), degree (12 May), university chair (29 October)",
+        "Learned Newton from Gabriele Manfredi in the mid-1730s; among the first in Italy to teach Newtonian natural philosophy",
+        "Married Giuseppe Veratti in 1738; eight children, five of whom survived to adulthood",
+        "Published only four works in her lifetime, e.g., *De aeris compressione* (1745)",
+        "By 1760 earned 1,200 lire a year, more than any other Institute professor",
+        "Won the Institute's chair of experimental physics in 1776 at age 65; died 1778"
+      ],
+      "keywords": [["1732"], ["bologna"], ["second woman", "degree", "laurea", "doctorate"], ["teaching position", "lectureship", "professor", "chair"], ["newton", "newtonian"], ["experimental physics", "experimental philosophy"], ["patron", "patronage", "lambertini", "benedict xiv"], ["minerva", "emblem", "symbol"]],
+      "related": ["benedict-xiv", "bologna-institute-of-sciences", "patronage", "giuseppe-veratti", "minerva-imagery", "newtonianism", "experimental-philosophy", "emilie-du-chatelet"],
+      "pitfalls": [
+        "She was not the first woman to earn a degree—Elena Cornaro Piscopia did in 1678 at Padua; Bassi was the second, but the first offered an official university teaching post.",
+        "Do not cast her as a feminist campaigner: Findlen says she fought for recognition of her own work, not for women's recognition in the abstract.",
+        "Her fame did not come from publications (unlike Du Châtelet's); she published only four works in her lifetime."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "441–469" }]
+    },
+    {
+      "id": "patronage",
+      "term": "Patronage",
+      "aka": ["patrons, brokers, and clients", "patronage system", "clientage"],
+      "category": "concept",
+      "when": "early modern Europe; here 1730s–1770s Bologna and Rome",
+      "year": 1732,
+      "importance": 3,
+      "themes": ["patronage-and-institutions", "authority-and-credibility", "gender-and-access"],
+      "identification": "Patronage was the early modern system of patrons, brokers, and clients through which scholars won positions, money, and credibility; Findlen shows Laura Bassi working it—through Archbishop Lambertini (Benedict XIV), the Bologna Senate, and the broker Flaminio Scarselli—just as male natural philosophers such as Galileo did.",
+      "significance": [
+        {
+          "x": "Findlen's point that early modern culture welcomed female patrons but accommodated women ‘who sought rather than dispensed patronage less easily’",
+          "y": "Bassi's novelty lay less in her learning than in being a female client who used the same patrons and institutions as men to build a career",
+          "z": "it shows gender shaped which patronage roles came easily to women—facilitator or patron—and why a career-seeking female client was so unusual",
+          "pages": "447"
+        },
+        {
+          "x": "the reciprocity between Bassi and her patrons, from command performances to raises and laboratory funds",
+          "y": "by ‘acceding to the demands placed upon her’ as a civic showpiece, Bassi built up credit she later converted into teaching rights and money",
+          "z": "it reveals patronage as a two-way exchange of honor and favors, in which even ceremonial duties became career capital",
+          "pages": "451, 457"
+        },
+        {
+          "x": "Bassi's mid-career role as patron to Beccaria, Voltaire, Spallanzani, and their protégés",
+          "y": "the woman first displayed as an emblem came to dispense patronage, and her sex made it easier for male clients to see her as an arbiter",
+          "z": "it shows patronage networks could convert a symbolic position into real authority within the scientific community",
+          "pages": "465"
+        }
+      ],
+      "keyFacts": [
+        "Scientific culture was “a dense network of patrons, brokers, and clients”",
+        "Women were seen primarily as facilitators, like Castiglione's ideal female courtiers",
+        "Bassi's patrons included Archbishop Lambertini (Benedict XIV), Senator Filippo Aldrovandi, and Francesco Maria Zanotti; her chief broker was Flaminio Scarselli",
+        "1733 letter to Giambattista Morgagni used “the language of patronage,” begging for his “grace and patronage”",
+        "Scarselli advised dedicating printed dissertations to the pope after first sounding out “the spirit of His Holiness,” as Galileo had done",
+        "Beccaria called Bassi “always my esteemed patron”; Spallanzani repaid “the honor of her Patronage” by sending her scholars"
+      ],
+      "keywords": [["patron", "patrons"], ["broker", "brokers", "intermediary", "intermediaries"], ["client", "clients"], ["lambertini", "benedict xiv", "pope"], ["scarselli"], ["galileo"], ["reciprocity", "favors", "honor", "obligation"]],
+      "related": ["benedict-xiv", "flaminio-scarselli", "laura-bassi", "galileo", "benedettini", "lazzaro-spallanzani", "science-as-a-career"],
+      "pitfalls": [
+        "Patronage was not just one rich protector: Findlen stresses brokers like Scarselli and an etiquette of letters, dedications, and favors.",
+        "Patronage was not a sign of corruption or weakness here—male natural philosophers depended on it just as much."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "446–447, 457–466" }]
+    },
+    {
+      "id": "benedict-xiv",
+      "term": "Benedict XIV (Prospero Lambertini)",
+      "aka": ["Prospero Lambertini", "Cardinal Lambertini", "Pope Benedict XIV", "Archbishop of Bologna"],
+      "category": "person",
+      "when": "1678–1758; archbishop of Bologna 1731–1740; pope 1740–1758",
+      "year": 1678,
+      "importance": 3,
+      "themes": ["patronage-and-institutions", "science-and-religion"],
+      "identification": "Prospero Lambertini (1678–1758), archbishop of Bologna (1731–1740) and then Pope Benedict XIV (1740–1758), was Bassi's principal patron: he urged her degree, took part in her examination, lavished patronage on Bologna's Institute for Sciences, created the Benedettini (1745), and defended Bassi's place in it.",
+      "significance": [
+        {
+          "x": "the pope's role as chief patron of Bologna's experimental science and its most famous woman philosopher",
+          "y": "the head of the Catholic Church funded experimental physics, loosened censures of Copernicus and Galileo, and treated learned women as proof of Italy's scientific renewal",
+          "z": "it complicates a simple conflict story of science and religion: in Enlightenment Italy the Church could be the new science's most powerful sponsor",
+          "pages": "458–460"
+        },
+        {
+          "x": "Lambertini's role as an ‘absent patron’ who appeared at the Institute formally only twice",
+          "y": "his influence flowed almost entirely through intermediaries like Flaminio Scarselli, so Bassi had to learn to reach him indirectly",
+          "z": "it shows patronage as a system of brokers and etiquette rather than a single protector, which is why Bassi's skill at working channels mattered",
+          "pages": "459–461"
+        },
+        {
+          "x": "Findlen's counterfactual that without Lambertini Bassi would have been merely ‘a woman of note’",
+          "y": "Bassi's international fame depended less on her own discoveries than on a powerful patron's decision to showcase her",
+          "z": "it supports Findlen's thesis that early modern scientific careers, for women as for men, were made through patronage",
+          "pages": "457–458"
+        }
+      ],
+      "keyFacts": [
+        "Degree in theology from La Sapienza; custodian of the Vatican Library 1712–1726",
+        "In 1726 arbitrated the dispute between Luigi Ferdinando Marsili and the Bologna Senate over reforming the Studium, siding with Marsili's “modern” program",
+        "Despite a reputed “abhorrence of women,” ordered the College of Doctors of Philosophy to grant Bassi a degree and joined her exam “as a doctor in philosophy”",
+        "Never a member of the Institute academy, yet its most important benefactor after Marsili; bequeathed it his enormous library",
+        "Motu proprio of 22 June 1745 created the Benedettini; later ruled in Bassi's favor on her voting rights",
+        "Encouraged Maria Gaetana Agnesi, who received an honorary chair in mathematics in 1750",
+        "As pope reorganized La Sapienza, adding a chair of experimental physics"
+      ],
+      "keywords": [["lambertini"], ["pope", "papacy", "1740"], ["archbishop", "1731"], ["benedettini", "motu proprio", "1745"], ["institute", "istituto"], ["absent patron"], ["copernicus", "galileo"], ["agnesi"]],
+      "related": ["laura-bassi", "bologna-institute-of-sciences", "benedettini", "flaminio-scarselli", "patronage", "maria-gaetana-agnesi", "galileo", "copernicus"],
+      "pitfalls": [
+        "He was never a member of the Institute academy, and as pope he dealt with Bologna mainly through intermediaries.",
+        "He did not found the Institute (Marsili did, in 1714); he was its greatest later benefactor."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "448–449, 457–463" }]
+    },
+    {
+      "id": "bologna-institute-of-sciences",
+      "term": "Institute for Sciences of Bologna (Istituto delle Scienze)",
+      "aka": ["Istituto delle Scienze", "Institute for Sciences", "Academy of the Institute for Sciences", "Bologna Academy of Sciences", "the Institute"],
+      "category": "institution",
+      "when": "founded 1714",
+      "year": 1714,
+      "importance": 3,
+      "themes": ["patronage-and-institutions", "experiment-and-evidence", "gender-and-access"],
+      "identification": "The Istituto delle Scienze (Institute for Sciences), founded in Bologna by Luigi Ferdinando Marsili in 1714, was a teaching and research facility supplementing the university's traditional curriculum, especially in the experimental sciences; its academy admitted women—first Bassi (1732), later Du Châtelet and Agnesi.",
+      "significance": [
+        {
+          "x": "the Institute academy's admission of women while claiming to imitate the Royal Society and Paris Academy",
+          "y": "it copied all-male foreign societies yet kept the Italian academic tradition that made women's presence ‘a necessary part’ of academies",
+          "z": "it shows that women's access to science depended on local institutional cultures, and that Italy diverged from France and England",
+          "pages": "444"
+        },
+        {
+          "x": "the Institute's situation around 1730, after founder Marsili's death and the decline of Bologna's patriciate",
+          "y": "the struggling Institute needed Bassi's celebrity as much as she needed its legitimacy",
+          "z": "it shows a scientific institution using a learned woman as a public emblem to regain the attention of the Republic of Letters",
+          "pages": "447–449"
+        },
+        {
+          "x": "the Institute's treatment of women after Bassi's death in 1778",
+          "y": "having seen how far Bassi could ‘insinuate herself,’ members retired her Benedettini seat and hesitated to give another woman such latitude",
+          "z": "it shows the all-male ideal of science, institutionalized in France and England a century earlier, arriving late in Italy",
+          "pages": "467"
+        }
+      ],
+      "keyFacts": [
+        "Founded 1714 by Luigi Ferdinando Marsili, institutionalizing reforms of the Studium",
+        "1728: Algarotti replicated Newton's optical experiments before its members",
+        "Marsili's death in 1730 dimmed its “public splendor”",
+        "Bassi joined its academy 20 March 1732; Du Châtelet was admitted in 1746; Agnesi was recruited in 1749–1750",
+        "Its *Commentarii* published Bassi's papers",
+        "Benedict XIV's patronage virtually “refounded” it (Veratti, 1748); he created its elite Benedettini in 1745",
+        "Bassi held its chair of experimental physics 1776–1778; her marble monument was placed above the door of its Nautical Room"
+      ],
+      "keywords": [["istituto delle scienze", "institute for sciences", "institute of sciences"], ["marsili"], ["1714"], ["benedettini"], ["experimental"], ["royal society", "paris academy"], ["chatelet", "châtelet", "agnesi"], ["academy", "academician"]],
+      "related": ["laura-bassi", "benedettini", "benedict-xiv", "universities", "experimental-philosophy", "italian-academies", "royal-society"],
+      "pitfalls": [
+        "It was separate from the University of Bologna (the Studium) and supplemented it; Bassi held posts in both.",
+        "Its founder was Luigi Ferdinando Marsili (1714), not Benedict XIV."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "441, 444, 447–449, 459–467" }]
+    },
+    {
+      "id": "minerva-imagery",
+      "term": "Bassi as Minerva (the learned woman as civic emblem)",
+      "aka": ["Minerva", "most learned virgin", "virgo sapientissima", "Enlightenment Muse", "filosofessa"],
+      "category": "concept",
+      "when": "1732 onward",
+      "year": 1732,
+      "importance": 3,
+      "themes": ["gender-and-access", "authority-and-credibility", "science-and-religion"],
+      "identification": "The classicizing image through which Bologna turned Bassi into a civic emblem after her 1732 degree: the medal struck for her laurea showed her as Minerva, goddess of wisdom, and admirers hailed her as a chaste “most learned virgin” and Muse—an image that both elevated and constrained her.",
+      "significance": [
+        {
+          "x": "the ring placed on Bassi's ‘connubial finger’ and the praise of her as a ‘most learned virgin’ at her degree",
+          "y": "the ceremony cast her as virtually ‘married’ to the city and the Studium, echoing brides of Christ and chaste civic virgins",
+          "z": "it explains why her 1738 marriage drew murmurs and shows the symbolic constraints attached to female learning",
+          "pages": "454–455"
+        },
+        {
+          "x": "the Minerva imagery on Bassi's degree medal and in the allegories of the Studium and the Institute",
+          "y": "Bassi was presented as the light that let Bologna ‘see Minerva’ again—a symbol of civic renewal more than an individual scholar",
+          "z": "it shows how a learned woman could serve as an emblem for a declining university town, which is precisely why the city backed her",
+          "pages": "455"
+        },
+        {
+          "x": "Findlen's conclusion that Bassi ‘rightfully claimed the role of Minerva’",
+          "y": "Bassi turned the classicizing symbols imposed on her into resources for fashioning an identity as a female natural philosopher, much as Galileo crafted patronage myths",
+          "z": "it shows that image-making was part of building a scientific career, and that emblems could be manipulated by the people they described",
+          "pages": "468–469"
+        }
+      ],
+      "keyFacts": [
+        "The medal for her 1732 degree depicted Bassi as Minerva",
+        "Bazzani compared her crowning with silver laurels to Ovid's chaste Daphne",
+        "A ring placed on her “connubial finger” signified her virtual “marriage” to the city and the Studium",
+        "Beccari hailed her as “virgo sapientissima” (most learned virgin) during the defense",
+        "Precedent: Elena Cornaro Piscopia was celebrated as the “Venetian Minerva”; Voltaire described Du Châtelet similarly",
+        "Called the “new light of philosophy,” compared to Petrarch's Laura, the “quintessential Enlightenment Muse”",
+        "The role brought burdens, such as writing poems for royal and noble weddings in 1737",
+        "After her death a marble statue above the Institute's Nautical Room door returned her to “the realm of mythology”"
+      ],
+      "keywords": [["minerva"], ["virgin", "virginity", "chastity", "chaste"], ["muse"], ["emblem", "symbol", "civic"], ["laurel", "laurels", "crown"], ["ring", "marriage", "married"], ["medal"], ["daphne", "petrarch"]],
+      "related": ["laura-bassi", "bassi-laurea", "elena-cornaro-piscopia", "emilie-du-chatelet", "giuseppe-veratti", "galileo"],
+      "pitfalls": [
+        "The Minerva image was not just flattery: Findlen shows it confined Bassi to ceremony, poetry, and expectations of chastity, even as she later used it to her advantage."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "453–456, 465, 467–469" }]
+    },
+    {
+      "id": "science-as-a-career",
+      "term": "Science as a career",
+      "aka": ["scientific career", "career as an experimental philosopher"],
+      "category": "concept",
+      "when": "18th century",
+      "year": 1732,
+      "importance": 2,
+      "themes": ["patronage-and-institutions", "gender-and-access"],
+      "identification": "Findlen's framing idea: in eighteenth-century Italy a “career” as an experimental philosopher—salaried teaching, research, academy membership, promotion—was only beginning to emerge and was made through patrons and institutions; Bassi built one by striving to “regularize” a unique and initially ceremonial position.",
+      "significance": [
+        {
+          "x": "Findlen's remark that the idea of a ‘career’ as an experimental philosopher was ‘only gradually beginning to emerge’ in Bassi's day",
+          "y": "the vague boundaries of the scientific community actually gave Bassi room to extend her responsibilities",
+          "z": "it shows that professional science was still being invented in the eighteenth century, and that its loose definitions could open doors to outsiders",
+          "pages": "446"
+        },
+        {
+          "x": "Bassi's 1739 request for a raise, made ‘following the procedure used by other professors’",
+          "y": "Bassi used the routine tools of male academics—salary petitions, home teaching, annual dissertations—to turn an exceptional post into an ordinary career",
+          "z": "it shows that careers were built by mastering institutional procedures and patronage, which is why Findlen stresses Bassi's strategies rather than her discoveries",
+          "pages": "456–457, 468"
+        }
+      ],
+      "keyFacts": [
+        "Bassi was the only eighteenth-century woman whose circumstances let her engage fully in activities male colleagues took for granted",
+        "She worked as a salaried professor, lecturer, and experimenter, like male colleagues",
+        "Social connections “mediated the awarding of university positions and promotions”",
+        "Raises: 160 lire (1739) and 140 lire (1759); by 1760 her 1,200-lire salary topped the Institute (Beccari and Zanotti earned 800)",
+        "Began as “the first authorized female professor of any discipline at any university” and strove to “regularize” her situation"
+      ],
+      "keywords": [["career"], ["salary", "stipend", "lire", "raise"], ["professor", "lecturer"], ["regularize", "regularizing"], ["patron", "patronage"], ["institution", "institutions"], ["petition", "petitions"]],
+      "related": ["laura-bassi", "patronage", "universities", "bologna-institute-of-sciences", "bassi-teaching-restrictions", "galileo"],
+      "pitfalls": [
+        "Do not assume “scientist” was an established profession: Findlen stresses that the idea of a scientific career was only emerging."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "445–447, 456–457, 464, 468" }]
+    },
+    {
+      "id": "bassi-laurea",
+      "term": "Bassi's public disputation and laurea (1732)",
+      "aka": ["Bassi's doctorate", "degree ceremony of 1732", "laurea", "forty-nine theses"],
+      "category": "event",
+      "when": "17 April and 12 May 1732",
+      "year": 1732,
+      "importance": 2,
+      "themes": ["gender-and-access", "authority-and-credibility", "patronage-and-institutions"],
+      "identification": "On 17 April 1732 Laura Bassi publicly disputed 49 theses against five professors, and on 12 May she received her degree, both in Bologna's Palazzo Pubblico before the papal legate, Archbishop Lambertini, senators, nobles, and “all the Ladies of Bologna”—civic spectacles that made her a public figure.",
+      "significance": [
+        {
+          "x": "the setting and audience of Bassi's 1732 disputation and degree ceremony",
+          "y": "they were staged not in the university's Archiginnasio but in the Palazzo Pubblico, seat of civic and papal government, before the city's political and religious elite",
+          "z": "it shows her degree was a civic performance in ‘the most prosperous civic theater’ as much as an academic credential",
+          "pages": "449–450"
+        },
+        {
+          "x": "how Bassi's laurea departed from the usual forms of a degree",
+          "y": "she received it gratis and, instead of giving customary gifts, received them—a jeweled silver laurel crown replacing the male graduate's beret, a medal, and poems",
+          "z": "it shows Bologna crafting an emblem rather than simply admitting one more graduate",
+          "pages": "453–454"
+        }
+      ],
+      "keyFacts": [
+        "Early 1732: private disputations before F. M. Zanotti and Archbishop Lambertini",
+        "Elected to the Institute academy on 20 March 1732",
+        "Disputed against five professors, including Jacopo Bartolomeo Beccari and Gabriele Manfredi",
+        "Degree conferred 12 May 1732 in the Sala d'Ercole by the chancellor Alessandro Formagliari and the prior Matteo Bazzani",
+        "Escorted “for decorum's sake” by two noblewomen, Countess Maria Bergonzi Ranuzzi and Marchesa Elisabetta Ercolani Ratta",
+        "Received a silver, jewel-encrusted laurel crown (gift of Countess Ranuzzi), a ring, an ermine cape, and a medal",
+        "The Senate awarded her a university chair on 29 October 1732; first public lecture 18 December 1732"
+      ],
+      "keywords": [["1732"], ["49 theses", "forty-nine theses", "disputation", "dispute"], ["palazzo pubblico"], ["laurel", "laurels", "crown"], ["gratis"], ["civic theater", "spectacle", "ceremony"], ["lambertini"], ["bazzani"]],
+      "related": ["laura-bassi", "minerva-imagery", "benedict-xiv", "universities", "bassi-teaching-restrictions"],
+      "pitfalls": [
+        "The ceremonies were not held in the university building (the Archiginnasio) but in the Palazzo Pubblico, the seat of government."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "446–450, 453–454, 458" }]
+    },
+    {
+      "id": "bassi-teaching-restrictions",
+      "term": "The Senate's restrictions on Bassi's teaching (1732)",
+      "aka": ["“because of [her] Sex”", "Senate restrictions", "100-scudi stipend"],
+      "category": "event",
+      "when": "1732 (eased 1739)",
+      "year": 1732,
+      "importance": 2,
+      "themes": ["gender-and-access", "patronage-and-institutions"],
+      "identification": "When the Bologna Senate gave Bassi a lectureship in October 1732, it granted an annual 100-scudi stipend on condition that she not lecture in the public schools except when her superiors commanded, “because of [her] Sex”—confining her mostly to ceremonial occasions; she spent years getting these limits eased.",
+      "significance": [
+        {
+          "x": "the Senate's decision to pay Bassi a stipend while restricting her public lecturing",
+          "y": "Bologna wanted a celebrity whose appearances ‘marked the rhythm of the academic year,’ not a working teacher",
+          "z": "it reveals the gap between honoring a learned woman and accepting her as a professional, the central tension of Bassi's career",
+          "pages": "450–451"
+        },
+        {
+          "x": "Charles de Brosses's 1739 report that Bassi lectured publicly only on festival days but held conferences at home",
+          "y": "the limit rested on decency—a woman should not show ‘the hidden things of nature to all-comers daily’—and Bassi answered it by teaching privately",
+          "z": "it shows how gendered norms about public display shaped where science could be taught, and how private spaces offered a workaround",
+          "pages": "456"
+        },
+        {
+          "x": "the Senate's 1739 decision to raise Bassi's pay by 160 lire and substantially reduce her restrictions",
+          "y": "Findlen attributes the change less to the 1737 university reform than to Bassi's growing allies in the Senate, such as Aldrovandi",
+          "z": "it shows that change for Bassi came through patronage and persistence rather than through any new principle about women",
+          "pages": "456–457"
+        }
+      ],
+      "keyFacts": [
+        "The Senate deliberated from 25 August to 29 October 1732; stipend of 100 scudi a year",
+        "The dates of her lectures were set jointly by the papal legate and the gonfaloniere",
+        "1733: the university's governing board recommended one lecture “every Trimester”",
+        "A 1778 eulogy: the Senate wished to enroll her among the professors of philosophy “without the burden of exercising this commitment”",
+        "1738: she began private lessons at home; her 1739 petition cited disputes before “Cardinals, Princes” and foreign visitors",
+        "December 1739: a 160-lire raise, and the restrictions “substantially reduced”"
+      ],
+      "keywords": [["senate"], ["her sex", "sex", "gender"], ["ceremonial", "ceremonies", "occasions"], ["scudi", "stipend"], ["1739", "160 lire", "raise"], ["home", "private lessons"], ["superiors", "commanded"]],
+      "related": ["laura-bassi", "universities", "carnival-anatomy", "bassi-home-laboratory", "science-as-a-career"],
+      "pitfalls": [
+        "The Senate did not refuse her a post—it paid her—but it restricted her public teaching; she was free to teach privately."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "450–451, 453, 456–457" }]
+    },
+    {
+      "id": "carnival-anatomy",
+      "term": "Carnival anatomy (Bologna's public dissection)",
+      "aka": ["public anatomy", "carnival dissection", "anatomy theater of the Archiginnasio"],
+      "category": "event",
+      "when": "annually; Bassi took part 1734–1778",
+      "year": 1734,
+      "importance": 2,
+      "themes": ["gender-and-access", "authority-and-credibility"],
+      "identification": "Bologna's annual public anatomy, a ten- to fifteen-day dissection held before Lent in the Archiginnasio's anatomy theater and open to anyone with a ticket; from 1734 to 1778 Bassi appeared every year as a disputant, and her presence was considered essential to the event's success.",
+      "significance": [
+        {
+          "x": "Bassi's yearly debates before masked carnival crowds at the public dissection",
+          "y": "for the crowds, only the carnival's ‘world turned upside down’ let a woman ‘shake off the weight of custom and become learned’—her knowledge a kind of mask",
+          "z": "it shows that Bassi's public role was framed as festive spectacle, which made her visible while keeping her learning exceptional rather than normal",
+          "pages": "452–453"
+        },
+        {
+          "x": "the parallel Findlen draws between the carnival anatomy's revival and Bassi's own career",
+          "y": "both were promoted while the university's reputation was at its nadir, as an ‘honor to the Studium’ and an ‘attraction to foreign scholars’",
+          "z": "it shows that the Senate valued Bassi chiefly as a public-relations asset for a declining university",
+          "pages": "452"
+        }
+      ],
+      "keyFacts": [
+        "Held annually before Lent, lasting ten to fifteen days, in the anatomy theater on the second floor of the Archiginnasio",
+        "The one dissection each year open to anyone able to buy tickets; riotous, masked carnival crowds attended",
+        "Bassi's first appearance: 23 February 1734, debating Domenico Gusmano Galeazzi on sight (*De visu*) before the new legate Giovanni Battista Spinola",
+        "Other professors rotated in and out, but Bassi appeared every year from 1734 until 1778",
+        "The one time the public could see both a dissection and “Europe's only female professor”",
+        "Organizers linked the “virtue” of Bassi's presence to the “honor” of carnival"
+      ],
+      "keywords": [["carnival"], ["anatomy", "dissection"], ["archiginnasio"], ["1734"], ["mask", "masks", "maskers", "masked"], ["upside down"], ["honor", "foreigners", "foreign scholars"]],
+      "related": ["laura-bassi", "bassi-teaching-restrictions", "universities", "minerva-imagery"],
+      "pitfalls": [
+        "Bassi did not perform the dissection; she appeared as a learned disputant, debating lecturers such as Galeazzi on sight in 1734."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "451–453" }]
+    },
+    {
+      "id": "bassi-home-laboratory",
+      "term": "Bassi's home school and laboratory",
+      "aka": ["private lessons", "domestic laboratory", "philosophical conferences at her house", "home school of experimental physics"],
+      "category": "place",
+      "when": "from 1738 (experimental physics from 1749)",
+      "year": 1738,
+      "importance": 2,
+      "themes": ["experiment-and-evidence", "gender-and-access"],
+      "identification": "Restricted in her public lecturing, Bassi began private lessons at home in 1738—soon a lively scientific salon for nobles, scholars, and foreign visitors—and from 1749 taught experimental physics there, running a costly domestic laboratory with her husband Giuseppe Veratti that made Bologna a center for research on electricity.",
+      "significance": [
+        {
+          "x": "Bassi's private lessons at home, begun in 1738 ‘in the tradition of many university professors’",
+          "y": "the household, seemingly a space of confinement, became her base for real teaching, drawing nobles, scholars, and visitors such as Joseph II",
+          "z": "it shows how the porous line between home and institution let Bassi practice science through a normal professorial custom rather than a purely female workaround",
+          "pages": "456–457"
+        },
+        {
+          "x": "the costly equipment for the electrical experiments Bassi and Veratti performed at home",
+          "y": "patrons helped fund the domestic laboratory, but by 1755 Scarselli warned that the pope would not pay for machines in ‘private Houses’",
+          "z": "it shows experimental science required expensive instruments, making laboratories—and careers—dependent on patrons and institutions",
+          "pages": "457, 464"
+        }
+      ],
+      "keyFacts": [
+        "1738: frustrated by the restrictions, Bassi began private lessons at home",
+        "De Brosses (1739): she lectured publicly only on festival days, but “philosophical conferences are held at her house”",
+        "Lessons first meant for university students were soon attended by “nobles as well as scholars”",
+        "1749: began private lessons in experimental physics at home and closer work with Veratti on electricity",
+        "Visitors included Abbé Nollet (unimpressed by Veratti's medical electricity) and Giambattista Beccaria",
+        "After Bassi's death, Veratti kept teaching experimental physics “to studious youth” at home (Spallanzani, 1782)"
+      ],
+      "keywords": [["home", "house", "private lessons"], ["1738"], ["laboratory", "lab"], ["electricity", "electrical"], ["veratti"], ["experimental physics"], ["salon"], ["equipment", "instruments", "machines"]],
+      "related": ["laura-bassi", "giuseppe-veratti", "bassi-teaching-restrictions", "experimental-philosophy", "patronage"],
+      "pitfalls": [
+        "Home teaching was not a uniquely female workaround—Findlen notes that many university professors gave private lessons at home."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "442, 456–457, 464–465" }]
+    },
+    {
+      "id": "giuseppe-veratti",
+      "term": "Giuseppe Veratti",
+      "aka": ["Giovanni Giuseppe Veratti"],
+      "category": "person",
+      "when": "fl. 1738–1782",
+      "year": 1738,
+      "importance": 2,
+      "themes": ["gender-and-access", "experiment-and-evidence"],
+      "identification": "Giovanni Giuseppe Veratti, Bassi's husband from February 1738, was a Bologna experimenter known for electrical therapy; he wrote *Physico-Medical Observations on Electricity* (1748), worked with Bassi in their home laboratory, served as her assistant, and succeeded to her Institute chair of experimental physics in 1778.",
+      "significance": [
+        {
+          "x": "the murmurs that greeted Bassi's 1738 marriage to Veratti",
+          "y": "marriage threatened her image as a ‘most learned virgin’ wedded to the city—one pamphleteer asked whether she would ‘blemish your glory’",
+          "z": "it shows how learning was tied to chastity, yet the marriage became an asset, giving Bassi a collaborator as she tested the limits of her authority",
+          "pages": "455–456"
+        },
+        {
+          "x": "the Bassi–Veratti partnership at the Institute",
+          "y": "Veratti served as Bassi's assistant when she won the experimental physics chair in 1776, succeeded her in 1778, and was followed by their son Paolo",
+          "z": "it shows how Bassi turned a marriage feared as a threat to her glory into a scientific partnership that kept the chair in the family",
+          "pages": "466–467"
+        }
+      ],
+      "keyFacts": [
+        "Married Bassi in February 1738; the couple had eight children, five of whom survived",
+        "From the 1760s, with Bassi, made Bologna a center of experimental research on electricity",
+        "*Physico-Medical Observations on Electricity* (1748) praised Benedict XIV for virtually refounding the Institute",
+        "Abbé Nollet was “singularly unimpressed” by his theories about the medical uses of electricity",
+        "Assistant to Paolo Balbi, then to Bassi as Institute professor of experimental physics; succeeded her in 1778",
+        "Vice-president of the Institute academy six times and president twice—offices Bassi never held",
+        "Their son Paolo held the chair until 1796"
+      ],
+      "keywords": [["veratti"], ["husband", "married", "marriage"], ["1738"], ["electricity", "electrical"], ["assistant"], ["1778", "succeeded"], ["president"]],
+      "related": ["laura-bassi", "bassi-home-laboratory", "experimental-philosophy", "minerva-imagery", "bologna-institute-of-sciences"],
+      "pitfalls": [
+        "Nothing in Findlen suggests Veratti claimed Bassi's work; rather, she helped publish his electricity treatise."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "442–443, 455–456, 459, 461, 463–467" }]
+    },
+    {
+      "id": "benedettini",
+      "term": "Benedettini (Benedictines of the Institute)",
+      "aka": ["Benedictines", "Benedettina", "Pensioners", "motu proprio of 1745"],
+      "category": "group",
+      "when": "1745",
+      "year": 1745,
+      "importance": 2,
+      "themes": ["patronage-and-institutions", "gender-and-access"],
+      "identification": "An elite core of 24 salaried academicians created at Bologna's Institute for Sciences by Benedict XIV's motu proprio of 22 June 1745; each received a 50-lire stipend for presenting one dissertation a year on new work. Through Scarselli's brokering, Bassi was added as a supernumerary 25th member.",
+      "significance": [
+        {
+          "x": "how Bassi joined the Benedettini after being left off Lambertini's handpicked list of twenty-four",
+          "y": "she secretly asked Scarselli to arrange it, so the proposal came from him—she could not seek the honor ‘without a trace of presumption’",
+          "z": "it shows patronage requiring brokers and careful etiquette, especially for a woman whose ambition had to appear modest",
+          "pages": "462–463"
+        },
+        {
+          "x": "the November 1745 attempt by some Benedettini to deny Bassi a vote",
+          "y": "even after her admission, colleagues tried to keep her ‘segregated’ from elections, and only a papal ruling secured her full voting rights",
+          "z": "it shows that formal inclusion did not guarantee equal participation, and that Bassi's place depended on a patron who outranked her colleagues",
+          "pages": "463"
+        },
+        {
+          "x": "Lambertini's reasons for creating the Benedettini",
+          "y": "he borrowed the Paris Academy's practice of paying members, offering stipends to revive flagging attendance and research",
+          "z": "it shows patronage being turned into institutional incentives for original experimental work, the setting in which Bassi presented a dissertation every year",
+          "pages": "451, 461"
+        }
+      ],
+      "keyFacts": [
+        "Motu proprio issued 22 June 1745 and presented on 25 August 1745",
+        "24 members, each paid a 50-lire stipend to present one dissertation a year describing new work",
+        "Modeled in part on the Paris Academy of Sciences, which paid select members to do research",
+        "Normally 14 were appointed by the Senate and 10 chosen by the Benedettini, but Lambertini handpicked all 24 at the start",
+        "Bassi (21 April 1745) asked not to be placed “per straordinaria, that is, as an extra”",
+        "Alone among them, Bassi could choose when to lecture; the others drew lots",
+        "She presented one dissertation yearly from 1746 to 1777; after her death the 25th seat was retired until Maria Dalle Donne (1800)"
+      ],
+      "keywords": [["benedettini", "benedictines", "benedettina"], ["1745"], ["motu proprio"], ["twenty-fifth", "25th", "supernumerary"], ["scarselli"], ["vote", "voting"], ["dissertation"], ["stipend", "50 lire", "paris academy"]],
+      "related": ["benedict-xiv", "flaminio-scarselli", "bologna-institute-of-sciences", "laura-bassi", "patronage"],
+      "pitfalls": [
+        "Not monks: the Benedettini were salaried Institute academicians named after Benedict XIV.",
+        "Bassi was not on the original list; she was added as a 25th, supernumerary member."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "451, 461–463, 466–467" }]
+    },
+    {
+      "id": "flaminio-scarselli",
+      "term": "Flaminio Scarselli",
+      "aka": ["Scarselli"],
+      "category": "person",
+      "when": "fl. 1722–1776 (d. 1776)",
+      "year": 1722,
+      "importance": 2,
+      "themes": ["patronage-and-institutions"],
+      "identification": "Flaminio Scarselli (d. 1776), a member of Bologna's Institute since 1722 and secretary to the Bolognese ambassador at the papal court, was the chief intermediary between Benedict XIV and Bologna; he brokered Bassi's addition to the Benedettini (1745), her voting rights, and other favors.",
+      "significance": [
+        {
+          "x": "Scarselli's role as go-between for Bassi and Benedict XIV",
+          "y": "Bassi's principal patron was reachable only indirectly—very little in Bologna's academic and political world reached the pope except through Scarselli",
+          "z": "it shows that patronage depended on brokers, so a client's skill lay in cultivating intermediaries as much as patrons",
+          "pages": "460–461"
+        },
+        {
+          "x": "the friendship between Bassi and Scarselli, who exchanged poetry, gossip, advice about relatives, and remedies for his wife",
+          "y": "patronage was woven into everyday sociability, with Bassi repaying favors with local news the distant secretary lacked",
+          "z": "it shows patronage as reciprocal friendship and exchange rather than a one-way hierarchy of favors",
+          "pages": "461"
+        }
+      ],
+      "keyFacts": [
+        "Member of the Institute since 1722; secretary to the Bolognese ambassador at the papal court",
+        "Returned to Bologna in 1760 and served as secretary to the Senate until his death in 1776",
+        "Cousin of Jacopo Bartolomeo Beccari, who became Institute president in 1749",
+        "1745: arranged Bassi's addition as the 25th Benedettina, presenting the proposal as his own",
+        "Urged Bassi and Veratti to dedicate printed dissertations to the pope, after “exploring first the spirit of His Holiness”",
+        "1755: guarded about asking the pope to pay for equipment in “private Houses”"
+      ],
+      "keywords": [["scarselli"], ["broker", "intermediary", "go-between"], ["rome", "papal court", "ambassador"], ["benedettini", "1745"], ["benedict xiv", "lambertini", "pope"], ["secretary"]],
+      "related": ["benedict-xiv", "benedettini", "patronage", "laura-bassi", "bologna-institute-of-sciences"],
+      "pitfalls": [
+        "Scarselli's power came from his proximity to the pope: Findlen treats him as a broker who channeled favors, not their ultimate source."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "460–466" }]
+    },
+    {
+      "id": "newtonianism",
+      "term": "Newtonianism in Italy",
+      "aka": ["Newtonian natural philosophy", "Newtonian physics", "transition from Cartesianism to Newtonianism"],
+      "category": "concept",
+      "when": "late 1720s–1770s",
+      "year": 1728,
+      "importance": 2,
+      "themes": ["continuity-vs-revolution", "transmission-and-translation", "experiment-and-evidence"],
+      "identification": "The spread of Isaac Newton's natural philosophy—first the *Opticks*, then the *Principia*—into Italian academic culture from the late 1720s; Bassi, taught Newton by Gabriele Manfredi in the mid-1730s, was among the first in Italy to teach it and made its dissemination a lifelong goal.",
+      "significance": [
+        {
+          "x": "the order in which Bassi taught Newton, starting with the ‘less controversial’ *Opticks* in the late 1730s",
+          "y": "Newton entered Italian academic life cautiously—through optics and experiments first, with the *Principia* explored only gradually",
+          "z": "it shows that the ‘triumph’ of Newtonian science was a slow, negotiated institutional process, not an instant conquest",
+          "pages": "442"
+        },
+        {
+          "x": "Findlen's claim that Bassi became a symbol of Italy's shift from Cartesianism to Newtonianism",
+          "y": "Bassi, trained mainly in Aristotelian and Cartesian philosophy before her degree, embodied the change, and her presence ‘smoothed the way’ for controversial new philosophies",
+          "z": "it shows that a public figure's credibility could help legitimize new science, linking social history to intellectual change",
+          "pages": "442, 469"
+        },
+        {
+          "x": "Algarotti's *Newtonianism for Ladies* and the poems written about Bassi",
+          "y": "Newtonian ideas reached Italian audiences partly through polite literature and poetry celebrating a learned woman",
+          "z": "it shows that the diffusion of Newtonian science depended on literary and social channels, not only on technical treatises",
+          "pages": "448, 456"
+        }
+      ],
+      "keyFacts": [
+        "1728: Algarotti replicated Newton's optical experiments before the Institute",
+        "Bassi studied Newton from the mid-1730s with the mathematician Gabriele Manfredi",
+        "Late 1730s: Bassi lectured on the *Opticks*; her 1739 petition mentions a “Course in the Experiments of Newton regarding light and color”",
+        "Dissertations on gravity (1749) and refrangibility (1763); a 1757 hydraulics paper worked out theorems posed by Newton",
+        "1774: still lecturing on Stephen Hales, author of *Vegetable Staticks* (1727), known for applying Newtonian ideas",
+        "Voltaire (1744): he would rather join Bologna's academy than England's, “even though it has produced a Newton”"
+      ],
+      "keywords": [["newton", "newtonian", "newtonianism"], ["opticks", "optics", "light and color"], ["principia"], ["cartesian", "descartes", "cartesianism"], ["manfredi"], ["algarotti"], ["symbol", "shift", "transition"]],
+      "related": ["newton", "opticks", "principia", "descartes", "laura-bassi", "francesco-algarotti", "emilie-du-chatelet", "experimental-philosophy"],
+      "pitfalls": [
+        "Bassi was not trained as a Newtonian: before her degree she studied mainly Aristotelian and Cartesian philosophy, turning to Newton only in the mid-1730s."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "441–443, 447–448, 457, 469" }]
+    },
+    {
+      "id": "experimental-philosophy",
+      "term": "Experimental philosophy (experimental physics)",
+      "aka": ["experimental physics", "fisica sperimentale", "corso di fisica sperimentale"],
+      "category": "method",
+      "when": "1714–1776 in Bologna",
+      "year": 1714,
+      "importance": 2,
+      "themes": ["experiment-and-evidence", "patronage-and-institutions"],
+      "identification": "The study of nature through experiments and instruments, which Bologna's Institute (1714) and the university's 1737 reform brought into the curriculum; Bassi taught it at home from 1749, investigated electricity with Veratti, and in 1776 won the Institute's chair of experimental physics.",
+      "significance": [
+        {
+          "x": "Bassi's 1755 complaint that ‘everywhere else but here’ experimental physics was taught in full annual courses",
+          "y": "Bologna, which claimed primacy in bringing experimental physics to Italy, still struggled to fund and regularize it decades later",
+          "z": "it shows the institutionalization of the new science was slow and dependent on money and patronage, not an automatic result of the Scientific Revolution",
+          "pages": "464"
+        },
+        {
+          "x": "a 1784 observer's praise of Italy as ‘now, perhaps more than Britain, the home of true physics’",
+          "y": "Findlen credits the negotiations of Bassi, Lambertini, and Scarselli with institutionalizing experimental physics in Italy",
+          "z": "it shows that the triumph of experimental science depended on social and patronage work as much as on discoveries",
+          "pages": "466"
+        },
+        {
+          "x": "the 1776 debate over filling the Institute's vacant chair of experimental physics",
+          "y": "academicians weighed Veratti, Lorenzo Bonacorsi, and Bassi, who they said had ‘no right’ to a professorship yet merited ‘benign attention’",
+          "z": "it shows that even at the peak of her career, Bassi's advancement rested on celebrity and allies rather than recognized entitlement",
+          "pages": "466–467"
+        }
+      ],
+      "keyFacts": [
+        "1714: the Institute was designed to supplement the curriculum “particularly in the experimental sciences”",
+        "1737 university reform opened the way for experimental sciences; Beccari took the first university chair in chemistry",
+        "1749: Bassi began private lessons in experimental physics at home",
+        "1772: death of Paolo Balbi, Institute professor of experimental physics since 1770",
+        "1776: Bassi won the chair at 65 with Veratti as assistant; he succeeded her (1778), then their son Paolo (to 1796)",
+        "As pope, Lambertini introduced a chair of experimental physics at La Sapienza in Rome"
+      ],
+      "keywords": [["experimental physics", "experimental philosophy"], ["experiment", "experiments"], ["1776"], ["chair"], ["electricity", "electrical"], ["instruments", "equipment", "machines"], ["institutionalization", "institutionalize", "curriculum"]],
+      "related": ["laura-bassi", "bologna-institute-of-sciences", "giuseppe-veratti", "bassi-home-laboratory", "newtonianism", "universities"],
+      "pitfalls": [
+        "Bassi's 1776 chair was at the Institute, not the university, where she had held a lectureship since 1732."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "441, 447, 457–458, 464–469" }]
+    },
+    {
+      "id": "universities",
+      "term": "Universities (the University of Bologna)",
+      "aka": ["University of Bologna", "Studium", "Archiginnasio", "Alma mater studiorum"],
+      "category": "institution",
+      "when": "18th century (University of Bologna)",
+      "year": 1732,
+      "importance": 2,
+      "themes": ["patronage-and-institutions", "gender-and-access"],
+      "identification": "Universities—here the University of Bologna (the Studium, housed in the Archiginnasio)—excluded women almost everywhere until the late nineteenth century; Bologna, whose Senate controlled appointments, made Bassi a graduate (1732) and salaried lecturer as part of efforts to revive its declining reputation.",
+      "significance": [
+        {
+          "x": "Bologna's claim to a medieval tradition of women lecturing from its public chairs",
+          "y": "the city presented Bassi as reviving that tradition, even though no woman anywhere had held an official university teaching post before 1732",
+          "z": "it shows how appeals to tradition could legitimate an innovation, linking Bassi to older images of learned women",
+          "pages": "445, 450"
+        },
+        {
+          "x": "the University of Bologna's decline in the late seventeenth century",
+          "y": "Bassi's appointment worked as publicity: within a decade more foreigners came, and the Studium's ‘visibility, if not exactly the reputation,’ rose",
+          "z": "it shows universities using celebrity to compete in the Republic of Letters, which shaped who could hold an academic post",
+          "pages": "447, 457"
+        }
+      ],
+      "keyFacts": [
+        "No woman in Europe had been offered a degree before 1678 or an official university teaching post before 1732",
+        "At Utrecht, Anna Maria van Schurman heard lectures behind a curtain",
+        "Padua admitted no more women after Elena Cornaro Piscopia's 1678 degree",
+        "Bologna's Senate governed all university appointments",
+        "The 1737 reform introduced experimental sciences; Beccari received the first chair in chemistry",
+        "By the 1750s two women held Bologna degrees (Bassi, Cristina Roccati) and three had teaching offers (Bassi, Agnesi, Anna Morandi Manzolini)"
+      ],
+      "keywords": [["bologna"], ["studium", "archiginnasio"], ["senate"], ["degree", "laurea"], ["1732"], ["excluded", "exclusion"], ["padua", "piscopia"], ["decline", "reputation"]],
+      "related": ["laura-bassi", "bologna-institute-of-sciences", "elena-cornaro-piscopia", "bassi-teaching-restrictions", "carnival-anatomy"],
+      "pitfalls": [
+        "Bologna's earlier women were only a handful of medieval attendees or lecturers; Bassi's permanent salaried post was unprecedented."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "445–447, 449–450, 457" }]
+    },
+    {
+      "id": "italian-academies",
+      "term": "Italian academies and learned women",
+      "aka": ["Accademia de' Ricovrati", "academies vs. salons", "Renaissance model of the academy"],
+      "category": "institution",
+      "when": "17th–18th centuries",
+      "year": 1723,
+      "importance": 2,
+      "themes": ["gender-and-access", "patronage-and-institutions"],
+      "identification": "Findlen contrasts Italian learned academies—which, following a Renaissance model, linked university, salon, and urban patriciate and admitted women (Padua's Accademia de' Ricovrati debated women's study of the sciences in 1723)—with France, where women were barred from the Paris Academy and active mainly in salons.",
+      "significance": [
+        {
+          "x": "the different institutional homes of learned women in Italy and France",
+          "y": "Italian academies linked university, salon, and patriciate and welcomed women, while French women participated mainly through salons and were barred from the Paris Academy",
+          "z": "it shows that access to science depended on institutional structures, helping explain why Europe's first woman professor appeared in Bologna",
+          "pages": "444–445"
+        },
+        {
+          "x": "the Bologna academy's admission of Du Châtelet (1746), lamented by a French philosophe",
+          "y": "Italian academies capitalized on French exclusion, recruiting celebrated foreign women to boost their own prestige",
+          "z": "it shows women's membership working as a competitive asset among learned institutions rather than a neutral act of inclusion",
+          "pages": "444–445, 459–460"
+        }
+      ],
+      "keyFacts": [
+        "1723: Padua's Accademia de' Ricovrati debated whether women “should be allowed to study Sciences and the Fine Arts”; its president Antonio Vallisneri encouraged women",
+        "The Royal Society, the Paris Academy of Sciences, and the Accademia del Cimento included no women",
+        "Poulain de la Barre (1673): men “founded Academies to which women were not invited”",
+        "Italian academies linked the university, the salon, and the leisure of the urban patriciate",
+        "Émilie du Châtelet was admitted to the Bologna Institute academy in 1746",
+        "Only at the end of the eighteenth century did Bologna's academicians imagine a scientific society without women, as France and England had a century earlier"
+      ],
+      "keywords": [["academy", "academies", "accademia"], ["ricovrati"], ["salon", "salons"], ["paris academy", "france", "french"], ["royal society"], ["1723"], ["vallisneri"]],
+      "related": ["bologna-institute-of-sciences", "emilie-du-chatelet", "royal-society", "laura-bassi", "universities"],
+      "pitfalls": [
+        "Do not assume women were excluded from every scientific institution: Findlen argues Italian academies, unlike French and English ones, included women."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "443–445, 459–460, 467" }]
+    },
+    {
+      "id": "elena-cornaro-piscopia",
+      "term": "Elena Cornaro Piscopia",
+      "aka": ["Elena Lucrezia Cornaro Piscopia", "Venetian Minerva"],
+      "category": "person",
+      "when": "1646–1684",
+      "year": 1646,
+      "importance": 2,
+      "themes": ["gender-and-access"],
+      "identification": "Elena Cornaro Piscopia (1646–1684), a Venetian noblewoman, became the first woman to receive a university degree when she earned a degree in philosophy at Padua in 1678 before over twenty thousand spectators; Padua then agreed to admit no more women.",
+      "significance": [
+        {
+          "x": "the University of Padua's reaction to Piscopia's 1678 degree",
+          "y": "her triumph led Padua's rectors to admit no more women, making her the first and, ‘for the time being, the last’ female graduate there",
+          "z": "it shows that a spectacular exception could reinforce exclusion, which makes Bologna's permanent post for Bassi all the more striking",
+          "pages": "445"
+        },
+        {
+          "x": "the celebration of Piscopia as the ‘Venetian Minerva’",
+          "y": "Bologna's presentation of Bassi drew on a ready-made script for honoring learned women through classical goddesses and virginity",
+          "z": "it shows continuity between seventeenth-century and Enlightenment images of learned women, which Bassi inherited and later manipulated",
+          "pages": "455"
+        }
+      ],
+      "keyFacts": [
+        "Venetian noblewoman; degree in philosophy at Padua in 1678",
+        "Over 20,000 spectators crowded into Padua to watch",
+        "Afterward the rectors of the University of Padua agreed to admit no more women",
+        "Died 1684, celebrated as Padua's first and, for the time being, last female graduate",
+        "Hailed as the “Venetian Minerva”; a Roman academy's memorial portrait asked whether viewers believed it showed Minerva"
+      ],
+      "keywords": [["piscopia", "cornaro"], ["1678"], ["padua"], ["first woman", "first female"], ["philosophy"], ["minerva"]],
+      "related": ["laura-bassi", "universities", "minerva-imagery"],
+      "pitfalls": [
+        "Piscopia, not Bassi, was the first woman to earn a university degree; Bassi was the first offered an official university teaching post."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "445, 455" }]
+    },
+    {
+      "id": "emilie-du-chatelet",
+      "term": "Émilie du Châtelet",
+      "aka": ["Emilie du Chatelet", "Madame du Châtelet"],
+      "category": "person",
+      "when": "1706–1749",
+      "year": 1706,
+      "importance": 2,
+      "themes": ["gender-and-access", "transmission-and-translation"],
+      "identification": "Émilie du Châtelet (1706–1749), French natural philosopher, Voltaire's companion, and translator of Newton's *Principia*, whose fame—unlike Bassi's—rested on publications nurtured in Parisian salon culture; shut out of French academies, she was admitted to Bologna's Institute academy in 1746.",
+      "significance": [
+        {
+          "x": "Findlen's contrast between Du Châtelet's and Bassi's routes to fame",
+          "y": "the more-published Du Châtelet rose through Parisian salons and philosophes' correspondence, while Bassi, publishing little, won recognition through institutional posts and public performance",
+          "z": "it shows how national institutional cultures shaped what kind of woman of science was possible—author in France, professor in Italy",
+          "pages": "442–443, 456"
+        },
+        {
+          "x": "Bologna's admission of Du Châtelet in 1746 and its rejoicing when Agnesi joined after her death",
+          "y": "learned women were collected as ornaments in a contest for prestige—Poleni wrote that ‘Italy can no longer envy France’",
+          "z": "it shows Enlightenment academies valuing women partly as symbols of national and civic glory",
+          "pages": "444, 459–460"
+        }
+      ],
+      "keyFacts": [
+        "Voltaire's “celebrated companion”; translated Newton's *Principia*",
+        "Derived her fame from her publications, unlike Bassi",
+        "Her interest in mathematics was nurtured in Parisian salon culture and correspondence with philosophes",
+        "Admitted to the Bologna Institute academy in 1746; a French philosophe lamented women's exclusion from the Academy in France",
+        "Algarotti's *Newtonianism for Ladies* carries her portrait in its frontispiece",
+        "Died 1749; Zanotti had called her “such an illustrious ornament of France”"
+      ],
+      "keywords": [["chatelet", "châtelet"], ["voltaire"], ["principia", "translation", "translated"], ["1746"], ["salon", "salons", "paris"], ["publications", "published"]],
+      "related": ["laura-bassi", "newtonianism", "italian-academies", "francesco-algarotti", "maria-gaetana-agnesi", "principia"],
+      "pitfalls": [
+        "Du Châtelet was a member of Bologna's academy, not of the Paris Academy, which admitted no women."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "442–445, 447–448, 456, 459–460, 469" }]
+    },
+    {
+      "id": "maria-gaetana-agnesi",
+      "term": "Maria Gaetana Agnesi",
+      "aka": ["Agnesi"],
+      "category": "person",
+      "when": "1718–1799",
+      "year": 1718,
+      "importance": 2,
+      "themes": ["gender-and-access", "patronage-and-institutions"],
+      "identification": "Maria Gaetana Agnesi (1718–1799), Milanese mathematician and author of *Analytical Institutions* (1749), whom Benedict XIV recruited for Bologna: the Senate gave her an honorary chair in mathematics in 1750 despite her lack of a degree, though she never came to Bologna to take it up.",
+      "significance": [
+        {
+          "x": "Benedict XIV's courting of Agnesi after reading her *Analytical Institutions*",
+          "y": "Bassi was not a one-off: the pope recruited learned women because their success advertised the new learning's power to revitalize the Catholic world",
+          "z": "it shows that women's scientific careers in Italy depended on patrons who saw them as symbols of a larger reform program",
+          "pages": "459"
+        },
+        {
+          "x": "the hoped-for public dispute between Agnesi and Bassi that never happened",
+          "y": "the pope and the Institute wanted to ‘pit the two most famous women natural philosophers in Italy against each other’ as a spectacle",
+          "z": "it shows learned women valued as public performers, reinforcing Findlen's point that Bassi's role was framed as ceremony",
+          "pages": "451"
+        }
+      ],
+      "keyFacts": [
+        "Milanese mathematician; *Analytical Institutions* (1749)",
+        "Benedict XIV urged her to become a professor for the “glory of Italy” and to join the Institute academy",
+        "October 1750: the Senate awarded her an honorary chair in mathematics despite her lack of a degree",
+        "She never came to Bologna, so the hoped-for dispute with Bassi never took place",
+        "Her recruitment came within a year of Du Châtelet's death, prompting Poleni's remark that “Italy can no longer envy France”"
+      ],
+      "keywords": [["agnesi"], ["milan", "milanese"], ["mathematics", "mathematician"], ["analytical institutions"], ["1750", "honorary chair", "honorary"], ["benedict xiv", "lambertini", "pope"]],
+      "related": ["benedict-xiv", "laura-bassi", "emilie-du-chatelet", "bologna-institute-of-sciences"],
+      "pitfalls": [
+        "Agnesi's chair was honorary, she had no degree, and she never took up the post in Bologna."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "446, 450–451, 459–460" }]
+    },
+    {
+      "id": "francesco-algarotti",
+      "term": "Francesco Algarotti",
+      "aka": ["Algarotti", "*Newtonianism for Ladies*"],
+      "category": "person",
+      "when": "1712–1764",
+      "year": 1712,
+      "importance": 1,
+      "themes": ["transmission-and-translation", "gender-and-access"],
+      "identification": "Francesco Algarotti (1712–1764), Italian popularizer of Newton who replicated Newton's optical experiments before Bologna's Institute in 1728, witnessed Bassi's 1732 degree, and wrote *Newtonianism for Ladies* (1737), which Findlen reads as a tribute to Bassi and the Institute as well as to Du Châtelet.",
+      "significance": [
+        {
+          "x": "Algarotti's *Newtonianism for Ladies* (1737), usually linked to Du Châtelet and Voltaire at Cirey",
+          "y": "Findlen argues it was ‘as much a tribute to Bassi and the Institute’ as to the French philosophes, written after he witnessed her degree ceremonies",
+          "z": "it shows Bologna and its learned woman as a source, not merely a recipient, of Enlightenment Newtonianism",
+          "pages": "448"
+        }
+      ],
+      "keyFacts": [
+        "1728: replicated Newton's optical experiments before the Institute's members",
+        "Witnessed Bassi's 1732 degree ceremonies and wrote poems about them",
+        "*Newtonianism for Ladies* (1737) was completed at Cirey with Voltaire and Du Châtelet",
+        "Its frontispiece shows Du Châtelet, but the text refers to Bassi several times",
+        "Admired Bassi, as Voltaire did"
+      ],
+      "keywords": [["algarotti"], ["newtonianism for ladies"], ["1737"], ["optical experiments", "optics", "opticks"], ["1728"], ["cirey", "chatelet", "châtelet"]],
+      "related": ["newtonianism", "emilie-du-chatelet", "laura-bassi", "opticks", "bologna-institute-of-sciences"],
+      "sources": [{ "reading": "w15-findlen", "pages": "441, 445, 447–448, 455" }]
+    },
+    {
+      "id": "lazzaro-spallanzani",
+      "term": "Lazzaro Spallanzani",
+      "aka": ["Spallanzani"],
+      "category": "person",
+      "when": "1729–1799",
+      "year": 1729,
+      "importance": 1,
+      "themes": ["patronage-and-institutions", "experiment-and-evidence"],
+      "identification": "Lazzaro Spallanzani (1729–1799), naturalist and Bassi's cousin and pupil, who after joining the Institute in 1768 sent her his experiments on snails and salamanders to confirm and steered Charles Bonnet and Alessandro Volta toward her, repaying “the honor of her Patronage.”",
+      "significance": [
+        {
+          "x": "Spallanzani's correspondence with his cousin and former teacher in the last decade of her life",
+          "y": "Bassi acted as both colleague, checking his snail and salamander experiments herself, and patron, receiving rising scholars like Volta whom he sent her way",
+          "z": "it shows how Bassi turned teaching into a network of clients, becoming ‘the patron of the “new” science in Bologna’",
+          "pages": "465, 469"
+        },
+        {
+          "x": "Spallanzani's 1782 tribute that ‘what little I know, I owe in origin to her wise teachings’",
+          "y": "Bassi's most lasting influence may have been as a teacher—a leading experimenter credited her, though almost none of her teaching survives in print",
+          "z": "it shows why Findlen must reconstruct Bassi's science from letters and students rather than publications",
+          "pages": "465, 468"
+        }
+      ],
+      "keyFacts": [
+        "Bassi's cousin and pupil",
+        "Admitted to the Institute in 1768; corresponded with Bassi during roughly the last decade of her life",
+        "Sent samples of snails and salamanders by courier so she could confirm his results",
+        "1770: introduced Charles Bonnet; 1771: encouraged Alessandro Volta to send her his “youthful productions”",
+        "1782 letter to Veratti: “what little I know, I owe in origin to her wise teachings”"
+      ],
+      "keywords": [["spallanzani"], ["cousin"], ["pupil", "student", "teacher", "teachings"], ["snails", "salamanders"], ["volta", "bonnet"], ["patron", "patronage"]],
+      "related": ["laura-bassi", "patronage", "bassi-home-laboratory", "experimental-philosophy"],
+      "sources": [{ "reading": "w15-findlen", "pages": "441, 465" }]
+    },
+    {
+      "id": "galileo",
+      "term": "Galileo Galilei",
+      "aka": ["Galileo Galilei"],
+      "category": "person",
+      "when": "1564–1642",
+      "year": 1564,
+      "importance": 1,
+      "themes": ["patronage-and-institutions", "authority-and-credibility"],
+      "identification": "Galileo Galilei (1564–1642), Tuscan mathematician and natural philosopher whom Findlen uses as Bassi's foil: he sought legitimation at powerful courts, fashioning patronage “myths” such as presenting the Medicean stars to Cosimo II in 1610, whereas Bassi worked her way into institutions.",
+      "significance": [
+        {
+          "x": "Findlen's comparison of Bassi's career strategy with Galileo's",
+          "y": "Galileo sought legitimation at powerful courts, while Bassi began in salons and moved ‘into, rather than out of, the institutional world of science’",
+          "z": "it shows two distinct patronage strategies—courtly self-fashioning versus working to ‘regularize’ an institutional position—with very different short- and long-term results",
+          "pages": "468"
+        },
+        {
+          "x": "the long-term legacies of Galileo and Bassi",
+          "y": "Galileo failed to secure a stable social niche but left a lasting intellectual imprint, whereas Bassi, hugely successful in life, ‘receded into obscurity’ outside Bologna",
+          "z": "it shows that success in patronage and success in shaping a discipline are different things, and helps explain why women like Bassi were forgotten",
+          "pages": "468"
+        }
+      ],
+      "keyFacts": [
+        "Positioned himself as the giver of the Medicean stars to Cosimo II in 1610",
+        "Scarselli's advice to sound out the pope before dedicating a work followed a pattern Galileo had used “to great advantage”",
+        "Benedict XIV, as pope, loosened the restrictions censuring Copernicus and Galileo",
+        "Like Bassi, Galileo was as interested in social advancement as in his image for posterity",
+        "Findlen builds on Mario Biagioli's studies of Galileo's patronage"
+      ],
+      "keywords": [["galileo"], ["court", "courts", "courtier"], ["medicean stars", "medici"], ["cosimo"], ["1610"], ["myth", "myths"], ["institutions", "institutional"]],
+      "related": ["laura-bassi", "patronage", "medicean-stars", "cosimo-ii-de-medici", "benedict-xiv", "copernicus"],
+      "pitfalls": [
+        "Findlen does not rank Bassi above Galileo: she says which was more successful is “hard to say,” depending on short- versus long-term consequences."
+      ],
+      "sources": [{ "reading": "w15-findlen", "pages": "447, 458, 463, 468" }]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w15-findlen-q1",
+      "type": "mcq",
+      "prompt": "According to Findlen, what most distinguished Laura Bassi from other celebrated women natural philosophers such as Margaret Cavendish and Émilie du Châtelet?",
+      "choices": [
+        "She published more scientific work than any of them",
+        "She was best at inserting herself into the academic world of science—degree, salaried university post, and academy membership",
+        "She refused to rely on patrons and won fame through her books",
+        "She was the first woman ever to receive a university degree"
+      ],
+      "answer": 1,
+      "explanation": "Findlen concedes that others published more; Bassi's distinction was institutional legitimation. The “first woman ever to receive a university degree” option is the classic trap: Elena Cornaro Piscopia graduated at Padua in 1678, so Bassi was the second woman to graduate—but the first offered an official university teaching post.",
+      "terms": ["laura-bassi", "elena-cornaro-piscopia"],
+      "pages": "441–442"
+    },
+    {
+      "id": "w15-findlen-q2",
+      "type": "mcq",
+      "prompt": "Why, in Findlen's account, was Bologna so eager to celebrate Bassi in 1732?",
+      "choices": [
+        "Its Senate was committed in principle to educating women equally with men",
+        "Bassi had already published major work on Newtonian physics",
+        "Its university and Institute were in decline, and a celebrated learned woman could restore the city's luster in the learned world",
+        "The pope had ordered Italian universities to admit women as regular students"
+      ],
+      "answer": 2,
+      "explanation": "The university's reputation had fallen, Marsili had died (1730), and the patrician families had thinned: the city “needed Bassi as much as she needed” it. A principled commitment to equality is anachronistic—the same Senate restricted her teaching “because of [her] Sex.”",
+      "terms": ["laura-bassi", "bologna-institute-of-sciences", "universities"],
+      "pages": "447–450"
+    },
+    {
+      "id": "w15-findlen-q3",
+      "type": "mcq",
+      "prompt": "What condition did the Bologna Senate attach to Bassi's lectureship in 1732?",
+      "choices": [
+        "She could teach only female students",
+        "She had to remain unmarried to keep the post",
+        "She had to present one original dissertation every year",
+        "She could lecture in the public schools only when her superiors commanded, “because of [her] Sex”"
+      ],
+      "answer": 3,
+      "explanation": "Her 100-scudi stipend came with this restriction, confining her mostly to ceremonial occasions. The yearly-dissertation requirement belongs to the Benedettini, created in 1745; and her 1738 marriage drew murmurs but did not cost her the post.",
+      "terms": ["bassi-teaching-restrictions", "benedettini"],
+      "pages": "450"
+    },
+    {
+      "id": "w15-findlen-q4",
+      "type": "mcq",
+      "prompt": "How does Findlen interpret Bassi's yearly appearances at Bologna's carnival anatomy?",
+      "choices": [
+        "As ceremonial spectacle: in the carnival's “world turned upside down,” a learned woman drew crowds and brought “honor” to the Studium",
+        "As evidence that she was trained chiefly as an anatomist",
+        "As a scandal that the Senate repeatedly tried to stop",
+        "As the private setting for her electrical experiments with Veratti"
+      ],
+      "answer": 0,
+      "explanation": "The public dissection was the one time the public could see an anatomy and “Europe's only female professor”; organizers linked her “virtue” to the festival's “honor.” She did not dissect—she debated, for example Galeazzi on sight in 1734—so the “anatomist” reading is wrong.",
+      "terms": ["carnival-anatomy", "minerva-imagery"],
+      "pages": "452–453"
+    },
+    {
+      "id": "w15-findlen-q5",
+      "type": "mcq",
+      "prompt": "What did the ring placed on Bassi's “connubial finger” at her degree ceremony signify?",
+      "choices": [
+        "Her engagement to Giuseppe Veratti",
+        "A vow to enter a convent after her studies",
+        "Her virtual “marriage” to the city and the Studium, as a “most learned virgin”",
+        "Her appointment to the papal household"
+      ],
+      "answer": 2,
+      "explanation": "Findlen reads the ring, laurel crown, and Minerva medal as civic symbolism drawing on brides of Christ and chaste civic virgins. That symbolism is why her real marriage to Veratti in 1738—six years later—prompted a pamphleteer to ask whether she would “blemish your glory.”",
+      "terms": ["minerva-imagery", "bassi-laurea", "giuseppe-veratti"],
+      "pages": "454–455"
+    },
+    {
+      "id": "w15-findlen-q6",
+      "type": "mcq",
+      "prompt": "How did Bassi first work around the limits on her public teaching in the late 1730s?",
+      "choices": [
+        "She moved to Padua, where women could lecture freely",
+        "She began private lessons at home, a normal practice of university professors, which became a lively scientific salon",
+        "She published a Newtonian optics textbook that made lecturing unnecessary",
+        "She persuaded the Senate to abolish the carnival anatomy"
+      ],
+      "answer": 1,
+      "explanation": "From 1738 she taught at home; her 1739 petition, citing disputes before cardinals and princes and foreigners received at home, won a 160-lire raise and fewer restrictions. The textbook option fails because Bassi published little, winning recognition “through her actions rather than her pen”; Padua had barred women after 1678.",
+      "terms": ["bassi-home-laboratory", "bassi-teaching-restrictions"],
+      "pages": "445, 456–457"
+    },
+    {
+      "id": "w15-findlen-q7",
+      "type": "mcq",
+      "prompt": "In what sense was Benedict XIV (Prospero Lambertini) an “absent patron” of Bologna's Institute for Sciences?",
+      "choices": [
+        "He promised money but never actually gave the Institute anything",
+        "He opposed Bassi's career from Rome",
+        "He was an Institute academician who seldom attended meetings",
+        "He showered it with gifts and reforms, and later his library, yet appeared there formally only twice"
+      ],
+      "answer": 3,
+      "explanation": "Lambertini was the Institute's most important benefactor after Marsili but appeared formally only in 1736 and 1745, working through intermediaries like Scarselli. The option saying he “seldom attended meetings” is tempting but wrong: he was never a member of the Institute academy.",
+      "terms": ["benedict-xiv", "bologna-institute-of-sciences", "flaminio-scarselli"],
+      "pages": "459"
+    },
+    {
+      "id": "w15-findlen-q8",
+      "type": "mcq",
+      "prompt": "Why did Benedict XIV create the Benedettini in 1745?",
+      "choices": [
+        "To revive flagging attendance and research by paying 24 academicians to present one dissertation a year on new work",
+        "To keep women out of the Institute's academy",
+        "To train clergy in experimental physics",
+        "To give Bassi a seat in the Bologna Senate"
+      ],
+      "answer": 0,
+      "explanation": "Modeled partly on the Paris Academy's paid members, the 50-lire stipends were incentives for original research. They were not designed to exclude women: Bassi was added as a 25th member, and when some members tried to deny her a vote, the pope ruled in her favor.",
+      "terms": ["benedettini", "benedict-xiv"],
+      "pages": "461–463"
+    },
+    {
+      "id": "w15-findlen-q9",
+      "type": "mcq",
+      "prompt": "What does the story of Bassi's addition to the Benedettini reveal about how patronage worked?",
+      "choices": [
+        "Patrons responded directly to clients' public demands",
+        "Women were barred from corresponding with patrons",
+        "Requests moved discreetly through brokers like Flaminio Scarselli, so the client avoided appearing presumptuous",
+        "Membership was awarded by competitive examination"
+      ],
+      "answer": 2,
+      "explanation": "Bassi wrote secretly to Scarselli, and the proposal was presented as his, since she could not seek the honor “without a trace of presumption.” Women were not barred from such letters—Findlen notes that letter-writing was as much a female as a male prerogative.",
+      "terms": ["flaminio-scarselli", "benedettini", "patronage"],
+      "pages": "460–462"
+    },
+    {
+      "id": "w15-findlen-q10",
+      "type": "mcq",
+      "prompt": "Which statement best describes Bassi's place in the patronage system by mid-career?",
+      "choices": [
+        "She remained purely a client, wholly dependent on the pope",
+        "She both collected and dispensed patronage—Beccaria called her “my esteemed patron”",
+        "She abandoned patronage and relied on her publications",
+        "She became president of the Institute and controlled its appointments"
+      ],
+      "answer": 1,
+      "explanation": "Findlen says Bassi “was able to collect as well as dispense patronage,” aiding Beccaria, Voltaire, and Spallanzani's protégés; her sex made it easier for clients to see her as an arbiter. The presidency option is wrong: Bassi never held office—Veratti was the one who served as president.",
+      "terms": ["patronage", "lazzaro-spallanzani", "giuseppe-veratti"],
+      "pages": "465, 467"
+    },
+    {
+      "id": "w15-findlen-q11",
+      "type": "mcq",
+      "prompt": "How does Findlen contrast Bassi's career strategy with Galileo's?",
+      "choices": [
+        "Galileo moved into universities, while Bassi left them for the courts",
+        "Both invented patronage myths such as presenting the Medicean stars",
+        "Bassi left a deeper intellectual mark on her discipline than Galileo did",
+        "Galileo sought legitimation at powerful courts; Bassi moved into, rather than out of, institutions, trying to “regularize” her unique post"
+      ],
+      "answer": 3,
+      "explanation": "Bassi could not create patronage myths like Galileo's Medicean stars, though she manipulated her image as Minerva and Muse. The “deeper intellectual mark” option reverses Findlen: Galileo left a lasting imprint on his discipline, while Bassi, hugely successful in life, receded into obscurity outside Bologna.",
+      "terms": ["galileo", "laura-bassi", "patronage"],
+      "pages": "468"
+    },
+    {
+      "id": "w15-findlen-q12",
+      "type": "mcq",
+      "prompt": "According to Findlen, why did Bassi fight to expand her role?",
+      "choices": [
+        "She believed, as a matter of principle, that all women deserved intellectual recognition",
+        "She wanted to be freed from teaching so she could write poetry",
+        "She felt her own work as a teacher and experimental philosopher merited recognition",
+        "She hoped to be elected to the Royal Society"
+      ],
+      "answer": 2,
+      "explanation": "Findlen warns against anachronism: recognition for women “in some abstract sense” would have been “inconceivable” to Bassi and most contemporaries. The poetry option reverses her preference—by February 1737 she wanted never “to compose poetry ever again.”",
+      "terms": ["laura-bassi", "science-as-a-career"],
+      "pages": "456, 469"
+    },
+    {
+      "id": "w15-findlen-q13",
+      "type": "mcq",
+      "prompt": "What happened at the Institute after Bassi died in 1778?",
+      "choices": [
+        "The academy immediately elected several women to replace her",
+        "Her 25th Benedettini seat was retired until 1800, as members grew reluctant to grant another woman her latitude",
+        "Women were formally banned by statute, following the Royal Society",
+        "Her chair passed to Maria Gaetana Agnesi"
+      ],
+      "answer": 1,
+      "explanation": "Having seen how far Bassi could “insinuate herself,” members hesitated; the seat reopened only with Maria Dalle Donne in 1800. Her chair went to Veratti and then their son Paolo, not to Agnesi, who never even came to Bologna to take up her honorary chair.",
+      "terms": ["benedettini", "bologna-institute-of-sciences", "giuseppe-veratti"],
+      "pages": "451, 467"
+    },
+    {
+      "id": "w15-findlen-q14",
+      "type": "mcq",
+      "prompt": "Why does Findlen say historians know little about what Bassi actually did as a scientist?",
+      "choices": [
+        "She published only four works in her lifetime and few lectures survive, so her career must be rebuilt from letters and civic records",
+        "Church censors destroyed her papers after her death",
+        "Most of her writing was occasional poetry rather than science",
+        "Her husband published her research under his own name"
+      ],
+      "answer": 0,
+      "explanation": "Bassi won recognition “through her actions rather than her pen,” and Findlen notes it is easier to recover women's social roles than their intellectual presence. Nothing suggests Veratti claimed her work—she helped publish his electricity treatise—and her published works were scientific dissertations.",
+      "terms": ["laura-bassi", "giuseppe-veratti"],
+      "pages": "443, 464, 468"
+    }
+  ],
+  "timeline": [
+    { "year": 1678, "date": "1678", "event": "Elena Cornaro Piscopia receives a philosophy degree at Padua, the first woman to graduate; Padua then admits no more women", "termId": "elena-cornaro-piscopia", "pages": "445" },
+    { "year": 1711, "date": "1711", "event": "Laura Bassi is born in Bologna", "termId": "laura-bassi", "pages": "441" },
+    { "year": 1714, "date": "1714", "event": "Luigi Ferdinando Marsili founds the Institute for Sciences in Bologna", "termId": "bologna-institute-of-sciences", "pages": "447" },
+    { "year": 1732, "date": "17 April 1732", "event": "Bassi publicly disputes 49 theses against five professors in the Palazzo Pubblico", "termId": "bassi-laurea", "pages": "446, 449" },
+    { "year": 1732, "date": "12 May 1732", "event": "Bassi receives her degree, crowned with silver laurels", "termId": "bassi-laurea", "pages": "449, 453" },
+    { "year": 1732, "date": "29 October 1732", "event": "The Senate grants Bassi a university lectureship but restricts her public lecturing “because of [her] Sex”", "termId": "bassi-teaching-restrictions", "pages": "449–450" },
+    { "year": 1734, "date": "23 February 1734", "event": "Bassi's first appearance at the carnival anatomy; she returns every year until 1778", "termId": "carnival-anatomy", "pages": "451–452" },
+    { "year": 1738, "date": "1738", "event": "Bassi marries Giuseppe Veratti (February) and begins private lessons at home", "termId": "giuseppe-veratti", "pages": "455–456" },
+    { "year": 1739, "date": "December 1739", "event": "The Senate grants a 160-lire raise and substantially reduces the restrictions on her teaching", "termId": "bassi-teaching-restrictions", "pages": "457" },
+    { "year": 1740, "date": "1740", "event": "Prospero Lambertini, archbishop of Bologna since 1731, becomes Pope Benedict XIV", "termId": "benedict-xiv", "pages": "457" },
+    { "year": 1745, "date": "22 June 1745", "event": "Benedict XIV's motu proprio creates the 24 Benedettini; Bassi is added as a 25th member", "termId": "benedettini", "pages": "461–463" },
+    { "year": 1746, "date": "1746", "event": "Émilie du Châtelet is admitted to the Bologna Institute academy", "termId": "emilie-du-chatelet", "pages": "444" },
+    { "year": 1750, "date": "October 1750", "event": "At Benedict XIV's urging, the Senate gives Maria Gaetana Agnesi an honorary chair in mathematics", "termId": "maria-gaetana-agnesi", "pages": "459" },
+    { "year": 1776, "date": "1776", "event": "Bassi, aged 65, wins the Institute's chair of experimental physics, with Veratti as her assistant", "termId": "experimental-philosophy", "pages": "466–467" },
+    { "year": 1778, "date": "1778", "event": "Bassi dies; Veratti succeeds to her chair and her Benedettini seat is retired", "termId": "laura-bassi", "pages": "441, 467" }
+  ]
+}

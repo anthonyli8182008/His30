@@ -1,0 +1,3391 @@
+{
+  "id": "w7-lindberg",
+  "week": 7,
+  "author": "David C. Lindberg",
+  "title": "The Beginnings of Western Science",
+  "chapter": "Ch. 9, “The Revival of Learning in the West”; Ch. 10, “The Recovery and Assimilation of Greek and Islamic Science”",
+  "pages": "193–253",
+  "themes": [
+    "science-and-religion",
+    "transmission-and-translation",
+    "patronage-and-institutions",
+    "historiography",
+    "continuity-vs-revolution",
+    "authority-and-credibility",
+    "cosmology"
+  ],
+  "guide": {
+    "oneLiner": "How Latin Europe rebuilt learning—Carolingian copying, cathedral schools, 12th-century naturalism—absorbed Greek and Arabic science through translation and universities, and negotiated Aristotle's place under theology up to the Condemnation of 1277.",
+    "thesis": "Lindberg argues that Latin Europe neither lost science in a “Dark Age” nor simply rediscovered it. The Carolingian era mattered for preserving and copying classical texts; the 11th–12th-century revival, fueled by urbanization and cathedral schools, produced a rationalistic theology and a “naturalism” in which devout scholars insisted that God normally works through natural causes. A utility-driven translation movement then flooded the West with Greek and Arabic learning, which the new universities standardized and gave “a secure institutional home” with real intellectual freedom. Conflict arose not over technical science but over Aristotle's worldview (eternity of the world, determinism, the soul) and over philosophy's bid for autonomy; it ended in a negotiated settlement in which philosophy remained theology's handmaiden, though Albert and Aquinas gave it larger responsibilities. The Condemnations of 1270 and 1277 were a conservative backlash against radical arts masters like Siger—“a victory not for modern science but for conservative thirteenth-century theology”—even if their stress on divine omnipotence encouraged speculation beyond Aristotle.",
+    "context": "Chapters 9–10 of Lindberg's survey textbook (2nd ed., 2007), which sets early science in its “philosophical, religious, and institutional context” from prehistory to 1450. Lindberg, a leading historian of medieval science, resists two stereotypes: the “Dark Ages” and a church that simply suppressed science. Assigned for Week 7 (“Medieval Europe” and “Medieval Cosmology and Theology”), the chapters pick up from his Greek and Islamic chapters (Weeks 4–5) and build the Aristotelian–Christian world that Copernicus and Galileo confront in Weeks 9–10.",
+    "sections": [
+      {
+        "title": "Defining the Middle Ages",
+        "pages": "193",
+        "summary": "Lindberg opens by defining his period. The idea of a “Middle Ages” came from 14th–15th-century Italian humanists who saw a dark interval between antiquity and their own age—a verdict professional historians have almost totally abandoned. He treats the period as c. 500–1450, with deliberately blurred boundaries.",
+        "points": [
+          "“Dark ages” is a humanist epithet, now rejected in favor of a neutral period name",
+          "Dates: c. 500 (end of Roman civilization in the Latin West) to 1450 (Renaissance under way)",
+          "Subdivisions: early (500–1000), transition (1000–1200), high/late (1200–c. 1450)"
+        ]
+      },
+      {
+        "title": "Carolingian reforms",
+        "pages": "194–199",
+        "summary": "After Rome's decline, monasteries kept a “thin” classical tradition alive as the handmaiden of religion, but scientific books were not burnt. Charlemagne (r. 768–814) mandated cathedral and monastic schools and recruited Alcuin of York, under whom classical texts were collected and copied. Astronomy served timekeeping and computus and drew on Macrobius, Martianus Capella, Calcidius, and Pliny; the period's value lies in preservation, not novelty.",
+        "points": [
+          "Even theology drew on Greek logic and metaphysics (Boethius, Isidore, Gregory the Great)",
+          "Charlemagne's empire: the first serious centralized government in the West since Rome; Einhard praises his study of astronomy",
+          "Earliest known copies of most Roman scientific texts date from the Carolingian period",
+          "Computus: rules for dating Easter (first Sunday after the first full moon after the spring equinox)",
+          "Spherical earth universally accepted; Martianus's circumsolar Mercury and Venus; diagrams of eccentrics for Pliny's account",
+          "John Scotus Eriugena (fl. 850–75): Greek-reading Irish scholar at Charles the Bald's court; translated pseudo-Dionysius; wrote *On Nature*"
+        ]
+      },
+      {
+        "title": "Gerbert of Aurillac and Islamic Spain",
+        "pages": "199–203",
+        "summary": "Gerbert of Aurillac (ca. 945–1003), a transitional figure who became Pope Sylvester II, made his name in the mathematical quadrivium. In 967 he went to Catalonia, which recent research shows was receiving Arabic science from al-Andalus, a tolerant, multireligious Umayyad state centered on Cordoba. He brought back Arabic-influenced mathematics and astronomy teaching and used his church posts to spread them.",
+        "points": [
+          "711: Muslims crossed into Spain; 756–early 11th century: Umayyad rule from Cordoba (library reputedly of 400,000 volumes)",
+          "Jewish and Christian communities in al-Andalus were tolerated and had “a seat at the table of learning”",
+          "Hasdāy ben Shaprūt carried Arabic texts north, including Dunāsh ibn Tamīm's treatise on the armillary sphere",
+          "Gerbert: first northern European known to teach astronomy with globes and armillary spheres",
+          "Taught abacus calculation with Arabic numerals; his letters seek Arabic-derived books"
+        ]
+      },
+      {
+        "title": "The schools of the 11th and 12th centuries",
+        "pages": "203–209",
+        "summary": "Stronger monarchies, trade, new technology (water wheel, horse collar, wheeled plow), and a population boom drove reurbanization, and education followed the cities: cathedral and other urban schools eclipsed rural monastic schools and broadened the curriculum. These schools mastered the Latin classics and took a “rationalistic” turn, pushing philosophical method into theology—Anselm's ontological proof, Abelard's *Sic et non*—and so set up a confrontation between faith and reason.",
+        "points": [
+          "Population may have doubled to quadrupled between 1000 and 1200; cities grew faster still",
+          "Leading schools: Laon, Reims, Chartres, Orléans, Paris; outside France, Bologna (law) and Oxford",
+          "Bernard of Chartres: “dwarfs standing on the shoulders of giants”—progress through mastering the classics",
+          "A “managerial revolution” in record keeping paralleled the application of reason to theology",
+          "Anselm (1033–1109): proof of God without biblical authority; Abelard (ca. 1079–ca. 1142): conflicting church fathers as problems; Bernard of Clairvaux's opposition"
+        ]
+      },
+      {
+        "title": "Natural philosophy in the 12th-century schools",
+        "pages": "209–215",
+        "summary": "With few Aristotelian works available, natural philosophy was Platonic, centered on the *Timaeus*, and expected to serve as handmaiden in explaining Genesis. Thierry of Chartres, William of Conches, Adelard of Bath, and others treated nature as an autonomous, law-governed order through which God normally works—provoking fears that philosophy would throw off her handmaiden status. The period also saw the macrocosm–microcosm analogy, a naturalistic revival of astrology, and mathematics used for theological ends.",
+        "points": [
+          "Sources: *Timaeus* (with Calcidius), Martianus Capella, Macrobius, Seneca's *Natural Questions*, Cicero, Augustine, Boethius, Eriugena",
+          "Thierry: the four elements created in the first instant; the rest of creation unfolds naturally",
+          "William of Conches attacks those who would have us “believe like peasants”; Adelard refers matters to God only when human knowledge fails",
+          "Safeguards: what God can do vs. what he actually does; miracles planned into creation",
+          "Twelfth-century “humanism”: interest in the “natural man” and the value of human reason",
+          "Astrology regains quasi-respectability as natural science; Thierry: “the creation of number is the creation of things”"
+        ]
+      },
+      {
+        "title": "The translation movement",
+        "pages": "215–218",
+        "summary": "Before 1200 the revival was transformed by a flood of texts translated from Greek and Arabic, turning Europe's problem from intellectual loss to assimilation. Spain was the center for Arabic (Toledo fell in 1085), Italy and Sicily for Greek; the Crusades mattered little. Gerard of Cremona alone translated 70–80 works. Translators chose texts for utility: medicine and astronomy, then astrology, then Aristotle's philosophical foundations.",
+        "points": [
+          "Contacts: travelers, diplomats (courts of Otto the Great and ʿAbd al-Rahmān, c. 950), Gerbert's pilgrimage",
+          "Constantine the African (fl. 1065–85) translated Galenic and Hippocratic medicine at Monte Cassino",
+          "Native translators (John of Seville, Hugh of Santalla, Mark of Toledo) and foreigners (Robert of Chester, Hermann the Dalmatian, Plato of Tivoli), often working with bilingual Christians or Jews",
+          "Gerard of Cremona: the *Almagest*, Euclid, al-Khwārizmī, Aristotle, Avicenna's *Canon*, Galen",
+          "Greek-Latin: James of Venice (Aristotle); William of Moerbeke (fl. 1260–86) revised and completed the Aristotelian corpus",
+          "By 1200 major portions of Greek and Arabic learning were available in Latin"
+        ]
+      },
+      {
+        "title": "The rise of universities",
+        "pages": "218–224",
+        "summary": "Between 1100 and 1200 schools exploded in size, and masters and students organized as guilds (*universitates*) to win rights and protection—Bologna by 1150, Paris by about 1200, Oxford by 1220. Universities had arts faculties and higher faculties of law, medicine, and theology, a remarkably uniform curriculum built on Aristotelian logic and natural philosophy, and considerable freedom under papal and royal patronage. There Greek and Arabic science “at last found a secure institutional home.”",
+        "points": [
+          "A university was an association of people, not buildings; mobility gave it leverage over towns",
+          "Patronage of popes, emperors, and kings brought privileges with minimal interference",
+          "Paris: arts faculty (the largest; it controlled the university); BA after 3–4 years, MA around age 21",
+          "Curriculum: logic up, grammar down, quadrivium low (8–10 weeks of arithmetic and geometry); astronomy for the calendar and astrology",
+          "Aristotle's natural philosophy compulsory by the later 13th century; *ius ubique docendi* let masters teach anywhere",
+          "Most students dropped out; theology took 8–16 further years"
+        ]
+      },
+      {
+        "title": "The new learning and Aristotle in the curriculum",
+        "pages": "225–228",
+        "summary": "By 1200 the trickle of translations had become a torrent that scholars had to master and organize. Technical works were welcomed, but Aristotle's broad philosophy “invaded occupied territory.” At Paris, lectures on his natural philosophy were banned in 1210 (after pantheism charges), 1215, and 1231, yet the bans faded around 1240, and in 1255 the arts faculty made all known works of Aristotle mandatory.",
+        "points": [
+          "Peacefully absorbed: Euclid's *Elements*, Ptolemy's *Almagest*, al-Khwārizmī's *Algebra*, Ibn al-Haytham's *Optics*, Avicenna's *Canon*",
+          "Oxford saw no such obstacles to Aristotle",
+          "1231: Gregory IX—books useful and dangerous; to be “examined and purged”; the commission apparently never met",
+          "Reasons the bans faded: Gregory's death (1241), competition with Oxford, unbanned logic, Averroes' prestige",
+          "Roger Bacon was among the first to lecture on Aristotle's natural philosophy (1240s)"
+        ]
+      },
+      {
+        "title": "Points of conflict",
+        "pages": "228–233",
+        "summary": "Aristotle was read through commentators: first Avicenna's Platonized version, then from about 1230 Averroes' more authentic one. Specific doctrines clashed with Christianity—the eternity of the world; determinism and an uninvolved Prime Mover (no room for miracles; astrology threatening free will); the soul as the body's form; Averroes' monopsychism—beneath which lay a rationalist, naturalist outlook. Rivalries among arts masters, theologians, mendicants, and secular clergy further shaped the struggle.",
+        "points": [
+          "Averroes became known simply as “the Commentator”",
+          "The soul as form: separating it from the body would be like separating an axe's sharpness from the axe",
+          "Some philosophers distinguished “speaking philosophically” from “speaking theologically”; Jerusalem seemed asked to yield “to the authority of Athens”",
+          "Virtually all theologians first studied philosophy in the arts faculty, and many taught there while studying theology",
+          "Mendicant orders (Franciscans, Dominicans) vs. secular clergy over Paris chairs; Franciscan and Dominican philosophical loyalties differed"
+        ]
+      },
+      {
+        "title": "Resolution: science as handmaiden",
+        "pages": "233–243",
+        "summary": "Aristotle was too valuable to suppress; the task was to “domesticate” him. Grosseteste, Roger Bacon (who justified the new learning by its religious utility), and the cautious Bonaventure blended Aristotle with Augustinian and Platonic ideas. The Dominicans Albert the Great and Thomas Aquinas mastered Aristotle more fully: philosophy remained theology's handmaiden but with larger responsibilities, yielding “Christian Aristotelianism.”",
+        "points": [
+          "Grosseteste (ca. 1168–1253): Oxford chancellor; *Posterior Analytics* commentary; light-emanation cosmogony",
+          "Bacon (ca. 1220–ca. 1292): *Opus maius*; theology is “mistress” of the sciences",
+          "Bonaventure (ca. 1217–74): philosophy on a short leash; rejects an eternal world, monopsychism, astrological determinism",
+          "Albert (ca. 1200–1280): commentaries on all of Aristotle; Noah's flood through natural causes; best field biologist of the Middle Ages",
+          "Aquinas (ca. 1224–74): two compatible roads to truth; philosophy proves the “preambles of the faith”; any conflict is only apparent",
+          "Aquinas: a created world might philosophically be eternal; the soul is the body's form yet imperishable"
+        ]
+      },
+      {
+        "title": "Radical Aristotelianism and the condemnations of 1270 and 1277",
+        "pages": "243–249",
+        "summary": "Radical arts masters led by Siger of Brabant, with Boethius of Dacia, pursued philosophy without regard for theology, defending an eternal world and monopsychism as philosophically necessary. Bishop Étienne Tempier condemned 13 propositions in 1270 and 219 in 1277, including some of Aquinas's. Lindberg rejects Duhem's view of 1277 as the birth of modern science: it was a conservative victory, though its stress on God's omnipotence spurred speculation about void space and other worlds.",
+        "points": [
+          "Siger: his conclusions were philosophically necessary but “need not be true”",
+          "Boethius of Dacia: the philosopher may determine every question disputable by reason",
+          "1277 targets: eternity, monopsychism, determinism, philosophical autonomy, autonomous secondary causes, astrological claims",
+          "God can do anything not involving contradiction: other worlds, straight-line motion of the heavens, qualities without subjects",
+          "At least 16 Paris condemnations in the 13th–14th centuries; 1277 unusual in source, range, and anonymity",
+          "Consequences: Oresme's treatise against the 36,000-year cycle; void space beyond the cosmos; Aristotle's definition of motion questioned"
+        ]
+      },
+      {
+        "title": "Philosophy and theology after 1277",
+        "pages": "249–253",
+        "summary": "The condemnations were a provisional conservative victory meant to discipline, not eliminate, philosophy; their influence spread beyond Paris and lingered for a century, even as Aristotle became entrenched. In the 14th century Scotus and Ockham curtailed philosophy's claims to demonstrate the faith, producing a “workable peace” by disengagement. The distinction between God's absolute and ordained power reconciled omnipotence with natural regularity, but did not by itself produce experimental science.",
+        "points": [
+          "Kilwardby's similar English condemnation eleven days later; Pecham's renewal in 1284",
+          "Aquinas canonized in 1323; articles touching his teaching revoked in 1325",
+          "Buridan defers to theologians; Oresme (1377): denying the infinite void “is to maintain an article condemned in Paris”",
+          "1341: new Paris masters swear to teach Aristotle and “his commentator Averroes”",
+          "Nature as contingent: fire warms because God chose to connect fire and warmth",
+          "Systematic experiment came only in the 17th century; Lindberg suggests belief in the Fall as a likelier source"
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "The importance of Charlemagne, his reforms, and the scientific achievements of the Carolingian period is to be found not in novelty, but in the recovery and preservation of important portions of the classical tradition",
+        "page": "197",
+        "context": "Lindberg sums up Carolingian astronomy and learning.",
+        "whyItMatters": "The core Y for a Charlemagne or Carolingian ID: preservation, schools, and literacy rather than discovery—evidence against the “Dark Ages” label."
+      },
+      {
+        "quote": "I take nothing away from God; all things that are in the world were made by God, except evil; but he made other things through the operation of nature, which is the instrument of divine operation.",
+        "page": "213",
+        "context": "William of Conches defending the search for natural causes.",
+        "whyItMatters": "Shows 12th-century naturalism as a theological position; use it to argue that the push for natural explanation came from within Christian scholarship."
+      },
+      {
+        "quote": "within those limits the medieval master had remarkable freedom of thought and expression; there was almost no doctrine, philosophical or theological, that was not submitted to minute scrutiny and criticism by scholars in the medieval university.",
+        "page": "224",
+        "context": "Lindberg rejecting the stereotype of the spineless, slavishly Aristotelian medieval professor.",
+        "whyItMatters": "Key evidence for a universities ID or a church-and-science essay: broad theological limits existed, but intellectual life inside them was free and critical."
+      },
+      {
+        "quote": "Unlike treatises on narrower, more technical subjects, Aristotelian philosophy did not fill an intellectual vacuum, but invaded occupied territory.",
+        "page": "226",
+        "context": "Lindberg explaining why Aristotle, but not Euclid or Ptolemy, caused conflict.",
+        "whyItMatters": "A precise Y for any reception-of-Aristotle ID: the conflict came from worldview overlap with Platonic-Christian thought, not from science as such."
+      },
+      {
+        "quote": "Since the other sciences should serve the wisdom of holy Scripture, they are to be appropriated by the faithful insofar as they are known to conform to the good pleasure of the Giver.",
+        "page": "227",
+        "context": "Pope Gregory IX (1231), appointing a commission to purge Aristotle's natural philosophy.",
+        "whyItMatters": "The handmaiden formula in official papal form: Aristotle was to be used, not destroyed—ideal for the Paris bans ID."
+      },
+      {
+        "quote": "one discipline is mistress of the others—namely, theology, for which the others are integral necessities and which cannot achieve its ends without them. And it lays claim to their virtues and subordinates them to its nod and command.",
+        "page": "236",
+        "context": "Roger Bacon, *Opus maius*, addressed to the pope.",
+        "whyItMatters": "The most enthusiastic medieval champion of science justifies it by service to theology—use it for Roger Bacon or handmaiden IDs."
+      },
+      {
+        "quote": "what is divinely taught to us by faith cannot be contrary to what we are endowed with by nature. … since we have both of them from God, he would be the cause of our error, which is impossible.",
+        "page": "241",
+        "context": "Thomas Aquinas answering those who dismissed philosophy as contrary to the faith.",
+        "whyItMatters": "Aquinas's principle that reason and revelation cannot truly conflict—the heart of Christian Aristotelianism and the sharpest contrast with Siger's position."
+      },
+      {
+        "quote": "the condemnations represent a victory not for modern science but for conservative thirteenth-century theology. The condemnations were a ringing declaration of the subordination of philosophy to theology.",
+        "page": "248",
+        "context": "Lindberg's verdict on the condemnations of 1270 and 1277, against Pierre Duhem.",
+        "whyItMatters": "The essential Y for a 1277 ID: not the birth of modern science (Duhem) but a conservative backlash revealing how far philosophy's claims had already reached."
+      }
+    ],
+    "beforeYouRead": [
+      "If the early Middle Ages were “dark,” how did Roman scientific texts survive at all?",
+      "Why might a devout 12th-century Christian insist on natural rather than miraculous explanations of Genesis?",
+      "Which Greek and Arabic texts reached Latin Europe, through whom, and why those texts first?",
+      "Aristotle was banned at Paris in 1210 but required there by 1255—what changed?",
+      "Was the Condemnation of 1277 good or bad for natural philosophy—and how would you decide?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What does Lindberg identify as the most important contribution of the Carolingian period?",
+        "a": "The collection, correction, and copying of books in the classical tradition under Alcuin—our earliest known copies of most Roman scientific texts are Carolingian—together with new cathedral and monastic schools and the spread of literacy. Its significance lay in preservation, not novelty.",
+        "pages": "196–198"
+      },
+      {
+        "q": "How did Gerbert of Aurillac come into contact with Arabic science, and what did he do with it?",
+        "a": "In 967 he studied mathematics in Catalonia, which was receiving Arabic texts from al-Andalus (e.g., through Hasdāy ben Shaprūt). Back in France he taught astronomy with globes and armillary spheres and abacus calculation with Arabic numerals, using his church posts—up to the papacy—to promote mathematical science.",
+        "pages": "199–203"
+      },
+      {
+        "q": "How did William of Conches reconcile the search for natural causes with Christian belief?",
+        "a": "He argued that God customarily works through nature, “the instrument of divine operation,” so investigating secondary causes affirms rather than denies the first cause; and that God's ability to do something does not mean he actually did it.",
+        "pages": "212–213"
+      },
+      {
+        "q": "Why did Aristotle's natural philosophy cause trouble when Euclid's *Elements* and Ptolemy's *Almagest* did not? Name the main problem doctrines.",
+        "a": "Technical treatises filled a vacuum and held no theological surprises, but Aristotle's broad philosophy “invaded occupied territory” held by Platonic-Christian thought. Problem doctrines: the eternity of the world, determinism (an uninvolved Prime Mover; astrology vs. free will), and the soul as the body's form—plus Averroes' monopsychism.",
+        "pages": "225–230"
+      },
+      {
+        "q": "Trace how Aristotle's status at Paris changed between 1210 and 1255.",
+        "a": "1210: a council of bishops banned lectures on his natural philosophy in the arts faculty; 1215: renewed by Robert de Courçon; 1231: Gregory IX required the books to be purged first. The bans faded around 1240, and in 1255 the arts faculty made lectures on all known works of Aristotle mandatory.",
+        "pages": "226–228"
+      },
+      {
+        "q": "Contrast Aquinas and Siger of Brabant on the relationship between philosophy and faith.",
+        "a": "Aquinas held that philosophy and theology are distinct but compatible roads to truth, so apparent conflicts signal bad reasoning and must be resolved, with philosophy subordinate. Siger did philosophy without regard to theology and held that properly practiced philosophy reaches necessary conclusions (e.g., an eternal world) contrary to the faith, which he nonetheless affirmed as true.",
+        "pages": "241–244"
+      },
+      {
+        "q": "Why does Lindberg reject Duhem's view of 1277 as “the birth certificate of modern science”?",
+        "a": "In 1277 there was no Aristotelian orthodoxy to shatter; the boundaries between philosophy and theology were still being negotiated. The condemnations mainly reveal a conservative backlash—“a victory not for modern science but for conservative thirteenth-century theology”—even though they did encourage non-Aristotelian speculation.",
+        "pages": "247–248"
+      },
+      {
+        "q": "What is the distinction between God's absolute and ordained power, and did stressing it produce experimental science?",
+        "a": "By absolute power God can do anything not involving contradiction; by ordained power he works within the order he chose and consistently maintains it. This preserved omnipotence while guaranteeing a stable nature. Lindberg finds no evidence that it sparked experimentation, which waited until the 17th century.",
+        "pages": "252–253"
+      }
+    ],
+    "bigPicture": [
+      "Science and religion: Lindberg's medieval story is neither warfare nor simple harmony but negotiated subordination (the handmaiden formula), with conflict concentrated on specific Aristotelian doctrines and on philosophy's claims to autonomy. Compare the Galileo affair (Week 10), another dispute over who has authority over which questions.",
+      "Transmission: much Greek science reached Latin Europe through Arabic (the Islamic science of Week 5 → Toledo's translators), and Averroes became “the Commentator.” Knowledge moved through multireligious communities and patrons, not just texts.",
+      "Continuity vs. revolution: universities made Aristotelian natural philosophy the shared framework of educated Europe—the Aristotelian cosmos Copernicus and Galileo would challenge (Kuhn, Week 9). Lindberg's critique of Duhem bears directly on whether the Scientific Revolution had medieval roots.",
+      "Historiography: Lindberg rejects the humanist “Dark Ages” label and warns against judging the 12th century by modern categories (theology “intruding” on science)—a lesson in avoiding Whig history (Week 2).",
+      "Institutions: cathedral schools, guild-universities, mendicant orders, and patrons (popes, kings, bishops) shaped which knowledge survived and how conflicts played out."
+    ],
+    "examAngles": [
+      "Likely IDs: Condemnation of 1277 (Tempier), Thomas Aquinas, handmaiden of theology, translation movement / Gerard of Cremona, medieval universities, Siger of Brabant, Roger Bacon, Albert the Great, Gerbert, 12th-century naturalism / William of Conches, absolute vs. ordained power.",
+      "Essay on whether the medieval church was an enemy of science: use the Paris bans (1210–1231) reversed by 1255, Gregory IX's “useful and useless matter,” masters' freedom (p. 224), and Lindberg's reading of 1277 as conservative backlash rather than suppression of science.",
+      "Essay on continuity vs. revolution: Duhem's “birth certificate” thesis vs. Lindberg; post-1277 speculation about void space and other worlds; yet systematic experiment came only in the 17th century.",
+      "Essay on transmission: Gerbert's Catalonia, Toledo's translators, utility as the motive, and Avicenna vs. Averroes as guides to Aristotle.",
+      "Strong Y-claims to reuse: naturalism was a Christian theological program; the handmaiden ideal could expand philosophy's role (Aquinas); 1277 tells us more about what had already happened than about what came next."
+    ]
+  },
+  "terms": [
+    {
+      "id": "middle-ages",
+      "term": "Middle Ages (and the “Dark Ages” label)",
+      "aka": [
+        "medieval period",
+        "medieval era"
+      ],
+      "category": "concept",
+      "when": "c. 500–1450",
+      "year": 500,
+      "importance": 2,
+      "themes": [
+        "historiography",
+        "continuity-vs-revolution"
+      ],
+      "identification": "The “Middle Ages” is a label coined by 14th–15th-century Italian humanists for a supposedly dark era between antiquity and their own revival. Lindberg dates the period c. 500–1450 and divides it into early (500–1000), transitional (1000–1200), and high/late (1200–1450) phases.",
+      "significance": [
+        {
+          "x": "where the label “Middle Ages” came from",
+          "y": "the idea of a dark middle period was coined by Italian humanists praising their own age, and professional historians have now almost totally abandoned the “dark ages” verdict",
+          "z": "a period's reputation can be the product of later polemic rather than evidence, so judging medieval science by Renaissance or modern standards is Whiggish",
+          "pages": "193"
+        },
+        {
+          "x": "the dates Lindberg assigns to the period",
+          "y": "even its boundaries (c. 500–1450) are “necessarily blurred” because medieval culture appeared and disappeared gradually, at different times in different regions",
+          "z": "periodization is a historian's convenience, so stories of sudden breaks—a ‘fall’ or a ‘revolution’—must be tested against gradual, uneven change",
+          "pages": "193"
+        }
+      ],
+      "keyFacts": [
+        "The idea of the Middle Ages arose among Italian humanists in the 14th and 15th centuries",
+        "Humanists saw a dark middle period between ancient achievement and their own “enlightenment”",
+        "The epithet “dark ages” is now almost totally abandoned by professional historians",
+        "Lindberg's dates: c. 500 (end of Roman civilization in the Latin West) to 1450 (Renaissance under way)",
+        "Subdivisions: early (c. 500–1000), transition (1000–1200), high/late (1200–c. 1450)"
+      ],
+      "keywords": [
+        [
+          "italian humanists",
+          "humanist"
+        ],
+        [
+          "dark ages",
+          "dark"
+        ],
+        [
+          "500"
+        ],
+        [
+          "1450"
+        ],
+        [
+          "1000",
+          "1200"
+        ],
+        [
+          "gradual",
+          "blurred"
+        ]
+      ],
+      "related": [
+        "whig-history",
+        "carolingian-renaissance",
+        "pierre-duhem"
+      ],
+      "pitfalls": [
+        "Don't use “Dark Ages” as a neutral description: Lindberg treats it as a humanist prejudice that historians have almost totally abandoned."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "193"
+        }
+      ]
+    },
+    {
+      "id": "charlemagne",
+      "term": "Charlemagne",
+      "aka": [
+        "Charles the Great"
+      ],
+      "category": "person",
+      "when": "r. 768–814",
+      "year": 768,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "science-and-religion"
+      ],
+      "identification": "Frankish king (inherited 768, d. 814) whose Carolingian Empire covered most of western continental Europe. To raise clerical literacy he ordered the creation of cathedral and monastic schools and gathered scholars such as Alcuin at court, launching the Carolingian revival of learning.",
+      "significance": [
+        {
+          "x": "the motives behind Charlemagne's educational edict",
+          "y": "a campaign aimed mainly at raising the low level of clerical literacy nonetheless welcomed the natural sciences, especially astronomy for timekeeping and the Easter calendar",
+          "z": "it shows early medieval science growing inside religious institutions as a useful servant of the church rather than being suppressed by it",
+          "pages": "195–196"
+        },
+        {
+          "x": "the portrait of Charlemagne as a student of astronomy by his biographer Einhard",
+          "y": "the most powerful ruler in the West reportedly studied rhetoric, dialectic, arithmetic and especially astronomy with Alcuin, though Lindberg warns the account is “doubtless inflated”",
+          "z": "royal patronage made learning prestigious, and Lindberg's caution models how historians must read flattering sources critically",
+          "pages": "194–195"
+        }
+      ],
+      "keyFacts": [
+        "Inherited the Frankish kingdom in 768; died 814",
+        "Carolingian Empire: all of western continental Europe except Spain, Scandinavia, and southern Italy—the first serious centralized government in the West since Rome",
+        "Biographer Einhard (ca. 770–840): studied grammar with Peter of Pisa and other arts with Alcuin",
+        "Ordered the creation of cathedral and monastic schools to improve clerical education",
+        "Appointed many court scholars as bishops and abbots to advance educational reform",
+        "His grandson Charles the Bald patronized John Scotus Eriugena"
+      ],
+      "keywords": [
+        [
+          "768",
+          "814"
+        ],
+        [
+          "clerical literacy",
+          "clergy",
+          "clerical education"
+        ],
+        [
+          "cathedral schools",
+          "monastic schools",
+          "monastery schools"
+        ],
+        [
+          "alcuin"
+        ],
+        [
+          "einhard"
+        ],
+        [
+          "carolingian"
+        ]
+      ],
+      "related": [
+        "alcuin",
+        "carolingian-renaissance",
+        "computus",
+        "cathedral-schools"
+      ],
+      "pitfalls": [
+        "The revival's main goal was clerical literacy, not science; astronomy and computus were welcomed for their religious uses."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "194–198"
+        }
+      ]
+    },
+    {
+      "id": "carolingian-renaissance",
+      "term": "Carolingian Reforms (Carolingian Renaissance)",
+      "aka": [
+        "Carolingian revival",
+        "Carolingian reforms",
+        "Carolingian Renaissance"
+      ],
+      "category": "event",
+      "when": "late 8th–9th centuries",
+      "year": 800,
+      "importance": 3,
+      "themes": [
+        "transmission-and-translation",
+        "continuity-vs-revolution",
+        "patronage-and-institutions"
+      ],
+      "identification": "Revival of schooling and scholarship under Charlemagne and his successors (late 8th–9th centuries), directed by Alcuin: cathedral and monastic schools were mandated, and the Bible, church fathers, and classical authors were collected, corrected, and copied. Astronomy drew on Macrobius, Martianus Capella, Calcidius, and Pliny.",
+      "significance": [
+        {
+          "x": "the actual scientific content of Carolingian astronomy",
+          "y": "nothing in it was a “revolutionary leap forward”; its value lay in recovering and preserving classical learning, founding schools, spreading literacy, and diagramming planetary phenomena",
+          "z": "it shows that preservation and transmission, not just discovery, belong to the history of science—this groundwork made the 11th–13th-century recovery possible",
+          "pages": "197–198"
+        },
+        {
+          "x": "the manuscript copying organized under Alcuin",
+          "y": "our earliest known copies of most Roman scientific and literary texts (and Latin translations of Greek texts) date from the Carolingian period",
+          "z": "the supposedly “dark” early Middle Ages turn out to be the channel through which much of the classical scientific heritage survived",
+          "pages": "196"
+        },
+        {
+          "x": "the diagrams Carolingian scholars drew of planetary motions",
+          "y": "scholars lacking higher mathematics illustrated their sources geometrically—eccentric circles for Pliny's planetary apsides, sun-circling paths for Martianus Capella's Mercury and Venus—to make the cosmos intelligible",
+          "z": "it reveals active engagement with cosmological models, not mere passive copying, in an era often dismissed as scientifically empty",
+          "pages": "197"
+        }
+      ],
+      "keyFacts": [
+        "Charlemagne's edict mandated cathedral and monastery schools",
+        "Alcuin (ca. 730–804) directed the collecting, correcting, and copying of books",
+        "Earliest known copies of most Roman scientific texts are Carolingian",
+        "Four authoritative astronomy sources: Macrobius, Martianus Capella, Calcidius (on the *Timaeus*), and Pliny's *Natural History*",
+        "Universal agreement that the earth is spherical; Martianus reports Eratosthenes' measurement",
+        "Martianus gave Mercury and Venus circumsolar paths; only Pliny discussed epicycles and eccentrics",
+        "John Scotus Eriugena (fl. 850–75), Irish scholar at Charles the Bald's court, shows the reforms' benefits"
+      ],
+      "keywords": [
+        [
+          "charlemagne"
+        ],
+        [
+          "alcuin"
+        ],
+        [
+          "copying",
+          "copied",
+          "manuscripts"
+        ],
+        [
+          "cathedral",
+          "monastic schools",
+          "monastery schools"
+        ],
+        [
+          "computus",
+          "easter"
+        ],
+        [
+          "preservation",
+          "recovery",
+          "preserve"
+        ],
+        [
+          "clerical literacy"
+        ]
+      ],
+      "related": [
+        "charlemagne",
+        "alcuin",
+        "computus",
+        "martianus-capella",
+        "macrobius",
+        "calcidius",
+        "pliny-the-elder"
+      ],
+      "pitfalls": [
+        "Lindberg claims no scientific innovation for this period; its value is preservation, schooling, and literacy.",
+        "Early medieval scholars did not think the earth was flat: the Carolingian sources universally agreed it was spherical."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "194–199"
+        }
+      ]
+    },
+    {
+      "id": "alcuin",
+      "term": "Alcuin of York",
+      "aka": [
+        "Alcuin",
+        "Alcuin of Britain"
+      ],
+      "category": "person",
+      "when": "ca. 730–804",
+      "year": 730,
+      "importance": 2,
+      "themes": [
+        "transmission-and-translation",
+        "patronage-and-institutions"
+      ],
+      "identification": "English scholar (ca. 730–804), headmaster of the cathedral school at York, whom Charlemagne brought to court to direct his educational reforms; later abbot of St. Martin of Tours. Heir to Irish scholarship reaching back to Bede, he led the Carolingian collecting and copying of books.",
+      "significance": [
+        {
+          "x": "the book-copying program Alcuin directed for Charlemagne",
+          "y": "a churchman formed in cathedral-school and Irish monastic learning organized the copying not only of the Bible and church fathers but also of classical authors",
+          "z": "it undercuts the image of a church hostile to pagan learning: church institutions were the main preservers of classical science",
+          "pages": "196"
+        },
+        {
+          "x": "how Charlemagne deployed Alcuin and other court scholars",
+          "y": "he made many of them bishops and abbots—Alcuin became abbot of St. Martin of Tours—so church offices became the machinery of educational reform",
+          "z": "learning and the church were institutionally fused in the early Middle Ages, so science naturally took the role of theology's handmaiden",
+          "pages": "195–196"
+        }
+      ],
+      "keyFacts": [
+        "Headmaster of the cathedral school at York (England)",
+        "Einhard calls him “the most learned man in the entire world”",
+        "Taught Charlemagne rhetoric, dialectic, astronomy, and arithmetic",
+        "Advisor and director of Charlemagne's educational effort",
+        "Later abbot of the monastery of St. Martin of Tours",
+        "Traced his intellectual lineage directly back to Bede, via Irish scholarship"
+      ],
+      "keywords": [
+        [
+          "york"
+        ],
+        [
+          "charlemagne"
+        ],
+        [
+          "copying",
+          "copied",
+          "books"
+        ],
+        [
+          "tours",
+          "abbot"
+        ],
+        [
+          "bede"
+        ],
+        [
+          "730",
+          "804"
+        ]
+      ],
+      "related": [
+        "charlemagne",
+        "carolingian-renaissance",
+        "bede"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "194–196"
+        }
+      ]
+    },
+    {
+      "id": "computus",
+      "term": "Computus",
+      "aka": [
+        "computistics",
+        "Easter calculation"
+      ],
+      "category": "method",
+      "when": "early Middle Ages; prominent in the Carolingian period",
+      "year": 800,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "mathematics-and-nature",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "The medieval science of calendar calculation: rules and tables for fixing the date of Easter (the first Sunday after the first full moon after the spring equinox) and other feasts, which church councils required to be celebrated on the same day throughout Christendom.",
+      "significance": [
+        {
+          "x": "why Carolingian scholars cultivated astronomy",
+          "y": "the church's practical needs—monastic prayer times and above all a uniform Easter date—turned calendar calculation into a serious exercise in astronomical computation and table-making",
+          "z": "it shows religion sustaining rather than stifling science, in exactly the useful, subordinate role the handmaiden ideal prescribed",
+          "pages": "196"
+        },
+        {
+          "x": "astronomy's place in the medieval university curriculum",
+          "y": "astronomy was cultivated more than arithmetic or geometry because it served the religious calendar and supplied the theory behind astrology, often linked to medicine",
+          "z": "utility to religion and medicine decided which mathematical sciences flourished—the same argument Roger Bacon later used to defend the new learning",
+          "pages": "223, 236"
+        }
+      ],
+      "keyFacts": [
+        "Developed as rules for determining the date of Easter and other religious feasts",
+        "Easter: the first Sunday after the first full moon after the spring equinox",
+        "Church councils mandated the same date throughout Christendom",
+        "Required calculation and the construction and use of computus tables, well in advance",
+        "Related task: monastic timekeeping by the sun by day and certain stars by night",
+        "Roger Bacon later argued astronomy is essential for establishing the religious calendar"
+      ],
+      "keywords": [
+        [
+          "easter"
+        ],
+        [
+          "calendar",
+          "calendric",
+          "calendrical"
+        ],
+        [
+          "full moon",
+          "equinox"
+        ],
+        [
+          "tables"
+        ],
+        [
+          "timekeeping",
+          "monastic"
+        ],
+        [
+          "church councils",
+          "christendom"
+        ]
+      ],
+      "related": [
+        "carolingian-renaissance",
+        "handmaiden-of-theology",
+        "bede",
+        "roger-bacon"
+      ],
+      "pitfalls": [
+        "Computus is not astrology: it is calendar calculation for fixing religious feasts."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "196, 223, 236"
+        }
+      ]
+    },
+    {
+      "id": "gerbert-of-aurillac",
+      "term": "Gerbert of Aurillac (Pope Sylvester II)",
+      "aka": [
+        "Gerbert",
+        "Pope Sylvester II",
+        "Sylvester II"
+      ],
+      "category": "person",
+      "when": "ca. 945–1003",
+      "year": 945,
+      "importance": 3,
+      "themes": [
+        "transmission-and-translation",
+        "mathematics-and-nature",
+        "patronage-and-institutions"
+      ],
+      "identification": "French monk (ca. 945–1003) who studied mathematics in Catalonia from 967, taught at the cathedral school of Reims, and became Pope Sylvester II in 999. He was the first important northern European conduit of Arabic-influenced mathematics and astronomy: the abacus with Arabic numerals and armillary-sphere teaching.",
+      "significance": [
+        {
+          "x": "the study trip Gerbert made to Catalonia in 967",
+          "y": "the supposed backwater of Catalonia was in fact receiving Arabic science from al-Andalus—texts like Dunāsh ibn Tamīm's armillary-sphere treatise, carried north via the Jewish courtier Hasdāy",
+          "z": "the first scientifically important Latin contact with Islamic science ran through a multireligious Spanish network, beginning the recovery of the “thick” classical tradition",
+          "pages": "199–202"
+        },
+        {
+          "x": "the career that took Gerbert from humble monk to Pope Sylvester II",
+          "y": "the West's leading promoter of Arabic-influenced mathematics rose through cathedral school, abbacy, and archbishoprics to the papacy with imperial patronage",
+          "z": "the church hierarchy itself carried new science: Gerbert used his posts “to advance the cause of mathematical science in the West”",
+          "pages": "199, 203"
+        },
+        {
+          "x": "the teaching methods Gerbert brought back from Spain",
+          "y": "he was the first northern European known to teach astronomy with globes and armillary spheres, and he taught abacus calculation using Arabic numerals",
+          "z": "transmission involved instruments and pedagogy, not just texts, so practical tools were carriers of cross-cultural knowledge",
+          "pages": "201–203"
+        }
+      ],
+      "keyFacts": [
+        "Monk of Saint-Géraud at Aurillac (south-central France); born in humble circumstances",
+        "967: went to Vich in Catalonia to study mathematics with Atto, bishop of Vich (about three years in Spain)",
+        "Student, then headmaster, at the cathedral school of Reims; lectured on logic (Aristotle, Cicero, Porphyry, Boethius)",
+        "Abbot of Bobbio, archbishop of Reims, archbishop of Ravenna; Pope Sylvester II (999) through his patron Otto III",
+        "Adopted Dunāsh ibn Tamīm's program of teaching astronomy with globes and armillary spheres",
+        "Taught multiplication and division on the abacus with Arabic numerals",
+        "Lindberg: his fame rests on the mathematical quadrivium"
+      ],
+      "keywords": [
+        [
+          "sylvester ii",
+          "pope"
+        ],
+        [
+          "catalonia",
+          "vich",
+          "spain"
+        ],
+        [
+          "reims"
+        ],
+        [
+          "arabic numerals",
+          "abacus"
+        ],
+        [
+          "armillary sphere",
+          "armillary"
+        ],
+        [
+          "quadrivium",
+          "mathematics"
+        ],
+        [
+          "967",
+          "999"
+        ]
+      ],
+      "related": [
+        "quadrivium",
+        "latin-translation-movement",
+        "cathedral-schools",
+        "boethius",
+        "carolingian-renaissance"
+      ],
+      "pitfalls": [
+        "Gerbert's contact with Arabic science came through Catalonia in the 960s, not Toledo (which fell to Christians only in 1085).",
+        "Catalonia was not an isolated backwater: recent research shows regular exchange with al-Andalus."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "199–203, 205, 215"
+        }
+      ]
+    },
+    {
+      "id": "cathedral-schools",
+      "term": "Cathedral Schools (urban schools of the 11th–12th centuries)",
+      "aka": [
+        "urban schools",
+        "twelfth-century schools"
+      ],
+      "category": "institution",
+      "when": "11th–12th centuries",
+      "year": 1100,
+      "importance": 2,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility"
+      ],
+      "identification": "Schools attached to cathedrals (and other urban schools) that eclipsed rural monastic schools as Europe reurbanized in the 11th–12th centuries—Laon, Reims, Chartres, Orléans, Paris. They broadened the curriculum (logic, quadrivium, theology, law, medicine) for ambitious students headed for careers in church and state.",
+      "significance": [
+        {
+          "x": "the timing of the urban schools' rise",
+          "y": "the revival of learning followed political stability, new farm technology, and a population boom: as Europe reurbanized, education moved from isolated rural monasteries to city schools",
+          "z": "intellectual change here has material and social causes—as Lindberg notes, “a close relationship exists between education and urbanization”",
+          "pages": "203–205"
+        },
+        {
+          "x": "the image of “dwarfs standing on the shoulders of giants” used by Bernard of Chartres",
+          "y": "twelfth-century masters credited their insight not to individual brilliance but to mastery of the recovered classics, read alongside the Bible and church fathers",
+          "z": "it reveals an ideal of progress through recovering ancient authority, with pagan and Christian sources assumed to be compatible",
+          "pages": "206"
+        },
+        {
+          "x": "the schools' “rationalistic” turn",
+          "y": "the confidence that brought accounting and auditing to commerce and government—a “managerial revolution”—also led masters to apply philosophical method to theology",
+          "z": "the 13th-century faith-reason crisis grew out of broad social trends, not simply from imported pagan books",
+          "pages": "206"
+        }
+      ],
+      "keyFacts": [
+        "Laon had a significant cathedral school by 850; Gerbert studied and taught at Reims",
+        "12th century: Chartres, Orléans, and Paris led in the liberal arts",
+        "Chartres was the most famous, though its preeminence has been questioned",
+        "Outside France: Bologna (law, private teachers) and Oxford (which had no cathedral)",
+        "Schools could be migratory, following a charismatic master",
+        "Main natural-philosophy texts: Martianus Capella, Macrobius, and Calcidius's *Timaeus*"
+      ],
+      "keywords": [
+        [
+          "urbanization",
+          "urban",
+          "cities"
+        ],
+        [
+          "chartres"
+        ],
+        [
+          "laon",
+          "reims",
+          "paris"
+        ],
+        [
+          "monastic",
+          "monastery"
+        ],
+        [
+          "dwarfs",
+          "shoulders of giants"
+        ],
+        [
+          "population"
+        ],
+        [
+          "curriculum"
+        ]
+      ],
+      "related": [
+        "universities",
+        "twelfth-century-naturalism",
+        "anselm-of-canterbury",
+        "peter-abelard",
+        "gerbert-of-aurillac"
+      ],
+      "pitfalls": [
+        "Don't assume Chartres was unquestionably the center: Lindberg notes its preeminence has been called into question, and Paris flourished at the same time."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "203–209"
+        }
+      ]
+    },
+    {
+      "id": "anselm-of-canterbury",
+      "term": "Anselm of Canterbury",
+      "aka": [
+        "Anselm of Bec",
+        "Anselm of Bec and Canterbury"
+      ],
+      "category": "person",
+      "when": "1033–1109",
+      "year": 1033,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "Theologian of Bec and Canterbury (1033–1109) who, though perfectly orthodox, explored what unaided reason could achieve in theology. His “ontological proof” of God's existence relies on no biblical authority, part of the 11th–12th-century schools' rationalistic turn.",
+      "significance": [
+        {
+          "x": "the purpose of Anselm's ontological proof",
+          "y": "he used reason not from doubt but to buttress doctrine and convince nonbelievers—yet “if reason can prove theological claims, presumably it can also disprove them”",
+          "z": "a pious, constructive project planted the faith-versus-reason problem that would erupt once Aristotle's works arrived",
+          "pages": "207"
+        },
+        {
+          "x": "the longer history of Christian uses of reason behind Anselm's work",
+          "y": "applying logic to theology was not new (Boethius had done it); what changed was how far 11th–12th-century theologians would push philosophical method",
+          "z": "the “rationalistic turn” was a shift of degree within Christian scholarship, not an attack on it from outside",
+          "pages": "206–207"
+        }
+      ],
+      "keyFacts": [
+        "Lived 1033–1109; associated with Bec and Canterbury",
+        "Perfectly orthodox in his theological beliefs",
+        "Best known for the “ontological proof” of God's existence",
+        "The proof places no reliance on biblical authority",
+        "Aimed to buttress doctrines and make them evident to nonbelievers",
+        "Abelard extended the rationalist program Anselm began"
+      ],
+      "keywords": [
+        [
+          "ontological proof",
+          "ontological"
+        ],
+        [
+          "existence of god",
+          "proof of god"
+        ],
+        [
+          "unaided reason",
+          "reason"
+        ],
+        [
+          "biblical authority",
+          "without scripture"
+        ],
+        [
+          "disprove"
+        ],
+        [
+          "1033",
+          "1109"
+        ]
+      ],
+      "related": [
+        "peter-abelard",
+        "cathedral-schools",
+        "boethius",
+        "thomas-aquinas"
+      ],
+      "pitfalls": [
+        "Anselm was not a skeptic: he reasoned in order to support doctrines he already held."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "206–209"
+        }
+      ]
+    },
+    {
+      "id": "peter-abelard",
+      "term": "Peter Abelard",
+      "aka": [
+        "Abelard"
+      ],
+      "category": "person",
+      "when": "ca. 1079–ca. 1142",
+      "year": 1079,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "Brilliant, abrasive teacher (ca. 1079–ca. 1142) in the schools of northern France, including Paris and Laon, who extended Anselm's rationalism. His *Sic et non* (“Yes and No”) assembled conflicting opinions of the church fathers as problems for philosophical investigation; he was twice condemned.",
+      "significance": [
+        {
+          "x": "the method of Abelard's *Sic et non*",
+          "y": "by setting church fathers against one another, he turned conflicting authorities into problems for philosophical investigation—in Lindberg's phrase, “the road to belief passes through doubt”",
+          "z": "it shows critical scrutiny of authority arising within Christian scholarship, not from opponents of the faith",
+          "pages": "208"
+        },
+        {
+          "x": "the attacks on Abelard by Bernard of Clairvaux",
+          "y": "although Abelard refused to be “an Aristotle if it meant cutting [himself] off from Christ,” conservatives still saw him as a dangerous champion of philosophical method",
+          "z": "the conflict was between rival Christian views of reason's proper place, previewing the 13th-century struggles over Aristotle",
+          "pages": "208–209"
+        }
+      ],
+      "keyFacts": [
+        "Taught in the schools of northern France, including Paris and Laon",
+        "Defended theological positions considered dangerous; twice condemned by religious authorities",
+        "*Sic et non*: a student source book of conflicting patristic opinions",
+        "Would not be a philosopher if it meant rebelling against Paul, nor an Aristotle if it meant cutting himself off from Christ",
+        "Opposed by the monastic reformer Bernard of Clairvaux",
+        "The excitement of teachers like Abelard helped drive the growth of schools into universities"
+      ],
+      "keywords": [
+        [
+          "sic et non",
+          "yes and no"
+        ],
+        [
+          "church fathers",
+          "conflicting opinions"
+        ],
+        [
+          "doubt"
+        ],
+        [
+          "bernard of clairvaux",
+          "bernard"
+        ],
+        [
+          "condemned"
+        ],
+        [
+          "paris"
+        ]
+      ],
+      "related": [
+        "anselm-of-canterbury",
+        "cathedral-schools",
+        "universities"
+      ],
+      "pitfalls": [
+        "Abelard intended to reason in support of the faith; his critics, not Abelard, framed him as a threat."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "207–209, 218"
+        }
+      ]
+    },
+    {
+      "id": "timaeus",
+      "term": "Timaeus (Plato)",
+      "aka": [
+        "Plato's Timaeus",
+        "Calcidius's Timaeus"
+      ],
+      "category": "text",
+      "when": "c. 360 BCE; central text of the 12th-century schools via Calcidius's 4th-century Latin",
+      "year": -360,
+      "importance": 2,
+      "themes": [
+        "cosmology",
+        "science-and-religion",
+        "transmission-and-translation"
+      ],
+      "identification": "Plato's dialogue on the formation of the cosmos by a divine craftsman (the Demiurge). Available in Latin through Calcidius's translation and commentary, it became the central text of 12th-century natural philosophy, which had a Platonic tilt because few of Aristotle's works were yet available.",
+      "significance": [
+        {
+          "x": "the place of Plato's *Timaeus* in twelfth-century natural philosophy",
+          "y": "because few Aristotelian works were yet available, a pagan creation story became the central text for interpreting Genesis and shaped the century's agenda",
+          "z": "it shows how the accident of which texts existed in Latin set the direction of medieval science—Platonic in the 12th century, Aristotelian in the 13th",
+          "pages": "209–210"
+        },
+        {
+          "x": "the *Timaeus*'s account of the Demiurge delegating creation to the celestial gods",
+          "y": "this passage, with the macrocosm–microcosm analogy and newly translated Arabic works, helped restore astrology to quasi-respectability as a study of natural forces",
+          "z": "one classical text could legitimize a practice that church fathers like Augustine had condemned",
+          "pages": "214"
+        }
+      ],
+      "keyFacts": [
+        "An account of the formation of the cosmos by the divine craftsman (Demiurge)",
+        "Read in Latin through Calcidius's translation and commentary (4th century)",
+        "Offered the most coherent cosmological and physical discussion available in the 12th century",
+        "Used to elucidate the Genesis account of creation (e.g., by Thierry of Chartres)",
+        "Made humans part of the natural order; supported the macrocosm–microcosm analogy",
+        "Platonism retreated before an “Aristotelian onslaught” in the 13th century"
+      ],
+      "keywords": [
+        [
+          "plato"
+        ],
+        [
+          "calcidius",
+          "chalcidius"
+        ],
+        [
+          "demiurge",
+          "divine craftsman",
+          "craftsman"
+        ],
+        [
+          "genesis",
+          "creation"
+        ],
+        [
+          "twelfth century",
+          "12th century"
+        ],
+        [
+          "platonic",
+          "platonism"
+        ]
+      ],
+      "related": [
+        "plato",
+        "calcidius",
+        "thierry-of-chartres",
+        "twelfth-century-naturalism",
+        "astrology"
+      ],
+      "pitfalls": [
+        "In the 12th century the *Timaeus*, not Aristotle, dominated natural philosophy; Aristotle's physical works arrived only toward the century's end."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "197, 206, 209–215"
+        }
+      ]
+    },
+    {
+      "id": "thierry-of-chartres",
+      "term": "Thierry of Chartres",
+      "category": "person",
+      "when": "12th century (d. after 1156)",
+      "year": 1140,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "cosmology"
+      ],
+      "identification": "Internationally renowned 12th-century teacher at Chartres and perhaps Paris (d. after 1156) who wrote a commentary on the six days of creation, reading Platonic cosmology (with Aristotelian and Stoic pieces) into Genesis: God created the four elements in the first instant, and everything after unfolded naturally.",
+      "significance": [
+        {
+          "x": "the natural explanation Thierry gave for the six days of creation",
+          "y": "a devout commentator explained Genesis through elements, heat, and vapor—even forming the stars from water—confining direct divine action to the first instant",
+          "z": "naturalism emerged inside biblical commentary as a theological project, not as an attack on faith",
+          "pages": "210"
+        },
+        {
+          "x": "the claim by Thierry that “the creation of number is the creation of things”",
+          "y": "twelfth-century mathematics served metaphysics and theology—the relation of 1 to other numbers mirrored divine unity and created multiplicity—not the quantification of nature",
+          "z": "it warns against assuming Platonic mathematics led straight to modern mathematical physics; broader uses awaited the Greek and Arabic translations",
+          "pages": "214–215"
+        }
+      ],
+      "keyFacts": [
+        "Teacher of international renown at Chartres and (perhaps) Paris; died after 1156",
+        "Wrote a commentary on the six days of creation",
+        "The four elements were created by God in the first instant of time",
+        "Rotating fire made day and night (day 1); vapors formed the “waters above the firmament” (day 2)",
+        "Celestial bodies formed of water (day 4); heated land and waters brought forth life (days 5–6)",
+        "Even Adam and Eve required no miraculous intervention; Stoic “seminal causes” came via Augustine",
+        "Wrote that “the creation of number is the creation of things”"
+      ],
+      "keywords": [
+        [
+          "six days",
+          "genesis",
+          "creation"
+        ],
+        [
+          "four elements",
+          "elements"
+        ],
+        [
+          "first instant"
+        ],
+        [
+          "natural",
+          "naturalism"
+        ],
+        [
+          "chartres"
+        ],
+        [
+          "seminal causes"
+        ]
+      ],
+      "related": [
+        "twelfth-century-naturalism",
+        "timaeus",
+        "william-of-conches",
+        "four-elements"
+      ],
+      "pitfalls": [
+        "Thierry did not deny creation: he made God's initial act the source of the natural order that then unfolded."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "210, 214–215"
+        }
+      ]
+    },
+    {
+      "id": "twelfth-century-naturalism",
+      "term": "Twelfth-Century Naturalism",
+      "aka": [
+        "naturalism",
+        "twelfth-century naturalists"
+      ],
+      "category": "concept",
+      "when": "12th century",
+      "year": 1130,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "what-is-science",
+        "cosmology"
+      ],
+      "identification": "Outlook of 12th-century natural philosophers—Thierry of Chartres, William of Conches, Adelard of Bath, Bernard Sylvester, and others—who saw nature as an autonomous, rational order acting by its own principles, and pushed natural (secondary) causes to their explanatory limit before appealing to God or miracles.",
+      "significance": [
+        {
+          "x": "who championed naturalism and why",
+          "y": "it came from Christian scholars in cathedral schools who argued that God customarily works through nature, so seeking secondary causes affirms the first cause",
+          "z": "it challenges any simple science-versus-religion story: the drive for natural explanation was itself a theological position",
+          "pages": "210–213"
+        },
+        {
+          "x": "how contemporaries perceived the naturalists",
+          "y": "critics saw not theology intruding on science but philosophy intruding on theology—philosophy threatening to “throw off her handmaiden status”",
+          "z": "it warns against reading modern categories into the past and explains why the later Aristotle debates became so heated",
+          "pages": "213"
+        },
+        {
+          "x": "the safeguards naturalists built around miracles",
+          "y": "they separated what God could do from what he chose to do—he could make any world but made this one and does not meddle—and built miracles into creation",
+          "z": "this distinction became crucial in 13th–14th-century thought, anticipating the absolute/ordained power formula",
+          "pages": "212–213"
+        }
+      ],
+      "keyFacts": [
+        "Nature seen as “an autonomous, rational entity, which proceeds without interference according to its own principles”",
+        "Proponents: Thierry of Chartres, William of Conches, Adelard of Bath, Honorius of Autun, Bernard Sylvester, Clarembald of Arras",
+        "Adelard: refer a matter to God only when “human knowledge completely fails”",
+        "Andrew of St. Victor: resort to miracles only when an event admits no natural explanation",
+        "Inspired by Plato's *Timaeus*; its seeds later “blossomed” under Aristotle",
+        "Linked to the macrocosm–microcosm analogy and a revived, naturalistic astrology"
+      ],
+      "keywords": [
+        [
+          "secondary causes",
+          "natural causes"
+        ],
+        [
+          "autonomous",
+          "natural order",
+          "natural law"
+        ],
+        [
+          "william of conches"
+        ],
+        [
+          "thierry"
+        ],
+        [
+          "miracles",
+          "miracle"
+        ],
+        [
+          "handmaiden"
+        ],
+        [
+          "timaeus",
+          "platonic"
+        ]
+      ],
+      "related": [
+        "william-of-conches",
+        "thierry-of-chartres",
+        "adelard-of-bath",
+        "timaeus",
+        "handmaiden-of-theology",
+        "astrology"
+      ],
+      "pitfalls": [
+        "Naturalism did not deny God or miracles; it held that God usually acts through nature.",
+        "Lindberg stresses that contemporaries feared philosophy intruding on theology, not the reverse."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "209–215, 231"
+        }
+      ]
+    },
+    {
+      "id": "william-of-conches",
+      "term": "William of Conches",
+      "category": "person",
+      "when": "12th century (d. after 1154)",
+      "year": 1140,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "what-is-science"
+      ],
+      "identification": "Twelfth-century natural philosopher (d. after 1154) who studied and taught at Chartres and/or Paris and tutored the future King Henry II of England. In his *Philosophy of the World* he built a Platonic cosmology and attacked those who invoke God directly instead of seeking natural causes.",
+      "significance": [
+        {
+          "x": "the attack William launched on critics who prefer “that we believe like peasants”",
+          "y": "a 12th-century Christian scholar accused his critics, not himself, of ignorance, insisting “the cause of everything is to be sought” while they branded investigators heretics",
+          "z": "arguments for free inquiry into nature were made inside the church, centuries before the Scientific Revolution",
+          "pages": "212"
+        },
+        {
+          "x": "the insistence of William of Conches that “I take nothing away from God”",
+          "y": "he defended natural explanation theologically: God made things through nature, “the instrument of divine operation,” so studying nature reveals divine power, wisdom, and goodness",
+          "z": "his naturalism was itself a religious program, complicating any simple science-versus-religion narrative",
+          "pages": "213"
+        }
+      ],
+      "keyFacts": [
+        "Died after 1154; studied and taught at Chartres or Paris or both",
+        "Joined the household of Geoffrey Plantagenet; tutored the future King Henry II of England",
+        "*Philosophy of the World*: an elaborate cosmology and physics on Platonic principles",
+        "Attacked those who “prefer that we believe like peasants”",
+        "Distinguished what God could do from what God actually did",
+        "Called nature “the instrument of divine operation”"
+      ],
+      "keywords": [
+        [
+          "philosophy of the world",
+          "philosophia mundi"
+        ],
+        [
+          "peasants"
+        ],
+        [
+          "natural causes",
+          "secondary causes"
+        ],
+        [
+          "instrument of divine operation",
+          "instrument"
+        ],
+        [
+          "heretic"
+        ],
+        [
+          "chartres"
+        ]
+      ],
+      "related": [
+        "twelfth-century-naturalism",
+        "thierry-of-chartres",
+        "adelard-of-bath",
+        "timaeus"
+      ],
+      "pitfalls": [
+        "William did not deny divine agency; he argued that God customarily works through natural powers."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "210–213, 231"
+        }
+      ]
+    },
+    {
+      "id": "adelard-of-bath",
+      "term": "Adelard of Bath",
+      "category": "person",
+      "when": "fl. 1116–42",
+      "year": 1116,
+      "importance": 1,
+      "themes": [
+        "science-and-religion",
+        "what-is-science"
+      ],
+      "identification": "Twelfth-century English natural philosopher (fl. 1116–42) whom Lindberg groups with William of Conches among the naturalists. He urged that only when “human knowledge completely fails should the matter be referred to God.”",
+      "significance": [
+        {
+          "x": "the rule Adelard proposed for when to invoke God",
+          "y": "a 12th-century Christian scholar made divine explanation the last resort, to be used only when “human knowledge completely fails”",
+          "z": "it marks a methodological turn toward natural explanation within Christian thought, foreshadowing later disputes over philosophy's autonomy",
+          "pages": "212"
+        }
+      ],
+      "keyFacts": [
+        "Flourished 1116–42",
+        "Listed with William of Conches, Honorius of Autun, Bernard Sylvester, and Clarembald of Arras among the naturalists",
+        "Wrote general treatises on natural philosophy",
+        "Only when “human knowledge completely fails should the matter be referred to God”",
+        "Made the same point as William of Conches at about the same time"
+      ],
+      "keywords": [
+        [
+          "human knowledge",
+          "knowledge fails"
+        ],
+        [
+          "completely fails",
+          "last resort"
+        ],
+        [
+          "naturalism",
+          "naturalist",
+          "natural causes"
+        ],
+        [
+          "william of conches"
+        ],
+        [
+          "twelfth century",
+          "12th century",
+          "1116"
+        ]
+      ],
+      "related": [
+        "twelfth-century-naturalism",
+        "william-of-conches",
+        "latin-translation-movement"
+      ],
+      "pitfalls": [
+        "Adelard did not reject God as a cause; he made divine explanation the last resort after natural explanation fails."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "210–212"
+        }
+      ]
+    },
+    {
+      "id": "astrology",
+      "term": "Astrology (medieval)",
+      "category": "concept",
+      "when": "revived in the 12th century; propositions condemned in 1277",
+      "year": 1150,
+      "importance": 2,
+      "themes": [
+        "magic-and-the-occult",
+        "science-and-religion",
+        "cosmology"
+      ],
+      "identification": "The study of celestial influences on earthly things and people. Discredited in the early Middle Ages by church fathers such as Augustine (idolatry, fatalism), it regained quasi-respectability in the 12th century through Platonism and translated Arabic works, though astrological determinism was condemned in 1277.",
+      "significance": [
+        {
+          "x": "why astrology revived among twelfth-century naturalists",
+          "y": "it had nothing to do with the supernatural; it flourished precisely because it explored natural forces linking heaven and earth, backed by the *Timaeus* and Arabic texts",
+          "z": "astrology was part of medieval natural philosophy, so modern science/pseudoscience boundaries are anachronistic here",
+          "pages": "214"
+        },
+        {
+          "x": "the theological objections to astrology",
+          "y": "the issue was determinism, not irrationality: celestial influence on the will threatened the free choice central to Christian teaching on sin and salvation",
+          "z": "church limits targeted specific doctrinal consequences—Bonaventure fought astrological determinism and 1277 condemned propositions on it—not inquiry into celestial influence as such",
+          "pages": "230, 237, 247"
+        },
+        {
+          "x": "astrology's place in the translations and the university curriculum",
+          "y": "early 12th-century translators emphasized astrological works and the mathematics they required, and university astronomy often served as astrology's theoretical basis, frequently linked to medicine",
+          "z": "utility, broadly defined, drove which sciences were transmitted and taught",
+          "pages": "216–217, 223"
+        }
+      ],
+      "keyFacts": [
+        "Augustine attacked astrology as idolatry and for leading to fatalism and denial of free will",
+        "Revived by 12th-century Platonism (the Demiurge delegates creation to the celestial gods) and Arabic texts",
+        "Supported by the macrocosm–microcosm analogy and known links such as the seasons and tides",
+        "John of Seville and Hugh of Santalla translated astrological works in Spain",
+        "Early 12th-century translations emphasized astrology and the mathematics it required",
+        "1277 condemned the claims that the heavens influence the soul and that events repeat every 36,000 years",
+        "Roger Bacon claimed astrology lets us predict the future"
+      ],
+      "keywords": [
+        [
+          "celestial influence",
+          "influences"
+        ],
+        [
+          "augustine"
+        ],
+        [
+          "free will",
+          "determinism",
+          "fatalism"
+        ],
+        [
+          "macrocosm",
+          "microcosm"
+        ],
+        [
+          "natural forces",
+          "naturalistic"
+        ],
+        [
+          "36,000",
+          "36000"
+        ],
+        [
+          "arabic"
+        ]
+      ],
+      "related": [
+        "twelfth-century-naturalism",
+        "timaeus",
+        "augustine",
+        "condemnation-of-1277",
+        "bonaventure",
+        "roger-bacon"
+      ],
+      "pitfalls": [
+        "In Lindberg's account 12th-century astrology was a natural science of celestial forces, not a supernatural art.",
+        "The 1277 objection was to celestial influence on the soul and will, not to celestial influence on bodies."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "213–214, 216–217, 223, 230, 236–237, 247"
+        }
+      ]
+    },
+    {
+      "id": "latin-translation-movement",
+      "term": "Translation movement into Latin (12th century)",
+      "aka": [
+        "twelfth-century translations",
+        "Arabic-Latin translations",
+        "Latin translation movement"
+      ],
+      "category": "event",
+      "when": "10th–13th centuries (peak in the 12th century)",
+      "year": 1140,
+      "importance": 3,
+      "themes": [
+        "transmission-and-translation",
+        "patronage-and-institutions"
+      ],
+      "identification": "The transfer of Greek and Arabic philosophical and scientific texts into Latin, peaking in the 12th century: from Arabic mainly in Spain (Toledo, taken by Christians in 1085), from Greek mainly in Italy and Sicily. Translators included Gerard of Cremona, John of Seville, James of Venice, and later William of Moerbeke.",
+      "significance": [
+        {
+          "x": "the motives that guided what was translated",
+          "y": "the aim was utility: medicine and astronomy first, then astrology and its mathematics, and only later Aristotle's physics and metaphysics—partly to recover the philosophical foundations of medicine and astrology",
+          "z": "practical needs, not disinterested curiosity, pulled Aristotle into Latin Europe",
+          "pages": "217"
+        },
+        {
+          "x": "where and how translation took place",
+          "y": "the Crusades mattered little; Spain was key, where Christians and Jews who had lived under Muslim rule mediated, and foreigners learned Arabic, sometimes translating with bilingual locals",
+          "z": "transmission depended on multicultural communities and local patrons such as Toledo's bishops, not on conquest of the Holy Land",
+          "pages": "216"
+        },
+        {
+          "x": "the sheer scale of the incoming material",
+          "y": "the West's problem flipped from limiting intellectual losses to assimilating “a torrent of new ideas” from cultures it regarded as intellectually superior",
+          "z": "this flood set the 13th-century agenda and created the faith-reason crisis over absorbing pagan and Islamic learning",
+          "pages": "215"
+        }
+      ],
+      "keyFacts": [
+        "Earliest Arabic-Latin translations: 10th-century Spain (mathematics, astrolabe, armillary sphere)",
+        "Constantine the African (fl. 1065–85) at Monte Cassino translated Galenic and Hippocratic medicine from Arabic",
+        "Toledo fell to Christians in 1085; its library was exploited with the bishops' patronage",
+        "Gerard of Cremona (ca. 1114–87) translated 70–80 books, including the *Almagest*",
+        "Greek-Latin: James of Venice (Aristotle); William of Moerbeke (fl. 1260–86) revised and completed the Aristotelian corpus",
+        "Crusades had a minimal impact on translation",
+        "By 1200 major portions of Greek and Arabic learning were in Latin"
+      ],
+      "keywords": [
+        [
+          "toledo"
+        ],
+        [
+          "spain"
+        ],
+        [
+          "arabic"
+        ],
+        [
+          "gerard of cremona",
+          "gerard"
+        ],
+        [
+          "sicily",
+          "italy",
+          "greek"
+        ],
+        [
+          "utility",
+          "useful"
+        ],
+        [
+          "1085"
+        ],
+        [
+          "twelfth century",
+          "12th century"
+        ]
+      ],
+      "related": [
+        "gerard-of-cremona",
+        "gerbert-of-aurillac",
+        "ibn-rushd",
+        "ibn-sina",
+        "almagest",
+        "universities"
+      ],
+      "pitfalls": [
+        "The Crusades were not the main channel: Lindberg says they had minimal impact; Spain and Italy were the centers.",
+        "Not all translation was from Arabic: Greek-to-Latin translation flourished in Italy and Sicily."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "215–218"
+        }
+      ]
+    },
+    {
+      "id": "gerard-of-cremona",
+      "term": "Gerard of Cremona",
+      "category": "person",
+      "when": "ca. 1114–87",
+      "year": 1114,
+      "importance": 3,
+      "themes": [
+        "transmission-and-translation"
+      ],
+      "identification": "Northern Italian scholar (ca. 1114–87), the greatest Arabic-to-Latin translator. He came to Spain in the late 1130s or early 1140s seeking Ptolemy's *Almagest*, found it in Toledo, learned Arabic, and translated it, then produced 70–80 translations, including Euclid, al-Khwārizmī, Aristotle, and Avicenna's *Canon*.",
+      "significance": [
+        {
+          "x": "why Gerard went to Spain",
+          "y": "a Latin scholar could not find Ptolemy's *Almagest* anywhere else and had to learn Arabic in Toledo to obtain and translate it",
+          "z": "much Greek science reached the Latin West through Arabic intermediaries, making Islamic civilization essential to European science",
+          "pages": "216"
+        },
+        {
+          "x": "the range of Gerard's translations",
+          "y": "one translator, perhaps with assistants, supplied 70 or 80 carefully literal translations spanning astronomy, mathematics, optics, Aristotelian natural philosophy, and medicine",
+          "z": "a few translators shaped the shared textbook canon that made the universities' remarkably uniform curriculum possible",
+          "pages": "216–217, 224"
+        }
+      ],
+      "keyFacts": [
+        "Came from northern Italy to Spain in the late 1130s or early 1140s",
+        "Found the *Almagest* in Toledo, stayed to learn Arabic, and translated it",
+        "At least a dozen astronomical texts",
+        "17 works on mathematics and optics, including Euclid's *Elements* and al-Khwārizmī's *Algebra*",
+        "14 works on logic and natural philosophy, including Aristotle's *Physics*, *On the Heavens*, *Meteorology*, *On Generation and Corruption*",
+        "24 medical works, including Avicenna's *Canon of Medicine* and nine Galenic treatises",
+        "A total of 70 or 80 books over 35–40 years"
+      ],
+      "keywords": [
+        [
+          "toledo"
+        ],
+        [
+          "almagest",
+          "ptolemy"
+        ],
+        [
+          "arabic"
+        ],
+        [
+          "70",
+          "80",
+          "seventy"
+        ],
+        [
+          "avicenna",
+          "canon of medicine"
+        ],
+        [
+          "euclid",
+          "elements"
+        ],
+        [
+          "aristotle"
+        ]
+      ],
+      "related": [
+        "latin-translation-movement",
+        "almagest",
+        "ptolemy",
+        "ibn-sina",
+        "al-khwarizmi",
+        "euclid"
+      ],
+      "pitfalls": [
+        "Gerard translated from Arabic, not Greek; a separate Greek-Latin *Almagest* was made in Italy (which came first cannot be determined)."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "216–217"
+        }
+      ]
+    },
+    {
+      "id": "universities",
+      "term": "Medieval Universities",
+      "aka": [
+        "universitas",
+        "medieval university"
+      ],
+      "category": "institution",
+      "when": "Bologna by 1150, Paris by c. 1200, Oxford by 1220",
+      "year": 1150,
+      "importance": 3,
+      "themes": [
+        "patronage-and-institutions",
+        "authority-and-credibility",
+        "transmission-and-translation"
+      ],
+      "identification": "Self-governing guilds (*universitas*) of masters or students that emerged from urban schools—Bologna by 1150, Paris by about 1200, Oxford by 1220. With an arts faculty and higher faculties of law, medicine, and theology, they taught a common Aristotelian curriculum across Europe.",
+      "significance": [
+        {
+          "x": "what the word *universitas* originally meant",
+          "y": "a university was not land, buildings, or even a charter but a guild of people—and owning no real estate let it threaten to move to win concessions",
+          "z": "medieval scholars won autonomy through corporate organization and patronage from popes, emperors, and kings, with surprisingly little interference",
+          "pages": "218–219"
+        },
+        {
+          "x": "the medieval arts curriculum",
+          "y": "arithmetic and geometry got perhaps eight to ten weeks, while Aristotelian natural philosophy became compulsory—no graduate lacked a thorough grounding in it",
+          "z": "universities made Aristotle's natural philosophy, not mathematics, the shared framework of educated Europe—the framework later challenged in the Scientific Revolution",
+          "pages": "223"
+        },
+        {
+          "x": "the stereotype of the medieval professor as a slavish follower of authority",
+          "y": "within broad theological limits masters had remarkable freedom, and almost no philosophical or theological doctrine escaped minute scrutiny and criticism",
+          "z": "it undercuts the warfare picture: in church-protected universities Greek and Arabic science “at last found a secure institutional home”",
+          "pages": "224"
+        }
+      ],
+      "keyFacts": [
+        "*Universitas* = a guild or corporation of masters or students",
+        "Not founded but emerged gradually from schools; charters came after the fact",
+        "Paris: arts faculty (largest; controlled the university) plus law, medicine, and theology",
+        "Students entered at about 14; BA after 3–4 years; MA around 21; in northern Europe matriculation conferred clerical status",
+        "Typical size 200–800 students; Paris may have peaked at 2,500–2,700",
+        "Beyond the MA: medicine 5–6 years, law 7–8, theology 8–16",
+        "*Ius ubique docendi*: a master's right to teach anywhere"
+      ],
+      "keywords": [
+        [
+          "universitas",
+          "guild",
+          "corporation"
+        ],
+        [
+          "paris",
+          "oxford",
+          "bologna"
+        ],
+        [
+          "arts faculty",
+          "faculty of arts"
+        ],
+        [
+          "aristotle",
+          "aristotelian"
+        ],
+        [
+          "patronage",
+          "popes",
+          "privileges"
+        ],
+        [
+          "freedom"
+        ],
+        [
+          "1150",
+          "1200"
+        ]
+      ],
+      "related": [
+        "cathedral-schools",
+        "paris-bans-on-aristotle",
+        "handmaiden-of-theology",
+        "peter-abelard",
+        "liberal-arts",
+        "quadrivium"
+      ],
+      "pitfalls": [
+        "Universities were not founded on a single date by charter; they emerged gradually from schools.",
+        "Most students never took a degree; the great majority dropped out after a year or two."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "218–224"
+        }
+      ]
+    },
+    {
+      "id": "paris-bans-on-aristotle",
+      "term": "Paris Bans on Aristotle (1210–1231)",
+      "aka": [
+        "Condemnation of 1210",
+        "ban of 1210",
+        "prohibition of Aristotle at Paris"
+      ],
+      "category": "event",
+      "when": "1210, 1215, 1231 (fading by c. 1240; reversed in 1255)",
+      "year": 1210,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "patronage-and-institutions",
+        "authority-and-credibility"
+      ],
+      "identification": "Prohibitions on teaching Aristotle's natural philosophy in the Paris arts faculty: by a council of bishops in 1210 after charges of pantheism, renewed by papal legate Robert de Courçon in 1215 and by Pope Gregory IX in 1231 until the books were “examined and purged of all suspected error.”",
+      "significance": [
+        {
+          "x": "the 1231 renewal of the ban by Pope Gregory IX",
+          "y": "the pope called Aristotle's books both useful and dangerous and ordered them purged so they could be studied—but the commission apparently never met, and no purged Aristotle exists",
+          "z": "church policy aimed to domesticate pagan science rather than destroy it, and in practice an uncensored Aristotle prevailed",
+          "pages": "227"
+        },
+        {
+          "x": "the bans' limited scope and short life",
+          "y": "they applied only at Paris (at Oxford no obstacles arose), faded around 1240, and by 1255 the same arts faculty made all known works of Aristotle required",
+          "z": "a famous ‘church versus science’ episode was local and temporary, ending with Aristotle at the center of the curriculum",
+          "pages": "226–228"
+        },
+        {
+          "x": "the reasons the bans lost force",
+          "y": "rivalry mattered: Paris masters feared losing ground and reputation to Oxford, while unbanned logic, available texts, and Averroes' commentaries made Aristotle “unstoppable”",
+          "z": "the outcome was shaped by institutional competition and access to texts, not by doctrine alone",
+          "pages": "227–228"
+        }
+      ],
+      "keyFacts": [
+        "1210: a council of bishops at Paris, reflecting conservative theologians, forbade teaching Aristotle's natural philosophy in the arts faculty",
+        "Trigger: allegations that arts masters taught pantheism under Aristotelian (Avicennan) inspiration",
+        "1215: renewed by the papal legate Robert de Courçon",
+        "1231: Gregory IX—not to be read until “examined and purged of all suspected error”",
+        "Aristotle's logic, and theologians' use of Aristotle, were never banned",
+        "Lectures resumed in the 1240s; Roger Bacon was among the first",
+        "1255: arts-faculty statutes required lectures on all known works of Aristotle"
+      ],
+      "keywords": [
+        [
+          "1210"
+        ],
+        [
+          "1215"
+        ],
+        [
+          "1231",
+          "gregory ix"
+        ],
+        [
+          "pantheism"
+        ],
+        [
+          "purged",
+          "examined and purged"
+        ],
+        [
+          "1255"
+        ],
+        [
+          "natural philosophy",
+          "arts faculty"
+        ]
+      ],
+      "related": [
+        "universities",
+        "condemnation-of-1277",
+        "roger-bacon",
+        "ibn-sina",
+        "ibn-rushd",
+        "handmaiden-of-theology"
+      ],
+      "pitfalls": [
+        "The bans covered only Aristotle's natural philosophy (not his logic) and only at Paris.",
+        "Don't confuse 1210 (a ban on teaching Aristotle) with 1277 (Tempier's 219 condemned propositions)."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "225–228"
+        }
+      ]
+    },
+    {
+      "id": "ibn-rushd",
+      "term": "Averroes (Ibn Rushd)",
+      "aka": [
+        "Averroes",
+        "Ibn Rushd",
+        "the Commentator"
+      ],
+      "category": "person",
+      "when": "1126–98",
+      "year": 1126,
+      "importance": 2,
+      "themes": [
+        "transmission-and-translation",
+        "authority-and-credibility",
+        "science-and-religion"
+      ],
+      "identification": "Spanish Muslim philosopher (1126–98) whose commentaries on Aristotle displaced Avicenna's from about 1230, giving Latin readers a more authentic, less Platonized Aristotle. Known in the West simply as “the Commentator,” he also developed monopsychism, a flashpoint at Paris.",
+      "significance": [
+        {
+          "x": "the switch from Avicenna to Averroes as the guide to Aristotle around 1230",
+          "y": "the commentaries of Averroes offered a more authentic, less Platonized Aristotle, and it was this more authentic reading whose claims—an eternal world, determinism, a mortal soul—clashed with Christian doctrine",
+          "z": "medieval Latin readers met Aristotle through Muslim interpreters, and a more faithful Aristotle brought his genuinely un-Christian doctrines into focus",
+          "pages": "228–230"
+        },
+        {
+          "x": "the oath required of new Paris masters of arts in 1341",
+          "y": "a Muslim commentator was officially enshrined in Christian teaching: masters swore to teach “the system of Aristotle, his commentator Averroes” except where contrary to the faith",
+          "z": "it shows Islamic scholarship absorbed into the core of Christian university education despite the earlier conflicts",
+          "pages": "251"
+        }
+      ],
+      "keyFacts": [
+        "Spanish Muslim, 1126–98",
+        "His commentaries began displacing Avicenna's about 1230",
+        "Offered a more authentic, less Platonized Aristotle, though he sometimes extended or distorted him",
+        "Known in the West simply as “the Commentator”",
+        "Monopsychism: a single intellective soul shared by all humans",
+        "1341: new Paris masters swore to teach Aristotle and “his commentator Averroes”"
+      ],
+      "keywords": [
+        [
+          "the commentator",
+          "commentator"
+        ],
+        [
+          "monopsychism",
+          "unity of the intellect"
+        ],
+        [
+          "avicenna"
+        ],
+        [
+          "authentic",
+          "less platonized"
+        ],
+        [
+          "1126",
+          "1198"
+        ],
+        [
+          "1341"
+        ]
+      ],
+      "related": [
+        "monopsychism",
+        "siger-of-brabant",
+        "ibn-sina",
+        "aristotle",
+        "thomas-aquinas"
+      ],
+      "pitfalls": [
+        "Averroes himself was a 12th-century Spanish Muslim; the Paris radicals attacked as “Averroists” were 13th-century Latin arts masters."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "217, 227–230, 251"
+        }
+      ]
+    },
+    {
+      "id": "eternity-of-the-world",
+      "term": "Eternity of the World",
+      "aka": [
+        "eternal world",
+        "eternity of the cosmos"
+      ],
+      "category": "concept",
+      "when": "Aristotle's doctrine; debated in 13th-century Paris; condemned 1270 and 1277",
+      "year": 1270,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "cosmology"
+      ],
+      "identification": "Aristotle's doctrine that the cosmos never came into being and will never cease, since the elements have always behaved according to their natures. It clashed with the Christian doctrine of creation and became a central point of conflict in 13th-century Paris.",
+      "significance": [
+        {
+          "x": "how leading thirteenth-century thinkers handled the eternity of the world",
+          "y": "positions diverged: Bonaventure called an eternal world philosophically absurd, Albert later agreed, Aquinas said philosophy cannot decide, and Siger and Boethius of Dacia said philosophy demands it",
+          "z": "there was no single ‘church position’: the boundary between reason and faith was negotiated among Christians themselves",
+          "pages": "237, 240, 243–244"
+        },
+        {
+          "x": "the way Aquinas treated a created yet possibly eternal world",
+          "y": "he argued that a universe dependent on God for its existence could still have existed eternally, so only revelation tells us it began in time",
+          "z": "it marks out a question where philosophy is honestly inconclusive and faith decides, keeping reason and revelation from contradiction",
+          "pages": "243"
+        }
+      ],
+      "keyFacts": [
+        "Aristotle: the cosmos did not come to be and cannot cease to be",
+        "Conflicts with Genesis and with the universe's absolute dependence on its Creator",
+        "Bonaventure flatly rejected any possibility of an eternal world",
+        "Albert: at first, philosophy cannot decide; later, an eternal universe is philosophically absurd",
+        "Aquinas, *On the Eternity of the World*: revelation shows a beginning; philosophy cannot settle it",
+        "Siger and Boethius of Dacia: the philosopher, as philosopher, must defend eternity",
+        "Condemned by Tempier in 1270 and 1277"
+      ],
+      "keywords": [
+        [
+          "eternal",
+          "eternity"
+        ],
+        [
+          "creation",
+          "genesis"
+        ],
+        [
+          "aquinas",
+          "thomas"
+        ],
+        [
+          "bonaventure"
+        ],
+        [
+          "siger",
+          "boethius of dacia"
+        ],
+        [
+          "cannot settle",
+          "cannot decide",
+          "philosophy cannot"
+        ],
+        [
+          "1277",
+          "1270"
+        ]
+      ],
+      "related": [
+        "thomas-aquinas",
+        "bonaventure",
+        "albertus-magnus",
+        "siger-of-brabant",
+        "condemnation-of-1277",
+        "aristotle"
+      ],
+      "pitfalls": [
+        "Aquinas did not hold that the world is eternal; he held that philosophy cannot disprove it, while faith teaches a beginning in time."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "229, 237, 240, 243–246"
+        }
+      ]
+    },
+    {
+      "id": "monopsychism",
+      "term": "Monopsychism (unity of the intellect)",
+      "aka": [
+        "unicity of the intellect",
+        "unity of the intellect"
+      ],
+      "category": "concept",
+      "when": "Averroes (d. 1198); debated at Paris in the 13th century; condemned 1270 and 1277",
+      "year": 1270,
+      "importance": 2,
+      "themes": [
+        "science-and-religion"
+      ],
+      "identification": "Averroes' doctrine that the immaterial, immortal “intellective soul” is not individual but a single intellect shared by all humans, so that what survives death is collective. Taught at Paris by Siger of Brabant, it was attacked by Aquinas and Bonaventure and condemned by Tempier.",
+      "significance": [
+        {
+          "x": "the implications of monopsychism for life after death",
+          "y": "a technical solution to difficulties in Aristotle's theory of knowledge implied that what survives death is collective, not personal",
+          "z": "theologians could not treat Aristotelian psychology as neutral natural philosophy: it bore directly on Christian teaching about the soul",
+          "pages": "230"
+        },
+        {
+          "x": "the retreat Siger made after Aquinas's *On the Unicity of the Intellect*",
+          "y": "a theologian's treatise aimed at a younger arts master's teaching led Siger to bring his view of the soul into line with orthodoxy",
+          "z": "the faith-reason debate was fought by argument among university colleagues, not only by episcopal decree",
+          "pages": "243–244"
+        }
+      ],
+      "keyFacts": [
+        "Developed by Averroes to solve difficulties in Aristotle's epistemology",
+        "The intellective soul is a unitary intellect shared by all humans",
+        "Immortality is preserved, but not personal immortality",
+        "Siger of Brabant began his career defending it, then modified his position",
+        "Aquinas wrote *On the Unicity of the Intellect, against the Averroists*",
+        "Bonaventure dismissed it: each soul is its own substance",
+        "Condemned by Tempier in 1270 and 1277"
+      ],
+      "keywords": [
+        [
+          "intellective soul",
+          "intellect"
+        ],
+        [
+          "shared",
+          "single intellect",
+          "unitary"
+        ],
+        [
+          "personal immortality",
+          "immortality"
+        ],
+        [
+          "averroes",
+          "ibn rushd"
+        ],
+        [
+          "siger"
+        ],
+        [
+          "unicity of the intellect",
+          "aquinas"
+        ]
+      ],
+      "related": [
+        "ibn-rushd",
+        "siger-of-brabant",
+        "thomas-aquinas",
+        "bonaventure",
+        "condemnation-of-1277"
+      ],
+      "pitfalls": [
+        "Monopsychism kept immortality but not personal immortality—that is exactly why it violated Christian teaching."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "230, 237, 243–244, 246"
+        }
+      ]
+    },
+    {
+      "id": "robert-grosseteste",
+      "term": "Robert Grosseteste",
+      "category": "person",
+      "when": "ca. 1168–1253",
+      "year": 1168,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "mathematics-and-nature",
+        "patronage-and-institutions"
+      ],
+      "identification": "Oxford scholar (ca. 1168–1253), first chancellor of the university and first lecturer in Oxford's Franciscan school. His commentary on Aristotle's *Posterior Analytics* (probably 1220s) was among the earliest serious treatments of Aristotle's scientific method; his cosmogony blended Neoplatonic emanation of light with biblical creation.",
+      "significance": [
+        {
+          "x": "the account of cosmic origins in Grosseteste's physical works",
+          "y": "though set in a broadly Aristotelian frame, it mainly tried to reconcile Neoplatonic emanation—creation flowing from God like light from the sun—with creation ex nihilo",
+          "z": "early reception of Aristotle was eclectic, filtered through Platonic and Augustinian lenses rather than a clean switch of systems",
+          "pages": "234, 237"
+        },
+        {
+          "x": "the positions Grosseteste held at Oxford",
+          "y": "without being a Franciscan, he shaped the order's intellectual life as first lecturer in its Oxford school, and his mathematical science inspired Roger Bacon",
+          "z": "institutions like the university and the mendicant orders, not lone geniuses, carried the new learning forward",
+          "pages": "234"
+        }
+      ],
+      "keyFacts": [
+        "Formidable Oxford scholar and first chancellor of the university",
+        "Not a Franciscan, but the first lecturer in the Franciscan school at Oxford",
+        "Commentary on Aristotle's *Posterior Analytics* (probably 1220s): an early treatment of Aristotle's scientific method",
+        "Knew Aristotle's *Physics*, *Metaphysics*, *Meteorology*, and biological works",
+        "Strongly shaped by Platonic and Neoplatonic thought and by mathematical science",
+        "Cosmogony: Neoplatonic emanationism reconciled with creation ex nihilo",
+        "Admired by Roger Bacon, who was probably never his student"
+      ],
+      "keywords": [
+        [
+          "oxford"
+        ],
+        [
+          "chancellor"
+        ],
+        [
+          "posterior analytics",
+          "scientific method"
+        ],
+        [
+          "franciscan"
+        ],
+        [
+          "neoplatonic",
+          "emanation",
+          "light"
+        ],
+        [
+          "mathematical",
+          "mathematics"
+        ]
+      ],
+      "related": [
+        "roger-bacon",
+        "universities",
+        "neoplatonism",
+        "handmaiden-of-theology"
+      ],
+      "pitfalls": [
+        "Grosseteste was not himself a Franciscan, and Bacon was probably never his student."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "234–235, 237"
+        }
+      ]
+    },
+    {
+      "id": "roger-bacon",
+      "term": "Roger Bacon",
+      "category": "person",
+      "when": "ca. 1220–ca. 1292",
+      "year": 1220,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "experiment-and-evidence",
+        "mathematics-and-nature"
+      ],
+      "identification": "English scholar (ca. 1220–ca. 1292), educated at Oxford and Paris, among the first to lecture on Aristotle's natural philosophy at Paris (1240s), and later a Franciscan. In works such as the *Opus maius*, addressed to the pope, he campaigned for the religious utility of the new learning.",
+      "significance": [
+        {
+          "x": "the purpose of Bacon's major scientific writings",
+          "y": "they were not ‘pure’ science but persuasion addressed to the pope, promising that astronomy, astrology, optics, and “experimental science” would serve the church—even terrifying unbelievers into conversion",
+          "z": "science was justified by religious utility: Bacon stretched Augustine's handmaiden formula over a vastly larger body of knowledge",
+          "pages": "234, 236"
+        },
+        {
+          "x": "the answer Bacon gave to alleged conflicts between philosophy and faith",
+          "y": "he blamed faulty translation or ignorant interpretation, held that God-given philosophy cannot truly conflict with faith, and “shouted down his critics with a blast of rhetoric”",
+          "z": "even the boldest champion of the new learning framed it as theology's servant, not its rival",
+          "pages": "236"
+        },
+        {
+          "x": "the standing of Bacon's views within his own Franciscan order",
+          "y": "despite his zeal, a cautious attitude toward the new Aristotle—shaped largely by Bonaventure—became typical of the Franciscans by midcentury",
+          "z": "the loudest advocate was not representative, a warning against treating colorful enthusiasts as the medieval norm",
+          "pages": "236"
+        }
+      ],
+      "keyFacts": [
+        "Studied at Oxford and Paris; admired Grosseteste but was probably never his student",
+        "1240s: among the first to lecture on Aristotle's natural philosophy in the Paris arts faculty",
+        "Later joined the Franciscan order",
+        "*Opus maius*: theology is “mistress” of the other disciplines",
+        "Claimed philosophy can prove the articles of faith and persuade the unconverted",
+        "Promoted astronomy (calendar), astrology (prediction), “experimental science” (prolonging life), and optics",
+        "Devoted his best efforts to the mathematical sciences, especially optics; hostile to Albert the Great"
+      ],
+      "keywords": [
+        [
+          "opus maius"
+        ],
+        [
+          "pope"
+        ],
+        [
+          "handmaiden"
+        ],
+        [
+          "utility",
+          "useful"
+        ],
+        [
+          "franciscan"
+        ],
+        [
+          "optics"
+        ],
+        [
+          "experimental science"
+        ],
+        [
+          "paris",
+          "oxford"
+        ]
+      ],
+      "related": [
+        "robert-grosseteste",
+        "handmaiden-of-theology",
+        "bonaventure",
+        "albertus-magnus",
+        "paris-bans-on-aristotle",
+        "francis-bacon"
+      ],
+      "pitfalls": [
+        "Not Francis Bacon: Roger Bacon was a 13th-century Franciscan (ca. 1220–ca. 1292).",
+        "His “experimental science” was promoted for religious and practical utility (e.g., prolonging life), not as a free-standing modern method."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "228, 234–236, 239–240"
+        }
+      ]
+    },
+    {
+      "id": "bonaventure",
+      "term": "Bonaventure",
+      "aka": [
+        "St. Bonaventure"
+      ],
+      "category": "person",
+      "when": "ca. 1217–74",
+      "year": 1217,
+      "importance": 2,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "Italian Franciscan theologian (ca. 1217–74) who taught theology at Paris (1254–57) and became minister general of the Franciscans. Accepting Augustine's handmaiden formula, he used Aristotle's logic and metaphysics but kept philosophy “on a short leash,” rejecting an eternal world, monopsychism, and astrological determinism.",
+      "significance": [
+        {
+          "x": "the caution Bonaventure showed toward Aristotle",
+          "y": "though he drew his logic and much of his metaphysics from Aristotle, he doubted that reason without divine illumination reaches truth and dropped Aristotle wherever revelation disagreed",
+          "z": "conservative critics were not anti-intellectual; they disagreed about how far reason could be trusted, not about using philosophy",
+          "pages": "236–237"
+        },
+        {
+          "x": "the part Bonaventure played in the condemnation of 1270",
+          "y": "he apparently encouraged Tempier's first condemnation alongside Thomas Aquinas, despite their disagreements over philosophy",
+          "z": "theologians across the spectrum united against the radical arts masters, so the fight was over philosophy's limits, not science itself",
+          "pages": "243, 246"
+        }
+      ],
+      "keyFacts": [
+        "Studied the liberal arts and theology at Paris; taught theology 1254–57",
+        "Became minister general of the Franciscan order",
+        "Heavily influenced by Augustine and the Neoplatonic tradition",
+        "Pessimistic about reason without divine illumination",
+        "Flatly rejected an eternal world (Aquinas judged his absurdity arguments wrong)",
+        "Each soul is a substance of spiritual form and spiritual matter; rejected monopsychism",
+        "Stressed God's providential participation in every cause and effect"
+      ],
+      "keywords": [
+        [
+          "franciscan"
+        ],
+        [
+          "short leash"
+        ],
+        [
+          "divine illumination",
+          "illumination"
+        ],
+        [
+          "augustine",
+          "augustinian"
+        ],
+        [
+          "eternal world",
+          "eternity"
+        ],
+        [
+          "handmaiden"
+        ],
+        [
+          "providence",
+          "providential"
+        ]
+      ],
+      "related": [
+        "roger-bacon",
+        "thomas-aquinas",
+        "eternity-of-the-world",
+        "monopsychism",
+        "handmaiden-of-theology",
+        "augustine"
+      ],
+      "pitfalls": [
+        "Bonaventure did not reject Aristotle wholesale; he used Aristotelian logic and metaphysics within a largely Augustinian synthesis."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "236–237, 243, 246"
+        }
+      ]
+    },
+    {
+      "id": "albertus-magnus",
+      "term": "Albert the Great (Albertus Magnus)",
+      "aka": [
+        "Albertus Magnus",
+        "Albert the Great"
+      ],
+      "category": "person",
+      "when": "ca. 1200–1280",
+      "year": 1200,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "experiment-and-evidence",
+        "authority-and-credibility"
+      ],
+      "identification": "German Dominican (ca. 1200–1280), master of theology at Paris (1245) and teacher of Thomas Aquinas, who wrote commentaries or paraphrases on all available works of Aristotle (8,000+ printed pages). Often called the effective founder of Christian Aristotelianism, he was also an acute firsthand observer of nature.",
+      "significance": [
+        {
+          "x": "the way Albert treated Noah's flood",
+          "y": "a Dominican theologian insisted that even a biblical miracle be discussed philosophically through natural causes, since invoking divine will there would violate philosophy's boundaries",
+          "z": "the leading Christian Aristotelian defended methodological naturalism, alarming conservatives who wondered how robust a handmaiden could become",
+          "pages": "240–241, 243–244"
+        },
+        {
+          "x": "the relationship of Albert to Aristotle's authority",
+          "y": "the man who put Western Christendom fully in touch with Aristotle also corrected him freely (e.g., on the soul) and was “never tempted to become his slave”",
+          "z": "it refutes the stereotype of slavish medieval Aristotelianism; historians who honor only those who broke with Aristotle miss Albert's achievement",
+          "pages": "239–240"
+        },
+        {
+          "x": "the firsthand natural history in Albert's writings",
+          "y": "he corrected Avicenna on partridge mating from personal observation and visited an eagle's nest six years running—Lindberg calls him the best field biologist of the Middle Ages",
+          "z": "medieval Aristotelianism included careful firsthand observation, complicating claims that empirical study began only in the 17th century",
+          "pages": "239"
+        }
+      ],
+      "keyFacts": [
+        "German; educated at Padua and the Dominican school in Cologne",
+        "Master of theology at Paris in 1245; held a Dominican professorship there for three years",
+        "Thomas Aquinas studied under him and followed him to Cologne in 1248",
+        "Commentaries or paraphrases on all available Aristotle: 12 volumes, 8,000+ pages in the 19th-century edition",
+        "Relied heavily on Avicenna; also used Plato, Euclid, Galen, al-Kindī, Averroes, Constantine the African",
+        "On the soul, adopted Plato's and Avicenna's view (a separable substance) over Aristotle's soul-as-form",
+        "Called “the great” in his own lifetime; Roger Bacon viewed him with hostility"
+      ],
+      "keywords": [
+        [
+          "dominican"
+        ],
+        [
+          "christian aristotelianism"
+        ],
+        [
+          "commentaries",
+          "paraphrases"
+        ],
+        [
+          "noah",
+          "flood"
+        ],
+        [
+          "natural causes"
+        ],
+        [
+          "aquinas",
+          "thomas"
+        ],
+        [
+          "observation",
+          "eagle",
+          "partridge"
+        ]
+      ],
+      "related": [
+        "thomas-aquinas",
+        "roger-bacon",
+        "eternity-of-the-world",
+        "handmaiden-of-theology",
+        "ibn-sina"
+      ],
+      "pitfalls": [
+        "Albert did not free philosophy from handmaiden status; he meant to give it “substantially larger responsibilities.”"
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "237–241, 243–244"
+        }
+      ]
+    },
+    {
+      "id": "thomas-aquinas",
+      "term": "Thomas Aquinas",
+      "aka": [
+        "Aquinas",
+        "St. Thomas Aquinas"
+      ],
+      "category": "person",
+      "when": "ca. 1224–74",
+      "year": 1224,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility"
+      ],
+      "identification": "Italian Dominican theologian (ca. 1224–74), Albert's pupil, who taught theology at Paris (1257–59, 1269–72). He held that philosophy and theology are distinct but compatible roads to truth that can never truly contradict, fusing them into “Christian Aristotelianism”; some of his propositions were condemned in 1277.",
+      "significance": [
+        {
+          "x": "the version of the handmaiden formula Aquinas proposed",
+          "y": "philosophy stays subordinate but gains enlarged responsibilities, higher status, and relief from overly close theological supervision—for planetary motion, ask the philosophers",
+          "z": "it placed him in the liberal wing and shows that ‘handmaiden’ could mean expanding philosophy's autonomy, not just restricting it",
+          "pages": "242"
+        },
+        {
+          "x": "the reputation of Aquinas in the 1270s compared with later centuries",
+          "y": "the thinker whose system became the Catholic church's official position by the 19th century was seen by conservatives as a dangerous radical, with 15–20 of his propositions condemned in 1277",
+          "z": "orthodoxy itself shifted over time, so 1277 was a contest within the church rather than church versus science",
+          "pages": "243, 246, 250"
+        },
+        {
+          "x": "the rule Aquinas gave for apparent conflicts between reason and revelation",
+          "y": "since both come from God, a real conflict is impossible; any apparent conflict signals bad philosophy or bad theology, so both arguments must be reexamined",
+          "z": "it makes reason a God-given authority beside revelation—the same ‘two truths cannot conflict’ logic that resurfaces in the Galileo affair",
+          "pages": "241–242"
+        }
+      ],
+      "keyFacts": [
+        "Born into the minor nobility of south-central Italy; educated at Monte Cassino and the University of Naples",
+        "Dominican; theological doctorate at Paris in 1256",
+        "Philosophy proves the “preambles of the faith,” illuminates doctrine by analogy, and refutes objections",
+        "Theology is to philosophy as the complete to the incomplete, the perfect to the imperfect",
+        "Wrote *On the Eternity of the World* and *On the Unicity of the Intellect, against the Averroists*",
+        "The soul is the substantial form of the body, yet a special form able to exist independently",
+        "15–20 of his propositions condemned in 1277; canonized 1323; those articles revoked in 1325"
+      ],
+      "keywords": [
+        [
+          "christian aristotelianism"
+        ],
+        [
+          "handmaiden"
+        ],
+        [
+          "preambles of the faith",
+          "preambles"
+        ],
+        [
+          "compatible",
+          "cannot be contrary",
+          "no true conflict"
+        ],
+        [
+          "dominican"
+        ],
+        [
+          "unicity of the intellect",
+          "eternity of the world"
+        ],
+        [
+          "1277"
+        ]
+      ],
+      "related": [
+        "albertus-magnus",
+        "handmaiden-of-theology",
+        "siger-of-brabant",
+        "eternity-of-the-world",
+        "monopsychism",
+        "condemnation-of-1277"
+      ],
+      "pitfalls": [
+        "Aquinas did not make philosophy theology's equal: theology remains the complete and perfect discipline.",
+        "Aquinas apparently encouraged the 1270 condemnation, yet propositions drawn from his own teaching were condemned in 1277."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "237, 241–246, 250"
+        }
+      ]
+    },
+    {
+      "id": "siger-of-brabant",
+      "term": "Siger of Brabant",
+      "aka": [
+        "Siger"
+      ],
+      "category": "person",
+      "when": "ca. 1240–84",
+      "year": 1240,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility",
+        "what-is-science"
+      ],
+      "identification": "Paris master of arts (ca. 1240–84) and leader of the radical Aristotelians, who taught the eternity of the world and Averroist monopsychism as necessary conclusions of philosophy, without regard to theology. His circle, including Boethius of Dacia, provoked Tempier's condemnation of 1270 and was a prime target again in 1277.",
+      "significance": [
+        {
+          "x": "the later claim by Siger that his philosophical conclusions were necessary yet “need not be true”",
+          "y": "he affirmed the faith as truth while insisting that properly practiced philosophy reaches contrary conclusions—historians still debate whether this was sincere or merely placating",
+          "z": "it implied that reason can contradict revelation, the outcome that broke the handmaiden settlement and provoked condemnation",
+          "pages": "244, 246"
+        },
+        {
+          "x": "the treatise *On the Eternity of the World* by Boethius of Dacia, a member of Siger's circle",
+          "y": "the radicals claimed the philosopher may settle every question open to reason and, speaking as philosopher, must defend an eternal world and deny the resurrection",
+          "z": "this rigorous separation of philosophical from theological argument is what theologians read as insubordination, prompting the 1270 and 1277 condemnations",
+          "pages": "244–246"
+        }
+      ],
+      "keyFacts": [
+        "Brash young master of arts at Paris; ca. 1240–84",
+        "Defended the eternity of the world and Averroistic monopsychism",
+        "Claimed his conclusions were the necessary conclusions of philosophy properly practiced",
+        "Modified his view of the soul after Aquinas's *On the Unicity of the Intellect*",
+        "Boethius of Dacia (fl. 1270): “It belongs to the philosopher … to determine every question that can be disputed by reason”",
+        "1270: Tempier condemned 13 propositions allegedly taught by Siger and fellow radicals"
+      ],
+      "keywords": [
+        [
+          "master of arts",
+          "arts faculty"
+        ],
+        [
+          "radical",
+          "radical aristotelians",
+          "averroist"
+        ],
+        [
+          "eternity of the world",
+          "eternal"
+        ],
+        [
+          "monopsychism",
+          "intellect"
+        ],
+        [
+          "need not be true",
+          "necessary conclusions",
+          "double truth"
+        ],
+        [
+          "boethius of dacia"
+        ],
+        [
+          "1270",
+          "1277",
+          "tempier"
+        ]
+      ],
+      "related": [
+        "monopsychism",
+        "eternity-of-the-world",
+        "thomas-aquinas",
+        "condemnation-of-1277",
+        "ibn-rushd",
+        "etienne-tempier"
+      ],
+      "pitfalls": [
+        "“Double truth” is a label his critics used, not Lindberg's or Siger's: Siger affirmed the faith as the truth and called his contrary conclusions merely philosophically necessary.",
+        "Siger was an arts master teaching philosophy, not a member of the theology faculty."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "243–246"
+        }
+      ]
+    },
+    {
+      "id": "condemnation-of-1277",
+      "term": "Condemnations of 1270 and 1277",
+      "aka": [
+        "Condemnation of 1277",
+        "Tempier's condemnation",
+        "Paris condemnation of 1277"
+      ],
+      "category": "event",
+      "when": "1270 and 1277",
+      "year": 1277,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "historiography",
+        "cosmology",
+        "continuity-vs-revolution"
+      ],
+      "identification": "Decrees by Étienne Tempier, bishop of Paris, condemning 13 propositions in 1270 and 219 in 1277 (teaching them meant excommunication). Aimed at radical arts masters but including 15–20 Thomist propositions, they banned eternity of the world, monopsychism, determinism, philosophical autonomy, and limits on God's power.",
+      "significance": [
+        {
+          "x": "the 1277 articles listing things God supposedly could not do",
+          "y": "insisting God could create other worlds or move the outermost heaven in a straight line led scholars to posit void space beyond the cosmos and revise Aristotle's definition of motion",
+          "z": "a theological decree unintentionally opened non-Aristotelian possibilities, fueling 14th-century speculative natural philosophy",
+          "pages": "247, 249"
+        },
+        {
+          "x": "what the condemnations reveal about the 1270s",
+          "y": "they matter less for their effect on science than as evidence of a conservative backlash—a victory “not for modern science but for conservative thirteenth-century theology”",
+          "z": "it reframes 1277 as a struggle over philosophy's autonomy within Christendom, against Duhem's “birth certificate of modern science” reading",
+          "pages": "247–248"
+        },
+        {
+          "x": "the condemnations' practical reach and duration",
+          "y": "binding only in Paris and partly revoked in 1325, they still cast a century-long shadow: Buridan deferred to theologians, and Oresme in 1377 cited “an article condemned in Paris”",
+          "z": "institutional censure shaped how cautiously arts masters framed natural philosophy, even as Aristotle stayed entrenched",
+          "pages": "250–251"
+        }
+      ],
+      "keyFacts": [
+        "1270: 13 propositions aimed at Siger and the radical arts masters, apparently encouraged by Bonaventure and Aquinas",
+        "1277: 219 propositions, issued on the third anniversary of Aquinas's death; teaching them was grounds for excommunication",
+        "Targets: eternity of the world, monopsychism, determinism, denial of providence and free will, autonomous secondary causes",
+        "Astrological articles: the heavens influence the soul; events repeat every 36,000 years",
+        "God can do anything not involving logical contradiction: other worlds, straight-line motion of the heavens, qualities without subjects",
+        "Archbishop Robert Kilwardby issued a similar English condemnation eleven days later; John Pecham renewed it in 1284",
+        "1325: the bishop of Paris revoked the articles touching Aquinas",
+        "At least 16 Paris condemnations in the 13th–14th centuries; 1277 was unusual for its source, range, and anonymity"
+      ],
+      "keywords": [
+        [
+          "tempier",
+          "bishop of paris"
+        ],
+        [
+          "219"
+        ],
+        [
+          "1277"
+        ],
+        [
+          "1270",
+          "13 propositions"
+        ],
+        [
+          "omnipotence",
+          "power of god",
+          "divine power"
+        ],
+        [
+          "other worlds",
+          "plurality of worlds",
+          "void",
+          "vacuum"
+        ],
+        [
+          "duhem"
+        ],
+        [
+          "conservative",
+          "backlash"
+        ]
+      ],
+      "related": [
+        "etienne-tempier",
+        "siger-of-brabant",
+        "thomas-aquinas",
+        "pierre-duhem",
+        "absolute-and-ordained-power",
+        "eternity-of-the-world",
+        "paris-bans-on-aristotle"
+      ],
+      "pitfalls": [
+        "Not “the birth certificate of modern science” (Duhem's phrase): Lindberg calls it a victory for conservative theology, though it did encourage non-Aristotelian speculation.",
+        "Tempier did not claim vacuums or other worlds actually exist—only that God could create them."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "246–251"
+        }
+      ]
+    },
+    {
+      "id": "pierre-duhem",
+      "term": "Pierre Duhem (and the 1277 thesis)",
+      "aka": [
+        "Duhem",
+        "Duhem thesis"
+      ],
+      "category": "person",
+      "when": "1861–1916; advanced his thesis early in the 20th century",
+      "year": 1861,
+      "importance": 2,
+      "themes": [
+        "historiography",
+        "continuity-vs-revolution"
+      ],
+      "identification": "French physicist and historian of science (1861–1916) who, early in the 20th century, read the Condemnation of 1277 as an attack on entrenched Aristotelian physics and therefore “the birth certificate of modern science.” Lindberg calls this clever and not entirely wrong, but misplaced in emphasis.",
+      "significance": [
+        {
+          "x": "the flaw Lindberg finds in Duhem's thesis",
+          "y": "the thesis assumed 1277 shattered an Aristotelian orthodoxy, but no such orthodoxy yet existed—the relationship between Aristotle and theology was still being negotiated",
+          "z": "it shows the danger of reading events backward from modern science, a classic Whiggish trap in writing the history of science",
+          "pages": "247–248"
+        },
+        {
+          "x": "what Lindberg concedes to Duhem",
+          "y": "the condemnations really did encourage scholars to explore non-Aristotelian alternatives such as void space and other possible worlds",
+          "z": "the dispute concerns emphasis and continuity: medieval roots of later science are real, but 1277 was primarily a conservative theological victory",
+          "pages": "248–249"
+        }
+      ],
+      "keyFacts": [
+        "Wrote early in the 20th century",
+        "Saw 1277 as an attack on entrenched Aristotelianism, especially Aristotelian physics",
+        "Called the condemnation “the birth certificate of modern science”",
+        "Lindberg: “a clever interpretation,” and “not entirely wrong”",
+        "Lindberg: in 1277 no Aristotelian orthodoxy existed to be shattered",
+        "Lindberg: the condemnations were a victory for conservative theology, not modern science"
+      ],
+      "keywords": [
+        [
+          "birth certificate"
+        ],
+        [
+          "modern science"
+        ],
+        [
+          "1277"
+        ],
+        [
+          "aristotelian orthodoxy",
+          "orthodoxy"
+        ],
+        [
+          "continuity",
+          "medieval origins"
+        ],
+        [
+          "conservative theology",
+          "conservative"
+        ]
+      ],
+      "related": [
+        "condemnation-of-1277",
+        "whig-history",
+        "scientific-revolution",
+        "absolute-and-ordained-power"
+      ],
+      "pitfalls": [
+        "Lindberg doesn't dismiss Duhem entirely: he concedes the condemnations encouraged non-Aristotelian alternatives."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "247–249"
+        }
+      ]
+    },
+    {
+      "id": "absolute-and-ordained-power",
+      "term": "God's Absolute and Ordained Power",
+      "aka": [
+        "absolute power",
+        "ordained power",
+        "potentia absoluta",
+        "potentia ordinata"
+      ],
+      "category": "concept",
+      "when": "13th–14th centuries (reemphasized after 1277)",
+      "year": 1300,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "what-is-science",
+        "experiment-and-evidence"
+      ],
+      "identification": "Medieval distinction: by his absolute power God could have made any world not involving logical contradiction; by his ordained power he acts within the order he actually chose, which, being consistent, he upholds (rare exceptions aside). It reconciled divine omnipotence with a regular, knowable nature.",
+      "significance": [
+        {
+          "x": "the problem this distinction solved after 1277",
+          "y": "stressing omnipotence made nature contingent—fire warms only because God chose to link fire and warmth—yet the formula confined God's unlimited power mainly to the initial act of creation",
+          "z": "it safeguarded omnipotence without sacrificing the regularity natural philosophy needs, refuting claims that theology made serious science impossible",
+          "pages": "251–253"
+        },
+        {
+          "x": "the claim that divine omnipotence gave rise to experimental science",
+          "y": "the idea is plausible but the record does not bear it out: proclaiming nature's contingency brought no dramatic rise in experiment before the 17th century",
+          "z": "it warns against tidy causal links between theology and modern science; Lindberg points instead to beliefs like the Fall's damage to human reason",
+          "pages": "253"
+        }
+      ],
+      "keyFacts": [
+        "Absolute power: God can do anything that involves no logical contradiction",
+        "Ordained power: God's activity within the order he actually established",
+        "Consequence: the world is contingent rather than necessary",
+        "Example: fire warms because God chose to connect fire and warmth",
+        "Miracles (Shadrach, Meshach, and Abednego in the furnace) are permissible suspensions of the usual order",
+        "Anticipated by 12th-century naturalists: God could make any world but chose this one and does not meddle",
+        "Lindberg: systematic experiment still had to wait until the 17th century"
+      ],
+      "keywords": [
+        [
+          "absolute power",
+          "absolute"
+        ],
+        [
+          "ordained power",
+          "ordained"
+        ],
+        [
+          "omnipotence",
+          "omnipotent"
+        ],
+        [
+          "contingent",
+          "contingency"
+        ],
+        [
+          "noncontradiction",
+          "contradiction"
+        ],
+        [
+          "regularity",
+          "natural order"
+        ],
+        [
+          "1277"
+        ]
+      ],
+      "related": [
+        "condemnation-of-1277",
+        "twelfth-century-naturalism",
+        "pierre-duhem",
+        "experimental-philosophy"
+      ],
+      "pitfalls": [
+        "The distinction did not mean God constantly intervenes; no medieval natural philosopher thought he meddled frequently or arbitrarily.",
+        "Lindberg rejects the claim that omnipotence theology directly produced experimental science."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "213, 247–253"
+        }
+      ]
+    },
+    {
+      "id": "handmaiden-of-theology",
+      "term": "Handmaiden of Theology (the handmaiden formula)",
+      "aka": [
+        "handmaiden formula",
+        "ancilla theologiae",
+        "science as handmaiden",
+        "philosophy as handmaiden"
+      ],
+      "category": "concept",
+      "when": "Augustine (c. 400); reworked in the 12th–13th centuries",
+      "year": 400,
+      "importance": 3,
+      "themes": [
+        "science-and-religion",
+        "authority-and-credibility",
+        "what-is-science"
+      ],
+      "identification": "Augustine's formula that pagan philosophy and natural knowledge should serve theology as a useful but subordinate “handmaiden.” Lindberg uses it to trace medieval attitudes: monasteries, 12th-century naturalists, Bacon, Bonaventure, Albert, Aquinas, the radicals, and Tempier all negotiated its terms.",
+      "significance": [
+        {
+          "x": "how different thirteenth-century thinkers used the handmaiden formula",
+          "y": "the same formula supported very different positions: Bacon enlisted far more knowledge, Bonaventure kept a short leash, Albert and Aquinas widened philosophy's role, and Tempier reimposed discipline",
+          "z": "medieval church-science relations were a negotiated subordination, neither warfare nor simple harmony",
+          "pages": "236–242, 250"
+        },
+        {
+          "x": "what subordination meant in practice",
+          "y": "it meant use rather than suppression: Gregory IX wanted Aristotle purged so “the remainder may be studied,” and even the 1277 condemners sought to discipline philosophy, not eliminate it",
+          "z": "it explains why Aristotelian natural philosophy became entrenched in church-protected universities despite periodic censure",
+          "pages": "227, 250"
+        },
+        {
+          "x": "the moments when the handmaiden arrangement broke down",
+          "y": "trouble came when philosophy seemed ready to “throw off her handmaiden status”—first with the 12th-century naturalists, then with radical arts masters claiming philosophy's autonomy",
+          "z": "the deepest conflicts concerned authority—who may judge which questions—more than any particular claim about nature",
+          "pages": "213, 230–231, 243–246"
+        }
+      ],
+      "keyFacts": [
+        "The formula derives from Augustine: pagan philosophy is an instrument serving theology",
+        "Early medieval monasteries kept a thin classical tradition alive as the handmaiden of religion",
+        "12th century: “Science was expected to function as handmaiden” in explaining Genesis",
+        "Bacon applied Augustine's formula to the vast new learning (*Opus maius*: theology is “mistress”)",
+        "Albert gave philosophy “substantially larger responsibilities”; Aquinas gave it elevated status",
+        "1277 aimed to “unforgettably remind philosophy of her handmaiden status”",
+        "After 1277, Scotus and Ockham shrank philosophy's overlap with theology—a “workable peace”"
+      ],
+      "keywords": [
+        [
+          "handmaiden",
+          "servant",
+          "ancilla"
+        ],
+        [
+          "augustine"
+        ],
+        [
+          "subordinate",
+          "subordination"
+        ],
+        [
+          "bacon"
+        ],
+        [
+          "aquinas",
+          "thomas"
+        ],
+        [
+          "utility",
+          "useful"
+        ],
+        [
+          "1277",
+          "tempier"
+        ]
+      ],
+      "related": [
+        "augustine",
+        "roger-bacon",
+        "thomas-aquinas",
+        "albertus-magnus",
+        "bonaventure",
+        "condemnation-of-1277",
+        "computus"
+      ],
+      "pitfalls": [
+        "“Handmaiden” does not mean suppression: subordinate knowledge was actively used, taught, and expanded.",
+        "Aquinas did not abolish the formula; he enlarged philosophy's role while keeping theology superior."
+      ],
+      "sources": [
+        {
+          "reading": "w7-lindberg",
+          "pages": "194, 210, 213, 227, 236–243, 246, 250–251"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w7-lindberg-q1",
+      "type": "mcq",
+      "prompt": "According to Lindberg, where does the real importance of the Carolingian reforms for the history of science lie?",
+      "choices": [
+        "In original astronomical discoveries, such as the first sun-centered orbits for Mercury and Venus",
+        "In recovering and preserving classical texts, founding schools, and spreading literacy rather than in novelty",
+        "In translating Aristotle's natural philosophy from Arabic into Latin",
+        "In freeing astronomy from religious tasks such as computus"
+      ],
+      "answer": 1,
+      "explanation": "Lindberg says nothing Carolingian was a “revolutionary leap forward”; its importance lay in preservation (the earliest copies of most Roman scientific texts), schools, and literacy. The circumsolar paths came from Martianus Capella, a late-antique source the Carolingians illustrated, not a Carolingian discovery.",
+      "terms": [
+        "carolingian-renaissance",
+        "charlemagne",
+        "alcuin"
+      ],
+      "pages": "196–198"
+    },
+    {
+      "id": "w7-lindberg-q2",
+      "type": "mcq",
+      "prompt": "Why is Gerbert of Aurillac's journey to Catalonia in 967 significant in Lindberg's account?",
+      "choices": [
+        "It began the first scientifically important contact between a northern European and Arabic mathematics, through a multireligious Spanish network",
+        "It let him translate Ptolemy's *Almagest* from Arabic in the library of Toledo",
+        "It showed that Catalonia was an isolated backwater, so his learning came only from Boethius",
+        "It led to his condemnation by the church for teaching Islamic doctrines at Reims"
+      ],
+      "answer": 0,
+      "explanation": "Arabic texts such as Dunāsh's armillary-sphere treatise reached Catalonia via Hasdāy and fell into Gerbert's hands; he later taught with armillary spheres and Arabic numerals and became pope. The Toledo *Almagest* belongs to Gerard of Cremona, after Toledo fell in 1085.",
+      "terms": [
+        "gerbert-of-aurillac",
+        "latin-translation-movement"
+      ],
+      "pages": "199–203"
+    },
+    {
+      "id": "w7-lindberg-q3",
+      "type": "mcq",
+      "prompt": "How did William of Conches answer critics who branded investigators of natural causes as heretics?",
+      "choices": [
+        "Nature operates independently of God, so theology has no say in natural philosophy",
+        "Natural explanations must be abandoned whenever Scripture describes an event",
+        "God customarily works through nature, “the instrument of divine operation,” so seeking secondary causes honors the first cause",
+        "Aristotle's physics proves that miracles are impossible"
+      ],
+      "answer": 2,
+      "explanation": "William insisted “I take nothing away from God”: everything is ultimately of divine origin, but God acts through nature, whose study reveals divine power, wisdom, and goodness. The first option is the tempting trap—he never made nature independent of God.",
+      "terms": [
+        "william-of-conches",
+        "twelfth-century-naturalism"
+      ],
+      "pages": "212–213"
+    },
+    {
+      "id": "w7-lindberg-q4",
+      "type": "mcq",
+      "prompt": "Lindberg argues that 12th-century observers would most likely have viewed the naturalists' program as:",
+      "choices": [
+        "an unacceptable intrusion of theology into science",
+        "a harmless revival of Roman encyclopedic learning",
+        "an Islamic import foreign to Latin Christianity",
+        "a possibly dangerous intrusion of philosophy into the theological realm"
+      ],
+      "answer": 3,
+      "explanation": "Modern readers may see theology intruding on science, but Lindberg says contemporaries saw the opposite: philosophy flexing its muscle where theology had ruled, threatening to “throw off her handmaiden status.” The first option is exactly the anachronistic reading he warns against.",
+      "terms": [
+        "twelfth-century-naturalism",
+        "handmaiden-of-theology"
+      ],
+      "pages": "213"
+    },
+    {
+      "id": "w7-lindberg-q5",
+      "type": "mcq",
+      "prompt": "According to Lindberg, why did astrology flourish among 12th-century naturalists?",
+      "choices": [
+        "Because it explored the natural forces linking heaven and earth, not anything supernatural",
+        "Because Augustine and the other church fathers had endorsed it",
+        "Because it was the only part of astronomy the Carolingians preserved",
+        "Because it allowed scholars to reject the macrocosm–microcosm analogy"
+      ],
+      "answer": 0,
+      "explanation": "Twelfth-century astrology “had nothing to do with the supernatural”; the *Timaeus*, the macrocosm–microcosm analogy, and new Arabic texts made it a study of natural celestial forces. Augustine had in fact attacked astrology as idolatrous and fatalistic.",
+      "terms": [
+        "astrology",
+        "timaeus",
+        "twelfth-century-naturalism"
+      ],
+      "pages": "213–214"
+    },
+    {
+      "id": "w7-lindberg-q6",
+      "type": "mcq",
+      "prompt": "Why did Aristotle's natural philosophy provoke conflict while Euclid's *Elements* and Ptolemy's *Almagest* were absorbed peacefully?",
+      "choices": [
+        "Aristotle's works arrived only through Arabic, while Euclid and Ptolemy came directly from Greek",
+        "Euclid and Ptolemy were known to be Christians, unlike Aristotle",
+        "Aristotle's broad worldview “invaded occupied territory” held by Platonic-Christian thought, while technical treatises filled a vacuum",
+        "The church banned all Greek science but exempted mathematics"
+      ],
+      "answer": 2,
+      "explanation": "Technical works had no “unpleasant philosophical or theological surprises,” but Aristotle's cosmology, physics, and psychology touched creation, providence, and the soul. The first option fails: Gerard translated Euclid, Ptolemy, and Aristotle alike from Arabic, and Greek-Latin versions also existed.",
+      "terms": [
+        "paris-bans-on-aristotle",
+        "latin-translation-movement"
+      ],
+      "pages": "225–226"
+    },
+    {
+      "id": "w7-lindberg-q7",
+      "type": "mcq",
+      "prompt": "What does Pope Gregory IX's 1231 handling of Aristotle's natural philosophy reveal?",
+      "choices": [
+        "The papacy wanted Aristotle's natural philosophy permanently destroyed",
+        "The pope extended the Paris ban to every university in Christendom",
+        "The pope's commission produced the censored Aristotle used in later universities",
+        "The papacy saw Aristotle as both useful and dangerous and wanted him purged so he could be studied"
+      ],
+      "answer": 3,
+      "explanation": "Gregory said the books “contain both useful and useless matter” and ordered errors removed so the rest could be studied. The commission apparently never met and no purged version exists—later acceptance rested on an uncensored Aristotle—so the third option is wrong.",
+      "terms": [
+        "paris-bans-on-aristotle",
+        "handmaiden-of-theology"
+      ],
+      "pages": "227"
+    },
+    {
+      "id": "w7-lindberg-q8",
+      "type": "mcq",
+      "prompt": "On the eternity of the world, which pairing of thinker and position is correct?",
+      "choices": [
+        "Bonaventure: philosophy cannot decide the question either way",
+        "Aquinas: revelation teaches a beginning, but philosophy cannot settle the matter",
+        "Siger of Brabant: philosophy proves the world was created in time",
+        "Aquinas: an eternal world is philosophically absurd"
+      ],
+      "answer": 1,
+      "explanation": "Aquinas held that a created yet eternal world involves no contradiction, so only revelation decides. It was Bonaventure (and the later Albert) who called an eternal world philosophically absurd; Siger and Boethius of Dacia held that philosophy, as philosophy, must defend eternity.",
+      "terms": [
+        "eternity-of-the-world",
+        "thomas-aquinas",
+        "bonaventure",
+        "siger-of-brabant"
+      ],
+      "pages": "237, 243–244"
+    },
+    {
+      "id": "w7-lindberg-q9",
+      "type": "mcq",
+      "prompt": "All of these thinkers accepted some version of the handmaiden formula. Which description is accurate?",
+      "choices": [
+        "Roger Bacon: philosophy must be kept on a short leash because reason without divine illumination fails",
+        "Bonaventure: the sciences are justified chiefly by devices that will terrify unbelievers into conversion",
+        "Thomas Aquinas: philosophy stays subordinate but deserves enlarged responsibilities and less close theological supervision",
+        "Albert the Great: philosophy should be released from handmaiden status altogether"
+      ],
+      "answer": 2,
+      "explanation": "Aquinas kept theology superior but raised philosophy's status. The short leash was Bonaventure's and the terrifying optical devices were Bacon's (the first two are swapped); Albert explicitly did not release philosophy from handmaiden status—he gave it larger responsibilities.",
+      "terms": [
+        "thomas-aquinas",
+        "roger-bacon",
+        "bonaventure",
+        "albertus-magnus",
+        "handmaiden-of-theology"
+      ],
+      "pages": "236–237, 239, 242"
+    },
+    {
+      "id": "w7-lindberg-q10",
+      "type": "mcq",
+      "prompt": "What made Siger of Brabant's mature position especially threatening to theologians?",
+      "choices": [
+        "He held that properly practiced philosophy reaches necessary conclusions contrary to the faith, even while he affirmed the faith as true",
+        "He openly denied the articles of the faith and urged students to abandon Christianity",
+        "He argued that theology should be taught only in the faculty of arts",
+        "He rejected Aristotle in favor of Plato's *Timaeus*"
+      ],
+      "answer": 0,
+      "explanation": "After Aquinas's attack, Siger said his philosophical conclusions were necessary but “need not be true,” and he affirmed the faith. Whatever his sincerity, the implication—that philosophy can contradict theology—undermined the handmaiden settlement. He never openly renounced the faith, so the second option is wrong.",
+      "terms": [
+        "siger-of-brabant",
+        "condemnation-of-1277"
+      ],
+      "pages": "244"
+    },
+    {
+      "id": "w7-lindberg-q11",
+      "type": "mcq",
+      "prompt": "Why does Lindberg reject Pierre Duhem's view of 1277 as “the birth certificate of modern science”?",
+      "choices": [
+        "Because the condemnation had no effect at all on later natural philosophy",
+        "Because Duhem misdated the condemnation to the fourteenth century",
+        "Because no Aristotelian orthodoxy yet existed to be shattered, and the decree was chiefly a victory for conservative theology",
+        "Because the condemnation strengthened Aristotle's physics by banning all alternatives"
+      ],
+      "answer": 2,
+      "explanation": "Lindberg calls Duhem's reading “clever” and “not entirely wrong”—the decree did encourage non-Aristotelian speculation, so the first option is wrong—but in 1277 the boundaries between Aristotle and theology were still being negotiated. Its primary significance is as a conservative backlash.",
+      "terms": [
+        "pierre-duhem",
+        "condemnation-of-1277"
+      ],
+      "pages": "247–248"
+    },
+    {
+      "id": "w7-lindberg-q12",
+      "type": "mcq",
+      "prompt": "What did the distinction between God's absolute and ordained power accomplish for natural philosophers?",
+      "choices": [
+        "It proved that miracles never actually occur",
+        "It made experiment the required method of natural philosophy",
+        "It gave philosophers authority over theological questions",
+        "It preserved divine omnipotence while assuring a stable natural order worth investigating"
+      ],
+      "answer": 3,
+      "explanation": "Absolutely, God could have made any non-contradictory world; in fact he chose this one and consistently upholds its order, rare exceptions aside. The formula “safeguarded absolute divine omnipotence” without sacrificing regularity. It did not mandate experiment—Lindberg says that waited until the 17th century.",
+      "terms": [
+        "absolute-and-ordained-power"
+      ],
+      "pages": "252–253"
+    },
+    {
+      "id": "w7-lindberg-q13",
+      "type": "mcq",
+      "prompt": "According to Lindberg, did the medieval emphasis on divine omnipotence and nature's contingency produce experimental science?",
+      "choices": [
+        "Yes—it led directly to systematic experimentation in the fourteenth century",
+        "No—the record shows no dramatic rise in experiment, which had to wait until the seventeenth century",
+        "No—it made all serious natural philosophy impossible",
+        "Yes—Tempier ordered masters to test Aristotle's claims by experiment"
+      ],
+      "answer": 1,
+      "explanation": "Lindberg finds the omnipotence-to-empiricism argument plausible but unsupported by the historical record, and suggests other sources such as belief in the Fall's damage to human intellect. The third option is the opposite exaggeration, which ignores the absolute/ordained distinction.",
+      "terms": [
+        "absolute-and-ordained-power",
+        "condemnation-of-1277"
+      ],
+      "pages": "252–253"
+    },
+    {
+      "id": "w7-lindberg-q14",
+      "type": "mcq",
+      "prompt": "What was a medieval *universitas*, and why did its nature matter?",
+      "choices": [
+        "A guild of masters or students that owned no real estate, so the threat of moving gave it leverage",
+        "A royal charter granting land and buildings that tied scholars to one city",
+        "A monastic school for training monks in theology",
+        "A papal office that dictated the curriculum of every school in Europe"
+      ],
+      "answer": 0,
+      "explanation": "A *universitas* was simply an association pursuing common ends—“not a piece of land or a collection of buildings or even a charter.” Owning no property made early universities mobile, so the threat of leaving won concessions. Universities emerged gradually; charters came after the fact.",
+      "terms": [
+        "universities"
+      ],
+      "pages": "218–219"
+    },
+    {
+      "id": "w7-lindberg-q15",
+      "type": "mcq",
+      "prompt": "Which statement best describes the 12th-century translation movement as Lindberg presents it?",
+      "choices": [
+        "It was driven mainly by contact with the Middle East during the Crusades",
+        "It was guided by utility—medicine, astronomy, and astrology first—and centered in Spain and Italy",
+        "It translated Aristotle's metaphysics first and medicine last",
+        "It drew only on Greek originals, since Arabic texts were considered heretical"
+      ],
+      "answer": 1,
+      "explanation": "Lindberg says the aim “was clearly utility”: medicine and astronomy, then astrology, then Aristotle's philosophical foundations. Spain (Arabic) and Italy and Sicily (Greek) were the centers; the Crusades “had a minimal impact on translations.”",
+      "terms": [
+        "latin-translation-movement",
+        "gerard-of-cremona"
+      ],
+      "pages": "215–217"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 711,
+      "date": "711",
+      "event": "North African Muslims cross into Spain, beginning Islamic rule in al-Andalus",
+      "pages": "200–201"
+    },
+    {
+      "year": 768,
+      "date": "768",
+      "event": "Charlemagne inherits the Frankish kingdom (rules until his death in 814)",
+      "termId": "charlemagne",
+      "pages": "194"
+    },
+    {
+      "year": 967,
+      "date": "967",
+      "event": "Gerbert of Aurillac travels to Catalonia to study mathematics with Bishop Atto of Vich",
+      "termId": "gerbert-of-aurillac",
+      "pages": "201"
+    },
+    {
+      "year": 999,
+      "date": "999",
+      "event": "Gerbert becomes Pope Sylvester II through Emperor Otto III's patronage",
+      "termId": "gerbert-of-aurillac",
+      "pages": "199"
+    },
+    {
+      "year": 1085,
+      "date": "1085",
+      "event": "Toledo falls to Christian forces; its Arabic library later fuels translation",
+      "termId": "latin-translation-movement",
+      "pages": "216"
+    },
+    {
+      "year": 1140,
+      "date": "late 1130s–early 1140s",
+      "event": "Gerard of Cremona comes to Spain seeking the *Almagest* and finds it in Toledo",
+      "termId": "gerard-of-cremona",
+      "pages": "216"
+    },
+    {
+      "year": 1150,
+      "date": "by 1150",
+      "event": "Masters of Bologna achieve university status (Paris by c. 1200, Oxford by 1220)",
+      "termId": "universities",
+      "pages": "219"
+    },
+    {
+      "year": 1210,
+      "date": "1210",
+      "event": "Council of bishops at Paris forbids teaching Aristotle's natural philosophy in the arts faculty",
+      "termId": "paris-bans-on-aristotle",
+      "pages": "226"
+    },
+    {
+      "year": 1215,
+      "date": "1215",
+      "event": "Papal legate Robert de Courçon renews the Paris ban",
+      "termId": "paris-bans-on-aristotle",
+      "pages": "226"
+    },
+    {
+      "year": 1231,
+      "date": "1231",
+      "event": "Gregory IX renews the ban until Aristotle's books are “examined and purged of all suspected error”",
+      "termId": "paris-bans-on-aristotle",
+      "pages": "227"
+    },
+    {
+      "year": 1255,
+      "date": "1255",
+      "event": "Paris arts faculty makes lectures on all known works of Aristotle mandatory",
+      "termId": "paris-bans-on-aristotle",
+      "pages": "228"
+    },
+    {
+      "year": 1270,
+      "date": "1270",
+      "event": "Bishop Étienne Tempier condemns 13 propositions of the radical Aristotelians",
+      "termId": "condemnation-of-1277",
+      "pages": "246"
+    },
+    {
+      "year": 1277,
+      "date": "1277",
+      "event": "Tempier condemns 219 propositions, including 15–20 drawn from Aquinas",
+      "termId": "condemnation-of-1277",
+      "pages": "246"
+    },
+    {
+      "year": 1323,
+      "date": "1323",
+      "event": "Pope John XXII canonizes Thomas Aquinas; in 1325 Paris revokes the 1277 articles touching his teaching",
+      "termId": "thomas-aquinas",
+      "pages": "250"
+    },
+    {
+      "year": 1341,
+      "date": "1341",
+      "event": "New Paris masters of arts must swear to teach Aristotle and “his commentator Averroes”",
+      "termId": "ibn-rushd",
+      "pages": "251"
+    }
+  ]
+}

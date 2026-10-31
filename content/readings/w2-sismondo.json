@@ -1,0 +1,2864 @@
+{
+  "id": "w2-sismondo",
+  "week": 2,
+  "author": "Sergio Sismondo",
+  "title": "An Introduction to Science and Technology Studies",
+  "chapter": "Ch. 1, “The Prehistory of Science and Technology Studies”; Ch. 2, “The Kuhnian Revolution” (2nd ed.)",
+  "pages": "1–22",
+  "themes": [
+    "what-is-science",
+    "continuity-vs-revolution",
+    "historiography",
+    "experiment-and-evidence",
+    "authority-and-credibility",
+    "craft-and-practical-knowledge"
+  ],
+  "guide": {
+    "oneLiner": "Sismondo sketches the ‘standard view’ of science — positivism, Popper, realism, Merton, technology as applied science — then shows how Kuhn’s *Structure* (1962) challenged it with paradigms, normal science, revolutions and incommensurability.",
+    "thesis": "Sismondo argues that the ‘common picture’ of science — a formal, method-driven activity that steadily accumulates truths — is less a description of science than an ideal. Logical positivism, Popper’s falsificationism, realism and Merton’s functionalism all locate science’s success and authority in standards or norms, and each runs into logical trouble (the problem of induction, the Duhem–Quine thesis, underdetermination); technology, meanwhile, is dismissed as mere applied science. Kuhn’s *Structure* broke with this by treating science as ‘what scientists do’: communities share paradigms, do puzzle-solving normal science, set anomalies aside, and only in crises undergo non-cumulative revolutions. Sismondo then tempers Kuhn: radical incommensurability fails, paradigms are linked by continuity, and science holds together through disunified, overlapping practices, trading zones and boundary objects. Kuhn’s lasting legacy was to open space for studying scientific practice in local terms — the starting point of STS.",
+    "context": "The opening chapters of Sergio Sismondo’s textbook *An Introduction to Science and Technology Studies* (2nd ed.). Chapter 1 is a ‘prehistory’ — the philosophical and sociological views that STS defines itself against — and Chapter 2 presents Kuhn as the bridge to STS, then qualifies him. It is assigned for the Sept 2 lecture “What is Science?” to supply analytical vocabulary (paradigm, normal science, revolution, Whig history, falsifiability) used all semester.",
+    "sections": [
+      {
+        "title": "A common picture of science",
+        "pages": "1",
+        "summary": "Sismondo starts from a ‘common picture’ of science that matches where science studies stood some 50 years ago, still dominates popular understanding, and serves scientists as ‘something like a mythic framework’. Science is a formal activity that accumulates knowledge by confronting nature through a systematic method, so scientists considering the same evidence agree. The picture serves as a foil for STS.",
+        "points": [
+          "Science progresses through a systematic method that lets the natural world help evaluate theories",
+          "Different scientists should perform experiments similarly and accept or reject the same hypotheses on the same evidence",
+          "Technology sits at the margins, ‘typically seen as simply the application of science’",
+          "Two philosophical versions: logical positivism (Vienna Circle) and falsificationism (Karl Popper)"
+        ]
+      },
+      {
+        "title": "Logical positivism and the problem of induction",
+        "pages": "1–3",
+        "summary": "The Vienna Circle (early 1930s) sought to extend the scientific worldview into the social sciences and philosophy. For positivists a theory’s meaning is exhausted by what would verify or falsify it — a ‘condensed summary of possible observations’ built up inductively. Box 1.1 explains Hume’s problem of induction, which no logic of science can dissolve.",
+        "points": [
+          "Positivism was widely absorbed by scientists and others seeking rigor, but later narrowed into technical philosophy of science",
+          "Problem 1 — ‘synonyms’: Copernican and Ptolemaic astronomy made roughly equivalent predictions yet meant very different things",
+          "Problem 2 — abstract theories are not directly tied to observations, yet abstraction does not make them meaningless",
+          "Box 1.1: Hume (18th century) — why should case n+1 resemble the first n? Appealing to nature’s regularity is circular",
+          "Wittgenstein and Goodman: even a perfectly regular nature leaves the problem, because ‘sameness’ is not fully defined",
+          "Popper: no principle of induction is true — ‘the sun rises every 24 hours’ fails in polar regions"
+        ]
+      },
+      {
+        "title": "Falsificationism and the Duhem–Quine thesis",
+        "pages": "4–5",
+        "summary": "Popper, once on the edges of the Vienna Circle, sought a demarcation criterion: genuine scientific theories are falsifiable, making risky predictions; theories whose predictions fail are false, and survivors are only provisionally accepted. But abstract theories need extra assumptions to predict, and scientists reasonably explain away failures. Box 1.2’s Duhem–Quine thesis shows a theory is never tested alone.",
+        "points": [
+          "Pseudo-sciences (Marxism, Freudianism) can explain, or explain away, anything",
+          "Theories are imaginative creations; there is a strict method only for evaluating them",
+          "Progress through ‘conjectures and refutations’",
+          "Problems: most theories need ‘a whole host of extra assumptions’ to predict (Putnam); scientists ‘quite reasonably’ explain away failures",
+          "Box 1.2: a theory is tested within a ‘web of belief’ — data, auxiliary hypotheses, instruments",
+          "Newton fudged his moon data rather than abandon gravity; later physicists blamed the optical assumptions"
+        ]
+      },
+      {
+        "title": "Realism, progress and Merton’s norms",
+        "pages": "6–8",
+        "summary": "Realism holds that science progresses toward truth and that most theories are approximately true; only truth seems to explain growing predictive and technical power, and real progress requires systematic method. Box 1.3 shows theories are underdetermined by evidence. Merton’s functionalism adds a social side: norms that reward behavior producing certified knowledge. Together these views make the standard picture a view of ideal science.",
+        "points": [
+          "Progress: rising precision (even in astronomy), scope and technical ability",
+          "Box 1.3: infinitely many lines fit the same data; simplicity and elegance criteria lead back to induction",
+          "Instrumentalists (van Fraassen) vs. realists (Boyd)",
+          "Merton’s functionalism dominated sociology of science through the 1960s: science’s function is providing certified knowledge",
+          "Nothing particularly ‘scientific’ about scientists themselves; the reward structure does the work",
+          "Popper and Polanyi: an individualist, republican ideal of science",
+          "Shared assumption: standards or norms are the source of science’s success and authority"
+        ]
+      },
+      {
+        "title": "A view of technology",
+        "pages": "8–10",
+        "summary": "Technology is usually seen as straightforward applied science, following a linear model from basic science to production, so debate focuses on its effects; this view tends toward technological determinism. Mumford, Heidegger, Dewey and Ellul all treat modern technology as shaped by scientific rationality. Post-war critics and the 1970s ‘Science, Technology and Society’ movement made science’s social effects a reform issue.",
+        "points": [
+          "Linear model: basic science → applied science → development and production",
+          "Mumford: ‘life-oriented’ polytechnics vs. monotechnics producing dehumanizing ‘mega machines’",
+          "Heidegger, ‘The Question Concerning Technology’: modern technology turns the world into resources — a ‘disenchantment of the world’",
+          "Ellul: technique as ‘the totality of methods rationally arrived at and having absolute efficiency’",
+          "After Hiroshima and Nagasaki: *The Bulletin of the Atomic Scientists*; Pugwash Conferences (from 1955); Union of Concerned Scientists; Science for the People",
+          "From the 1970s, ‘Science, Technology and Society’ linked understanding science socially with promoting socially responsible science"
+        ]
+      },
+      {
+        "title": "A preview of STS",
+        "pages": "10–11",
+        "summary": "STS assumes science and technology are thoroughly social: practitioners belong to communities that set standards, must persuade peers and compete for resources, and have investments in skills and prestige. It is anti-essentialist — there is no privileged scientific method — and studies how knowledge and artifacts are constructed, while (in almost all cases) giving the material world a role.",
+        "points": [
+          "‘There is no abstract and logical scientific method apart from evolving community norms’",
+          "Rhetorical work is crucial; wider conflicts (gender, race, class, nation) can be mirrored in science",
+          "Neither science nor technology is a ‘natural kind’",
+          "Crude social constructivism leaves nature no role; almost all STS is more subtle",
+          "STS ‘tends to reject many of the elements of the common view of science’"
+        ]
+      },
+      {
+        "title": "Kuhn’s challenge: Whig history, paradigms and normal science",
+        "pages": "12–14",
+        "summary": "Kuhn’s *Structure* (1962) rejected the formalist, normative view: science is ‘merely what scientists do’, and its history is normal science punctuated by revolutions. One target was Whig history. In normal science a community shares a paradigm — exemplary achievements, accepted theories, key problems and methods — and solves puzzles, treating failures as the researcher’s fault. Box 2.1 explains science’s present-centered ‘modernity’.",
+        "points": [
+          "Kuhn reworked parts of the standard picture, informed by rationalism, positivist views of meaning, and Wittgenstein on forms of life and perception",
+          "Whig history (since Butterfield 1931) treats moves toward present beliefs as more rational and less in need of explanation",
+          "‘Paradigm’ originally meant a grammatical model; examples: Newton’s mechanics, Lavoisier’s chemistry, Mendel’s genetics",
+          "A paradigm’s theoretical side is a worldview; its practical side a form of life (e.g. Lavoisier and the balance)",
+          "Normal science is puzzle-solving; anomalies are ‘fodder for future researchers’; textbooks and training socialize students",
+          "Box 2.1 (Price): science has grown exponentially; 80–90% of all scientists who ever lived are alive now"
+        ]
+      },
+      {
+        "title": "Crisis, revolution and incommensurability",
+        "pages": "14–17",
+        "summary": "Accumulating anomalies become real problems, producing crisis; younger scientists adopt an alternative that solves central problems, and older ones are marginalized. Revolutions both build and destroy, so they are not progressive. Kuhn even claimed paradigms are incommensurable — rooted in positivist meaning, theory-dependent observation and his historian’s experience — but radical incommensurability fails, and by 1965 Kuhn meant only ‘incomplete communication’.",
+        "points": [
+          "Box 2.2: foundationalism (knowledge built on firm foundations) fails — even sense impressions are not secure",
+          "Progress is easiest to recognize within normal science",
+          "Most radical implication: ‘Science does not track the truth’",
+          "Hanson: there is no raw observation — observation is theory-dependent",
+          "Newton’s physics looks modern only when rewritten for textbooks, not beside his religious and alchemical work",
+          "Semantic incommensurability is widely rejected (e.g. Davidson); historians’ ability to challenge present-centered readings shows its limits"
+        ]
+      },
+      {
+        "title": "Continuity and disunity",
+        "pages": "17–18",
+        "summary": "Without radical incommensurability, paradigms must be linked by continuity. Historians explain innovation as a reworking of available resources; total ruptures would be ‘akin to magic’. Galison shows instruments, theories and experiments change at different times, so science is stable because it is disunified, like Wittgenstein’s thread. Box 2.3 broadens theory-dependence to theory- and practice-dependence.",
+        "points": [
+          "Barnes: complete ruptures in ideas or practices are inexplicable",
+          "Galison (1997): new particle detectors were first used for the same experiments and theories as their predecessors",
+          "Discontinuity in one realm is bounded by continuity in others",
+          "Wittgenstein: a thread’s strength lies ‘in the overlapping of many fibres’",
+          "Box 2.3: scientific observation is rarely brute perception; much data is machine-collected and then organized"
+        ]
+      },
+      {
+        "title": "Communicating among social worlds",
+        "pages": "19–21",
+        "summary": "Incommensurability raises the question of how people across boundaries communicate. Disciplines are ‘epistemic cultures’, yet they interact. Galison’s trading zones work through pidgins; Star and Griesemer’s boundary objects coordinate different social worlds; often researchers simply translate. These concepts may overstate the barriers; a disunified science still hangs together.",
+        "points": [
+          "Trading zones (Galison): collaboration via simplified languages without full assimilation",
+          "Feynman diagrams spread in the 1950s and were adapted into local styles (Kaiser)",
+          "Boundary objects (Star and Griesemer 1989): standardized specimen records at Berkeley’s Museum of Vertebrate Zoology",
+          "Other boundary objects: engineers’ sketches, climate-model parameterizations, breeds of rabbits and poultry",
+          "Multidisciplinary researchers often communicate by straightforward translation (Duncker)"
+        ]
+      },
+      {
+        "title": "Conclusion: Kuhn’s impact",
+        "pages": "21–22",
+        "summary": "*Structure* made ‘paradigm’ common usage and challenged every element of the standard view: communities organized around ideas and practices (against Merton), theory change driven by vision rather than data (against positivism), anomalies set aside (against Popper), and history as change rather than progress. Though read as irrational, it can look conservative; its legacy is studying scientific practice in local terms.",
+        "points": [
+          "Against functionalism: communities are organized bottom-up around ideas and practices",
+          "Against positivism: theory change is driven by changes of vision; data is subordinate to theory",
+          "Against falsificationism: anomalies are set aside except during revolutions",
+          "Read as ‘mob rule’, yet ‘difficult to find much irrationalism there’ (Fuller: perhaps politically conservative)",
+          "Few specific ideas survive intact, but *Structure* ‘profoundly affected’ science and technology studies"
+        ]
+      }
+    ],
+    "keyQuotes": [
+      {
+        "quote": "Therefore, the view of science we have seen so far is not merely an abstraction from science, but is importantly a view of ideal science.",
+        "page": "8",
+        "context": "Sismondo summing up positivism, falsificationism, realism and Merton’s functionalism.",
+        "whyItMatters": "The key critique: the standard view is normative (how science should work), not descriptive — the opening that Kuhn and STS exploit."
+      },
+      {
+        "quote": "For Popper, the key task of philosophy of science is to provide a demarcation criterion, a rule that would allow a line to be drawn between science and non-science.",
+        "page": "4",
+        "context": "Introducing Popper’s falsificationism.",
+        "whyItMatters": "Use for the demarcation question ‘what is science?’ — and contrast with STS’s view that science is not a ‘natural kind’."
+      },
+      {
+        "quote": "There is no abstract and logical scientific method apart from evolving community norms.",
+        "page": "11",
+        "context": "Sismondo’s preview of STS’s starting assumptions.",
+        "whyItMatters": "Encapsulates the STS view; a useful Z for IDs about how past communities (universities, courts, academies) judged knowledge."
+      },
+      {
+        "quote": "Rejecting the formalist view with its normative stance, Kuhn focused on the activities of and around scientific research: in his work science is merely what scientists do.",
+        "page": "12",
+        "context": "Opening of Ch. 2 on Kuhn’s *Structure*.",
+        "whyItMatters": "Marks the shift from ideal science to actual practice — the basis for studying past science on its own terms."
+      },
+      {
+        "quote": "One of the targets of *The Structure of Scientific Revolutions* is what is known (since Butterfield 1931) as “Whig history,” history that attempts to construct the past as a series of steps toward (and occasionally away from) present views.",
+        "page": "12",
+        "context": "Sismondo introducing one target of Kuhn’s book.",
+        "whyItMatters": "The core definition for any ID on Whig history; pair with Arnold on history as an interpretation made in the present."
+      },
+      {
+        "quote": "Science does not track the truth, but creates different partial views that can be considered to contain truth only by people who hold those views!",
+        "page": "16",
+        "context": "What Sismondo calls ‘the most radical implication’ of *Structure*.",
+        "whyItMatters": "Kuhn’s anti-realist edge — contrast with the realist view of science as accumulating truths (pp. 6–7)."
+      },
+      {
+        "quote": "In a sense that I am unable to explicate further, the proponents of competing paradigms practice their trades in different worlds",
+        "page": "17",
+        "context": "Kuhn (*Structure*, p. 150), quoted by Sismondo on incommensurability.",
+        "whyItMatters": "Kuhn’s strongest statement of incommensurability — which he later softened to ‘incomplete communication’."
+      },
+      {
+        "quote": "the strength of the thread does not reside in the fact that some one fibre runs through its whole length, but in the overlapping of many fibres.",
+        "page": "18",
+        "context": "Wittgenstein, quoted by Sismondo to explain how a disunified science stays stable.",
+        "whyItMatters": "An image of continuity across ‘revolutions’: theories, instruments and experiments change at different times."
+      }
+    ],
+    "beforeYouRead": [
+      "What makes a claim ‘scientific’ — the method used, the evidence, or the community that accepts it?",
+      "Does science steadily accumulate truths? How would you know?",
+      "If an experiment contradicts a theory, should scientists always abandon the theory?",
+      "What is a ‘paradigm’, and what might a ‘paradigm shift’ involve beyond a new theory?",
+      "Is technology just applied science?"
+    ],
+    "checkYourself": [
+      {
+        "q": "What do positivism, falsificationism, realism and Merton’s functionalism have in common, according to Sismondo?",
+        "a": "All locate science’s success and authority in standards or norms — theories as logical representations of data, discarding falsified theories, good methods, or norms of behavior. Together they describe an ideal of science used to judge good and bad science, rather than actual practice.",
+        "pages": "8"
+      },
+      {
+        "q": "Why is the comparison of Copernican and Ptolemaic astronomy a problem for logical positivism?",
+        "a": "Copernican astronomy was designed to duplicate Ptolemaic predictions, so observationally the two were roughly equivalent; by positivist standards they would be ‘synonyms’, yet they clearly meant very different things (Earth at the center vs. Earth spinning around the Sun).",
+        "pages": "2"
+      },
+      {
+        "q": "What is Popper’s demarcation criterion, and why were Marxism and Freudianism pseudo-sciences?",
+        "a": "Genuine scientific theories are falsifiable, making risky predictions. Marxism and Freudianism were insulated from criticism — able to explain, or explain away, any fact — so they made no firm predictions.",
+        "pages": "4"
+      },
+      {
+        "q": "What does the Duhem–Quine thesis say, and how does Newton illustrate it?",
+        "a": "A theory is never tested alone but as part of a web of beliefs, so a failed prediction can be blamed on other parts. When Newton’s moon predictions failed he fudged the data rather than drop gravity, and later physicists traced the problem to optical assumptions.",
+        "pages": "5"
+      },
+      {
+        "q": "Describe Kuhn’s cycle of scientific change.",
+        "a": "Normal science within a shared paradigm (puzzle-solving) → anomalies accumulate and become real problems → crisis → an alternative that solves central problems is adopted, mostly by younger scientists → it becomes a new paradigm structuring a new period of normal science.",
+        "pages": "12–14"
+      },
+      {
+        "q": "What are the three roots of Kuhn’s incommensurability claim, and how did Kuhn later qualify it?",
+        "a": "A positivist view that terms get their meaning from the claims they are embedded in; the theory-dependence of observation (from Hanson); and his experience as a historian that past science is opaque. By 1965 he meant only ‘incomplete communication’ or ‘difficulty of translation’.",
+        "pages": "16–17"
+      },
+      {
+        "q": "How do critics such as Galison show continuity across ‘revolutions’?",
+        "a": "Instruments, theories and experiments change at different times — new particle detectors were first used for the same experiments and theories as old ones — so discontinuity in one realm is bounded by continuity in others. Science is stable because it is disunified, like Wittgenstein’s thread.",
+        "pages": "17–18"
+      },
+      {
+        "q": "What is a boundary object? Give Star and Griesemer’s example.",
+        "a": "An object that is a focus of attention in different social worlds yet keeps its identity, allowing coordination without much translation. At Berkeley’s Museum of Vertebrate Zoology, standardized specimen records linked amateur collectors, scientists, philanthropists and administrators.",
+        "pages": "20"
+      }
+    ],
+    "bigPicture": [
+      "Kuhn’s vocabulary (paradigm, normal science, anomaly, revolution, incommensurability) frames the course’s central question — was there a ‘Scientific Revolution’, and was it sudden or continuous? — especially in Week 9 (Kuhn’s *Copernican Revolution*) and Week 10.",
+      "Sismondo’s account of Whig history pairs with Arnold (same week): past science must be explained by its own causes and context, not by its resemblance to modern science.",
+      "The positivist ‘synonyms’ problem — Copernican and Ptolemaic astronomy making roughly equivalent predictions — anticipates the course’s point that Copernicus’s model did not win simply by being more accurate.",
+      "Newton’s fudged lunar data and his religious and alchemical research (pp. 5, 17) anticipate Week 13 on Newton, natural magic and the Royal Society.",
+      "STS’s claim that standards are set by communities prepares later themes of patronage, credibility and institutions (courts, academies, societies)."
+    ],
+    "examAngles": [
+      "Expect IDs on paradigm, normal science, anomaly, scientific revolution, incommensurability, Whig history, Popper/falsificationism, logical positivism and Kuhn — possibly also Duhem–Quine or boundary objects.",
+      "Kuhn’s concepts make strong Z clauses all semester (e.g. ‘this shows a paradigm is shared values and practices, not just a model of the universe’).",
+      "Essay: test Kuhn’s model against a case (Copernicus, Galileo, Newton), using Sismondo’s continuity critique (Barnes, Galison, Wittgenstein’s thread) to argue revolutions were neither instantaneous nor total.",
+      "For ‘what is science?’ questions, contrast the standard view (method, accumulation, ideal science, demarcation) with the STS view (community norms, local practice, anti-essentialism)."
+    ]
+  },
+  "terms": [
+    {
+      "id": "standard-view-of-science",
+      "term": "The standard view of science",
+      "aka": [
+        "common picture of science",
+        "standard picture of science",
+        "formalist view of science"
+      ],
+      "category": "concept",
+      "when": "mid-20th century (‘some 50 years ago’); still dominant in popular understanding",
+      "year": 1960,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "historiography",
+        "authority-and-credibility"
+      ],
+      "identification": "Sismondo’s ‘common picture’ of science — where science studies stood about 50 years ago and still the popular view — in which science is a formal activity that accumulates knowledge by confronting nature through a systematic method, so scientists considering the same evidence agree on truths.",
+      "significance": [
+        {
+          "x": "what positivism, falsificationism, realism and Merton’s functionalism have in common",
+          "y": "each locates science’s success and authority in standards or norms, so together they describe ideal science rather than what scientists actually do",
+          "z": "it supplies a yardstick for judging ‘good’ and ‘bad’ science — exactly the normative stance Kuhn and STS set aside in favor of studying practice",
+          "pages": "8, 12"
+        },
+        {
+          "x": "the standard view’s treatment of technology",
+          "y": "technology is relegated to ‘simply the application of science’, so debate centers on its effects while the creation of technologies goes unstudied",
+          "z": "it treats craft and engineering knowledge as derivative of science, a view STS — and histories of artisans and engineers — challenge",
+          "pages": "1, 8–11"
+        }
+      ],
+      "keyFacts": [
+        "Science as a formal activity that creates and accumulates knowledge by directly confronting the natural world",
+        "Progress comes from a systematic method that lets nature play a role in evaluating theories",
+        "Scientists considering the same evidence should accept and reject the same hypotheses",
+        "Includes logical positivism, falsificationism, realism and Merton’s functionalism",
+        "‘Not merely an abstraction from science, but… a view of ideal science’",
+        "Technology seen as ‘simply the application of science’",
+        "Serves as ‘an excellent foil’ for STS, which ‘tends to reject many of the elements’ of it"
+      ],
+      "keywords": [
+        [
+          "formal activity",
+          "formalist"
+        ],
+        [
+          "systematic method",
+          "scientific method"
+        ],
+        [
+          "accumulates",
+          "accumulation",
+          "progress"
+        ],
+        [
+          "ideal science"
+        ],
+        [
+          "norms",
+          "standards"
+        ],
+        [
+          "positivism",
+          "falsificationism",
+          "merton"
+        ],
+        [
+          "foil"
+        ]
+      ],
+      "related": [
+        "logical-positivism",
+        "falsificationism",
+        "scientific-realism",
+        "robert-merton",
+        "science-and-technology-studies",
+        "kuhn"
+      ],
+      "pitfalls": [
+        "It is not one uniform doctrine: Sismondo says it ‘includes a number of distinct elements and some healthy debates’.",
+        "Sismondo presents it as a foil, not as his own view."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "1–2"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "6–8"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "11"
+        }
+      ]
+    },
+    {
+      "id": "logical-positivism",
+      "term": "Logical positivism",
+      "aka": [
+        "positivism",
+        "Vienna Circle",
+        "positivists"
+      ],
+      "category": "concept",
+      "when": "Vienna Circle, early 1930s",
+      "year": 1930,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "experiment-and-evidence"
+      ],
+      "identification": "A philosophy of science first associated with the Vienna Circle (philosophers and scientists meeting in the early 1930s), holding that a theory’s meaning is exhausted by what observations would verify or falsify it — a theory is a ‘condensed summary of possible observations’ built up inductively.",
+      "significance": [
+        {
+          "x": "the positivist test of meaning applied to Copernican and Ptolemaic astronomy",
+          "y": "two systems designed to make roughly equivalent predictions would count as ‘synonyms’, though one centers the Earth and the other sets it spinning around the Sun",
+          "z": "theories mean more than their observations, so a choice like Copernicus’s cannot be explained by data alone",
+          "pages": "2"
+        },
+        {
+          "x": "the Vienna Circle’s original project",
+          "y": "positivism began as a program to extend the scientific worldview into the social sciences and philosophy, and was widely absorbed by scientists seeking rigor",
+          "z": "a philosophy of science can shape science’s own self-image and its ideals of what counts as ‘scientific’",
+          "pages": "1–2"
+        },
+        {
+          "x": "positivism’s legacy in Kuhn’s own work",
+          "y": "Kuhn’s incommensurability partly derives from the positivist idea that theoretical terms get their meaning from the claims and observations around them",
+          "z": "even the revolution against the standard view reworked pieces of it — a continuity that undercuts the image of total breaks",
+          "pages": "12, 16"
+        }
+      ],
+      "keyFacts": [
+        "Vienna Circle: prominent philosophers and scientists who met in the early 1930s",
+        "Aim: extend the scientific worldview into the social sciences and into philosophy itself",
+        "A theory’s meaning is exhausted by empirical and logical considerations of what would verify or falsify it",
+        "Theories are condensed summaries of possible observations built by logical manipulation of observations (Ayer, Carnap)",
+        "Theory-building is inductive: from individual data points to general statements",
+        "Problems: ‘synonyms’ (Copernican vs. Ptolemaic) and meaningful abstract claims not tied to data",
+        "Still ‘taps into deep intuitions, and cannot be entirely dismissed’"
+      ],
+      "keywords": [
+        [
+          "vienna circle"
+        ],
+        [
+          "early 1930s",
+          "1930s"
+        ],
+        [
+          "meaning"
+        ],
+        [
+          "verify",
+          "verification",
+          "verified"
+        ],
+        [
+          "summary of possible observations",
+          "summary of observations"
+        ],
+        [
+          "inductive",
+          "induction"
+        ],
+        [
+          "synonyms",
+          "copernican",
+          "ptolemaic"
+        ]
+      ],
+      "related": [
+        "standard-view-of-science",
+        "problem-of-induction",
+        "karl-popper",
+        "falsificationism",
+        "incommensurability",
+        "copernicus",
+        "ptolemy"
+      ],
+      "pitfalls": [
+        "Don’t equate positivism with falsificationism: for positivists theories are built up from observations by induction, whereas Popper’s theories are free-floating conjectures.",
+        "Sismondo says positivism ‘cannot be entirely dismissed’ — don’t present it as simply refuted."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "1–2"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "8"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "12"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "16"
+        }
+      ]
+    },
+    {
+      "id": "karl-popper",
+      "term": "Karl Popper",
+      "aka": [
+        "Sir Karl Popper",
+        "Popper"
+      ],
+      "category": "person",
+      "when": "1902–1994",
+      "year": 1902,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "experiment-and-evidence"
+      ],
+      "identification": "Political philosopher and philosopher of science, once on the edges of the Vienna Circle, who developed falsificationism: the key task of philosophy of science is demarcation, and genuine scientific theories are falsifiable, making risky predictions; he counted Marxism and Freudianism as pseudo-sciences.",
+      "significance": [
+        {
+          "x": "Popper’s demarcation criterion",
+          "y": "Marxism and Freudianism fail not for lack of evidence but because they can explain, or explain away, anything that comes up",
+          "z": "for Popper a theory is scientific because it is vulnerable to refutation, not because of how much it can explain",
+          "pages": "4"
+        },
+        {
+          "x": "Popper’s case against induction",
+          "y": "he held that no principle of induction is true — even ‘the sun rises every 24 hours’ fails, since polar regions have days without sunrise or sunset",
+          "z": "science cannot be secured by piling up confirming cases, only by tests that could prove a theory false",
+          "pages": "3"
+        },
+        {
+          "x": "Popper’s place alongside Merton and Polanyi",
+          "y": "he also defended an ‘individualist, republican ideal of science’, valuing science for its ability to progress",
+          "z": "Popper’s philosophy shared the standard view’s core faith that norms make science succeed — the faith Kuhn’s history challenged",
+          "pages": "8"
+        }
+      ],
+      "keyFacts": [
+        "Political philosopher and philosopher of science, once ‘on the edges of the Vienna Circle’",
+        "Key task of philosophy of science: a demarcation criterion between science and non-science",
+        "Genuine scientific theories are falsifiable, making risky predictions",
+        "Pseudo-sciences: Marxism and Freudianism — insulated from criticism",
+        "No true principle of induction: ‘the sun rises every 24 hours’ is false in polar regions",
+        "Science advances by ‘conjectures and refutations’ (Popper 1963)",
+        "With Michael Polanyi, supported an individualist, republican ideal of science"
+      ],
+      "keywords": [
+        [
+          "falsifiable",
+          "falsification",
+          "falsificationism"
+        ],
+        [
+          "demarcation"
+        ],
+        [
+          "risky predictions",
+          "risky prediction"
+        ],
+        [
+          "marxism",
+          "freudianism",
+          "freud",
+          "marx"
+        ],
+        [
+          "pseudo-science",
+          "pseudoscience",
+          "pseudo-sciences"
+        ],
+        [
+          "conjectures and refutations"
+        ],
+        [
+          "vienna circle"
+        ]
+      ],
+      "related": [
+        "falsificationism",
+        "problem-of-induction",
+        "logical-positivism",
+        "kuhn",
+        "robert-merton"
+      ],
+      "pitfalls": [
+        "Popper was not a logical positivist: Sismondo calls falsificationism only ‘more loosely positivist’, and Popper was merely ‘on the edges of the Vienna Circle’.",
+        "For Popper a successful theory is only provisionally accepted — never proven."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "1"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "3–4"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "8"
+        }
+      ]
+    },
+    {
+      "id": "falsificationism",
+      "term": "Falsificationism",
+      "aka": [
+        "falsifiability",
+        "demarcation criterion",
+        "conjectures and refutations"
+      ],
+      "category": "concept",
+      "when": "20th century (Karl Popper, from the 1930s)",
+      "year": 1934,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "experiment-and-evidence"
+      ],
+      "identification": "Karl Popper’s philosophy of science: theories are imaginative conjectures with no method for creating them but a strict method for evaluating them — any theory that makes no risky predictions is unscientific, any whose predictions fail is false, and survivors are only provisionally accepted.",
+      "significance": [
+        {
+          "x": "what scientists actually do when a prediction fails",
+          "y": "they often ‘quite reasonably’ blame the data or auxiliary assumptions — Newton fudged his lunar data rather than doubt gravity, and was later vindicated",
+          "z": "a failed prediction is never logically decisive, so Popper’s rule alone cannot explain how science decides between theories",
+          "pages": "4–5"
+        },
+        {
+          "x": "Kuhn’s account of anomalies in normal science",
+          "y": "anomalies are typically set aside as puzzles, and only during revolutions are they used to justify rejecting a theory",
+          "z": "falsification describes, at best, rare revolutionary moments rather than everyday scientific practice",
+          "pages": "14, 21"
+        }
+      ],
+      "keyFacts": [
+        "Theories are ‘imaginative creations’ with no method for creating them, but a strict method for evaluating them",
+        "No risky predictions → unscientific; failed predictions → false",
+        "Successful theories are accepted only provisionally, ‘until new evidence comes along’",
+        "Popper’s scientist is ‘first and foremost skeptical’",
+        "Progress = successive refinement and enlargement of theories through ‘conjectures and refutations’",
+        "Problem: abstract theories need ‘a whole host of extra assumptions’ to predict anything (Putnam)",
+        "Like positivism, it ‘still has adherents today’"
+      ],
+      "keywords": [
+        [
+          "falsifiable",
+          "falsified",
+          "falsification"
+        ],
+        [
+          "risky predictions",
+          "risky"
+        ],
+        [
+          "demarcation"
+        ],
+        [
+          "provisionally",
+          "provisional"
+        ],
+        [
+          "conjectures and refutations"
+        ],
+        [
+          "popper"
+        ],
+        [
+          "pseudo-science",
+          "pseudoscience"
+        ]
+      ],
+      "related": [
+        "karl-popper",
+        "duhem-quine-thesis",
+        "anomaly",
+        "logical-positivism",
+        "newton"
+      ],
+      "pitfalls": [
+        "Falsificationism does not say successful theories are proven true; they are only provisionally accepted.",
+        "Kuhn’s objection is historical: in practice scientists set anomalies aside instead of discarding theories."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "4–5"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "14"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "problem-of-induction",
+      "term": "Problem of induction",
+      "aka": [
+        "Hume’s problem",
+        "induction"
+      ],
+      "category": "concept",
+      "when": "18th century (David Hume)",
+      "year": 1739,
+      "importance": 2,
+      "themes": [
+        "what-is-science",
+        "experiment-and-evidence"
+      ],
+      "identification": "The problem, raised by David Hume in the 18th century, that no number of observed cases can guarantee the next one — appealing to nature’s regularity begs the question; Popper argued no principle of induction is true, and Wittgenstein and Goodman showed even ‘sameness’ is undefined.",
+      "significance": [
+        {
+          "x": "Sismondo’s remark that the problem is paralyzing in principle but rarely arises in practice",
+          "y": "the interesting question is not how to solve it but how scientists and engineers contain it, and how they cope when they cannot",
+          "z": "it turns a philosophical puzzle into a historical and sociological question about scientific practice",
+          "pages": "3"
+        },
+        {
+          "x": "the positivist hope for a ‘logic of science’",
+          "y": "positivists tried to make the inductive leap from individual facts to general claims solid — the very step Hume showed can never be guaranteed",
+          "z": "it undermines the standard view’s hope that method alone can secure scientific knowledge",
+          "pages": "2–3"
+        }
+      ],
+      "keyFacts": [
+        "Raised by David Hume’s general questions about evidence in the 18th century",
+        "Inductive arguments take n cases and extend the pattern to the n+1st — but why believe the pattern?",
+        "Appealing to the regularity of nature is circular: that regularity is what is at issue",
+        "Wittgenstein and Goodman: even a perfectly regular nature leaves the problem, since ‘sameness’ is not fully defined",
+        "Popper: there is no true principle of induction — ‘the sun rises every 24 hours’ fails in polar regions",
+        "A theoretical problem that ‘only occasionally’ becomes a practical one",
+        "Returns in underdetermination (simplicity criteria) and foundationalism (sense data cannot fix generalizations)"
+      ],
+      "keywords": [
+        [
+          "hume"
+        ],
+        [
+          "induction",
+          "inductive"
+        ],
+        [
+          "n+1",
+          "next case"
+        ],
+        [
+          "regularity of nature",
+          "regularity"
+        ],
+        [
+          "sun rises"
+        ],
+        [
+          "sameness"
+        ],
+        [
+          "popper"
+        ]
+      ],
+      "related": [
+        "logical-positivism",
+        "karl-popper",
+        "underdetermination",
+        "duhem-quine-thesis"
+      ],
+      "pitfalls": [
+        "Unlike classical skeptics, Hume challenged not particular patterns of argument but arguments from experience in general."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "2–3"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "7"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "15"
+        }
+      ]
+    },
+    {
+      "id": "duhem-quine-thesis",
+      "term": "Duhem–Quine thesis",
+      "aka": [
+        "Duhem-Quine thesis",
+        "web of belief"
+      ],
+      "category": "concept",
+      "when": "early (Duhem) and mid (Quine) 20th century",
+      "year": 1906,
+      "importance": 2,
+      "themes": [
+        "experiment-and-evidence",
+        "what-is-science"
+      ],
+      "identification": "The claim, drawn from Pierre Duhem (early 20th century) and W. V. O. Quine (mid-20th century), that a theory can never be tested in isolation: predictions rely on data, extra hypotheses and instruments — a ‘web of belief’ — so any theory can in principle survive contrary evidence.",
+      "significance": [
+        {
+          "x": "Newton’s failed predictions of the moon’s path",
+          "y": "Newton kept his theory of gravity and fudged his data, and later physicists agreed the fault lay in the optical assumptions used to interpret the observations",
+          "z": "refusing to accept an apparent falsification can be rational, which undercuts Popper’s rule",
+          "pages": "5"
+        },
+        {
+          "x": "Sismondo’s suggestion that Duhem–Quine poses a problem of deduction, not induction",
+          "y": "even neat logical deduction from theory to prediction is confounded in the real world, because blame cannot be isolated on one resource",
+          "z": "neither the inductive route (positivism) nor the deductive route (falsificationism) makes the relation between theory and data purely formal",
+          "pages": "5"
+        }
+      ],
+      "keyFacts": [
+        "What is tested is ‘an entire framework or a web of beliefs’",
+        "A failed prediction may implicate the theory, the data, extra hypotheses, measuring equipment — or something unknown",
+        "Quine: with a radical enough redesign of the web, any part can be kept or jettisoned — even rules of logic",
+        "Newton fudged his moon data rather than abandon gravity, his laws of motion or his mathematics",
+        "Later physicists traced the problem to optical assumptions; once corrected, Newton’s theory predicted excellently",
+        "Arguably a problem of deduction rather than induction"
+      ],
+      "keywords": [
+        [
+          "duhem"
+        ],
+        [
+          "quine"
+        ],
+        [
+          "web of belief",
+          "web of beliefs"
+        ],
+        [
+          "isolation",
+          "in isolation"
+        ],
+        [
+          "auxiliary",
+          "additional hypotheses",
+          "extra assumptions"
+        ],
+        [
+          "newton",
+          "moon"
+        ],
+        [
+          "deduction"
+        ]
+      ],
+      "related": [
+        "falsificationism",
+        "underdetermination",
+        "problem-of-induction",
+        "newton",
+        "karl-popper"
+      ],
+      "pitfalls": [
+        "Sismondo notes neither Duhem nor Quine ‘put the claim quite this baldly’ — it is a reconstruction of their arguments.",
+        "The thesis does not make evidence irrelevant; it says evidence cannot single out which belief to blame."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "5"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "15"
+        }
+      ]
+    },
+    {
+      "id": "underdetermination",
+      "term": "Underdetermination",
+      "aka": [
+        "underdetermination of theory by evidence"
+      ],
+      "category": "concept",
+      "when": "20th-century philosophy of science",
+      "year": 1980,
+      "importance": 2,
+      "themes": [
+        "what-is-science",
+        "experiment-and-evidence",
+        "mathematics-and-nature"
+      ],
+      "identification": "The thesis (Sismondo’s Box 1.3) that for any body of data there are in principle indefinitely many empirically equivalent explanations — like infinitely many lines fitting the same points — so choosing the ‘best’ theory is never logically conclusive.",
+      "significance": [
+        {
+          "x": "the graph of data points with competing lines of perfect fit",
+          "y": "further tests eliminate some rivals but never all, and criteria like simplicity and elegance lead straight back to the problem of induction",
+          "z": "theory choice always involves judgments beyond the data, leaving room for historical and social explanations of why scientists chose as they did",
+          "pages": "7"
+        },
+        {
+          "x": "the philosophical split over underdetermination",
+          "y": "positivists’ heirs (van Fraassen) treat theories as instruments for prediction, while realists (Boyd) insist science’s success shows some theories are approximately true",
+          "z": "whether theories describe reality or merely organize data is a live question — echoing older debates over astronomy as calculation versus physical truth",
+          "pages": "7"
+        }
+      ],
+      "keyFacts": [
+        "For every explanation there are indefinitely many others that are ‘exactly empirically equivalent’",
+        "Analogy: infinitely many lines fit the same data points (Figure 1.1)",
+        "Simplicity and elegance criteria lead back to the problem of induction",
+        "Scientists choose the best theory ‘from among those that have been seriously considered’",
+        "With infinitely many potential explanations, each could reasonably be assigned a probability of zero",
+        "Instrumentalists (e.g. van Fraassen 1980) vs. realists (e.g. Boyd 1984)"
+      ],
+      "keywords": [
+        [
+          "underdetermined",
+          "underdetermination"
+        ],
+        [
+          "empirically equivalent"
+        ],
+        [
+          "line of best fit",
+          "lines"
+        ],
+        [
+          "simplicity",
+          "elegance"
+        ],
+        [
+          "instruments",
+          "instrumentalism"
+        ],
+        [
+          "realist",
+          "realism"
+        ],
+        [
+          "seriously considered"
+        ]
+      ],
+      "related": [
+        "problem-of-induction",
+        "scientific-realism",
+        "duhem-quine-thesis",
+        "saving-the-appearances",
+        "logical-positivism"
+      ],
+      "pitfalls": [
+        "It does not mean evidence is useless: testing eliminates some rivals — but ‘there will always be infinitely many more’."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "7"
+        }
+      ]
+    },
+    {
+      "id": "scientific-realism",
+      "term": "Scientific realism",
+      "aka": [
+        "realism",
+        "realists"
+      ],
+      "category": "concept",
+      "when": "20th-century philosophy of science (part of the standard view)",
+      "year": 1960,
+      "importance": 2,
+      "themes": [
+        "what-is-science",
+        "continuity-vs-revolution",
+        "mathematics-and-nature"
+      ],
+      "identification": "The philosophers’ name for the intuition that science progresses toward truth and accumulates truths — that many or most scientific theories are approximately true; realists argue that science’s growing predictive power and technical ability can only be explained by increasing truth, built on systematic methods.",
+      "significance": [
+        {
+          "x": "the realist argument from science’s success",
+          "y": "realists see rising precision — even in an old field like astronomy — and technical power as inexplicable unless theories are approaching the truth",
+          "z": "this is the intuition Kuhn’s most radical claim attacks: that science ‘does not track the truth’ but moves between partial paradigms",
+          "pages": "6, 16"
+        },
+        {
+          "x": "the realist commitment to method",
+          "y": "if science accumulated truths by chance or genius its gains would be only occasional, so realists must also accept formal relations between data and theories",
+          "z": "realism ties the story of steady progress to the standard view’s formalism, so challenges to method also threaten that story",
+          "pages": "6"
+        }
+      ],
+      "keyFacts": [
+        "Realism: ‘many or most scientific theories are approximately true’",
+        "Progress: increases in precision, scope and technical ability (astronomical predictions keep improving)",
+        "Only an increase in truth seems to explain increasing predictive power and technical ability",
+        "Falsified theories are discarded in favor of theories that better approach the truth",
+        "Real progress requires more or less systematic methods, not luck or genius",
+        "Realists (e.g. Boyd) vs. instrumentalists (e.g. van Fraassen) on underdetermination"
+      ],
+      "keywords": [
+        [
+          "realism",
+          "realist"
+        ],
+        [
+          "approximately true"
+        ],
+        [
+          "progress",
+          "progresses"
+        ],
+        [
+          "truth",
+          "truths"
+        ],
+        [
+          "predictive power",
+          "precision"
+        ],
+        [
+          "systematic methods",
+          "method"
+        ]
+      ],
+      "related": [
+        "standard-view-of-science",
+        "underdetermination",
+        "kuhnian-revolution",
+        "kuhn"
+      ],
+      "pitfalls": [
+        "Realism is not positivism: realists claim theories approximate the truth, while positivists’ heirs treat theories as instruments for explaining and predicting."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "6–7"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "16"
+        }
+      ]
+    },
+    {
+      "id": "robert-merton",
+      "term": "Robert Merton",
+      "aka": [
+        "Robert K. Merton",
+        "Mertonian functionalism",
+        "functionalism"
+      ],
+      "category": "person",
+      "when": "1910–2003; dominant in sociology of science through the 1960s",
+      "year": 1910,
+      "importance": 2,
+      "themes": [
+        "what-is-science",
+        "authority-and-credibility"
+      ],
+      "identification": "American sociologist whose functionalist view dominated the sociology of science through the 1960s: science serves the social function of providing certified knowledge, and that function structures norms of scientific behavior that reward conduct promoting the growth of knowledge.",
+      "significance": [
+        {
+          "x": "Merton’s claim that there is nothing particularly ‘scientific’ about the people who do science",
+          "y": "science’s reliability comes from a social structure that rewards good conduct and penalizes behavior that retards knowledge, not from superior individuals",
+          "z": "it placed science’s authority in social norms — a step toward the social study of science, though still a picture of ideal science",
+          "pages": "8"
+        },
+        {
+          "x": "Kuhn’s challenge to functionalism",
+          "y": "Kuhn held that scientific communities are organized from the bottom up around shared ideas and practices, not around ideals of behavior serving an overarching goal",
+          "z": "it shifted attention from norms of conduct to the content and practices of research, opening the way to STS",
+          "pages": "21–22"
+        }
+      ],
+      "keyFacts": [
+        "Functionalist view; dominated discussions of the sociology of science through the 1960s",
+        "Science’s social function: providing certified knowledge",
+        "That function structures norms that tend to promote the accumulation of certified knowledge",
+        "Science as a well-regulated activity, steadily adding to the store of knowledge",
+        "Nothing particularly ‘scientific’ about scientists; the social structure rewards and penalizes behavior",
+        "Sismondo discusses Merton more fully in his Ch. 3"
+      ],
+      "keywords": [
+        [
+          "functionalist",
+          "functionalism"
+        ],
+        [
+          "certified knowledge"
+        ],
+        [
+          "norms"
+        ],
+        [
+          "social function"
+        ],
+        [
+          "rewards",
+          "reward"
+        ],
+        [
+          "1960s"
+        ]
+      ],
+      "related": [
+        "standard-view-of-science",
+        "kuhn",
+        "karl-popper"
+      ],
+      "pitfalls": [
+        "This excerpt does not list Merton’s specific norms (Sismondo treats them in Ch. 3); stick to ‘norms that promote certified knowledge’ unless lecture covered them.",
+        "Merton’s point concerns social structure, not that scientists are personally more honest or rational."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "6–8"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "technology-as-applied-science",
+      "term": "Technology as applied science (linear model)",
+      "aka": [
+        "linear model of innovation",
+        "applied science",
+        "technological determinism"
+      ],
+      "category": "concept",
+      "when": "20th century (e.g. Mumford 1934, Heidegger 1954, Ellul 1964)",
+      "year": 1934,
+      "importance": 2,
+      "themes": [
+        "craft-and-practical-knowledge",
+        "what-is-science"
+      ],
+      "identification": "The common view that technology is ‘the relatively straightforward application of science’, following a linear model from basic science through applied science to development and production; it focuses debate on technology’s effects and tends toward technological determinism (Mumford, Heidegger, Dewey, Ellul).",
+      "significance": [
+        {
+          "x": "what the applied-science view makes interesting about technology",
+          "y": "only its effects — on freedom, humanity and social relations — get debated, while technology is treated as a finished product whose creation goes unstudied",
+          "z": "STS reopens how artifacts are made, letting historians treat craft and engineering as knowledge-making rather than mere application",
+          "pages": "8–11"
+        },
+        {
+          "x": "Mumford’s and Heidegger’s critiques of modern technology",
+          "y": "even critics who contrasted ‘life-oriented’ polytechnics or the craft tradition with dehumanizing ‘mega machines’ assumed modern technology is shaped by scientific rationality",
+          "z": "the applied-science assumption was shared by technology’s critics as well as its champions, making it a deep feature of the standard view",
+          "pages": "9–10"
+        }
+      ],
+      "keyFacts": [
+        "Linear model of innovation: basic science → applied science → development → production",
+        "Technology ‘combines the scientific method with a practically minded creativity’",
+        "If technology is applied science, it is limited by the limits of scientific knowledge",
+        "Technological determinism: technology as the most important cause of social structures",
+        "Mumford: ‘life-oriented’ polytechnics vs. monotechnics producing ‘mega machines’",
+        "Heidegger, ‘The Question Concerning Technology’ (1954): modern technology turns the world into resources — a ‘disenchantment of the world’",
+        "Ellul: technique is ‘the totality of methods rationally arrived at and having absolute efficiency’"
+      ],
+      "keywords": [
+        [
+          "applied science"
+        ],
+        [
+          "linear model"
+        ],
+        [
+          "technological determinism",
+          "determinism"
+        ],
+        [
+          "mumford",
+          "polytechnics",
+          "monotechnics"
+        ],
+        [
+          "heidegger"
+        ],
+        [
+          "effects"
+        ],
+        [
+          "ellul",
+          "technique"
+        ]
+      ],
+      "related": [
+        "standard-view-of-science",
+        "science-and-technology-studies"
+      ],
+      "pitfalls": [
+        "Sismondo presents this view as part of the ‘prehistory’ that STS moves beyond, not as his own position."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "1"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "8–10"
+        }
+      ]
+    },
+    {
+      "id": "science-and-technology-studies",
+      "term": "Science and Technology Studies (STS)",
+      "aka": [
+        "STS",
+        "social construction of knowledge",
+        "Science, Technology and Society"
+      ],
+      "category": "concept",
+      "when": "late 20th century–present (antecedents from the 1970s)",
+      "year": 1970,
+      "importance": 3,
+      "themes": [
+        "what-is-science",
+        "historiography",
+        "authority-and-credibility",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "The field that treats science and technology as thoroughly social activities — communities set standards, rhetoric matters, and knowledge and artifacts are constructed using the material world rather than produced by a privileged method; it grew partly from the reform-minded 1970s ‘Science, Technology and Society’ movement.",
+      "significance": [
+        {
+          "x": "STS’s claim that there is ‘no abstract and logical scientific method apart from evolving community norms’",
+          "y": "standards for judging knowledge are set and revised by communities of trained practitioners rather than fixed by logic",
+          "z": "what counts as good science has a history, so historians must study past communities’ standards on their own terms",
+          "pages": "10–11"
+        },
+        {
+          "x": "STS’s anti-essentialism",
+          "y": "neither science nor technology is a ‘natural kind’ with properties that define it once and for all",
+          "z": "asking ‘what is science?’ of Aristotle or Galileo cannot be settled by a timeless definition — the course’s problem of anachronism",
+          "pages": "11"
+        },
+        {
+          "x": "how STS handles the material world",
+          "y": "despite talk of ‘social construction’, almost all STS work explores how researchers use the material world, rejecting crude claims that nature plays no role",
+          "z": "STS aims to explain how knowledge is built from social and material resources, not to dismiss it as mere opinion",
+          "pages": "11"
+        }
+      ],
+      "keyFacts": [
+        "Scientists and engineers are always members of communities that set standards and evaluate claims",
+        "Rhetorical work is crucial: researchers must convince peers and compete for resources",
+        "Actors have investments in skills, prestige, knowledge and specific theories and practices",
+        "Wider conflicts (gender, race, class, nation) can be mirrored within science",
+        "Anti-essentialist: no privileged method translates nature into knowledge, or knowledge into artifacts",
+        "Studies how knowledge and artifacts are constructed, ‘marked by the circumstances of their production’",
+        "Antecedent: ‘Science, Technology and Society’ (from the 1970s), the reform-minded ‘other STS’",
+        "Earlier critics: *The Bulletin of the Atomic Scientists*, Pugwash (from 1955), Union of Concerned Scientists, Science for the People"
+      ],
+      "keywords": [
+        [
+          "sts",
+          "science and technology studies"
+        ],
+        [
+          "thoroughly social",
+          "social activities"
+        ],
+        [
+          "community norms",
+          "communities"
+        ],
+        [
+          "constructed",
+          "construction"
+        ],
+        [
+          "anti-essentialist",
+          "natural kind"
+        ],
+        [
+          "rhetorical",
+          "rhetoric"
+        ],
+        [
+          "material world"
+        ]
+      ],
+      "related": [
+        "standard-view-of-science",
+        "kuhn",
+        "structure-of-scientific-revolutions",
+        "boundary-object",
+        "trading-zone"
+      ],
+      "pitfalls": [
+        "STS does not claim nature plays no role: Sismondo calls that view ‘crude’ and says almost all STS is more subtle.",
+        "Don’t confuse Science and Technology Studies with ‘Science, Technology and Society’, its reform-minded antecedent and now part of it."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "10–11"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "22"
+        }
+      ]
+    },
+    {
+      "id": "kuhn",
+      "term": "Thomas Kuhn",
+      "aka": [
+        "Thomas S. Kuhn",
+        "Kuhn"
+      ],
+      "category": "person",
+      "when": "1922–1996; *Structure* 1962",
+      "year": 1922,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "what-is-science",
+        "historiography"
+      ],
+      "identification": "American historian of science whose *The Structure of Scientific Revolutions* (1962) rejected the formalist, normative view of science: science is ‘merely what scientists do’, and its history consists of periods of paradigm-governed normal science punctuated by revolutions.",
+      "significance": [
+        {
+          "x": "the sources of Kuhn’s ideas",
+          "y": "his ‘revolution’ was partly an ingenious reworking of the standard pictures of science, informed by rationalism, positivist views of meaning, and Wittgenstein",
+          "z": "even Kuhn’s break with the old picture shows continuity — the very point his critics later used against his idea of complete ruptures",
+          "pages": "12, 17"
+        },
+        {
+          "x": "Kuhn’s experience as a historian",
+          "y": "he found past scientists’ problems and concepts genuinely opaque — Newton’s physics looks modern only when rewritten for today’s textbooks",
+          "z": "this difficulty fed both his incommensurability thesis and his attack on Whig history’s habit of making past science look like ours",
+          "pages": "16–17"
+        },
+        {
+          "x": "how Kuhn himself retreated on incommensurability",
+          "y": "by 1965 he said he meant only ‘incomplete communication’ or ‘difficulty of translation’, not total inability to compare paradigms",
+          "z": "paradigm shifts are less absolute than his famous language implied, so revolutions should be studied with attention to continuity",
+          "pages": "17"
+        }
+      ],
+      "keyFacts": [
+        "*The Structure of Scientific Revolutions* (1962; 2nd ed. 1970)",
+        "Science is ‘merely what scientists do’; rejected the formalist view with its normative stance",
+        "Normal science (a shared paradigm) punctuated by revolutions",
+        "Drew on rationalism, positivist views of meaning, and Wittgenstein on forms of life and perception",
+        "Borrowed from N. R. Hanson the idea that there is no raw observation",
+        "By 1965 recast incommensurability as ‘incomplete communication’ or ‘difficulty of translation’",
+        "Proponents of competing paradigms ‘practice their trades in different worlds’"
+      ],
+      "keywords": [
+        [
+          "structure of scientific revolutions"
+        ],
+        [
+          "1962"
+        ],
+        [
+          "paradigm",
+          "paradigms"
+        ],
+        [
+          "normal science"
+        ],
+        [
+          "revolution",
+          "revolutions"
+        ],
+        [
+          "incommensurable",
+          "incommensurability"
+        ],
+        [
+          "what scientists do"
+        ]
+      ],
+      "related": [
+        "structure-of-scientific-revolutions",
+        "paradigm",
+        "normal-science",
+        "anomaly",
+        "kuhnian-revolution",
+        "incommensurability",
+        "whig-history"
+      ],
+      "pitfalls": [
+        "Kuhn did not argue science is irrational; Sismondo says ‘it is difficult to find much irrationalism there’.",
+        "Don’t confuse *Structure* (1962) with Kuhn’s earlier *The Copernican Revolution* (1957), the Week 9 reading."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12–17"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21–22"
+        }
+      ]
+    },
+    {
+      "id": "structure-of-scientific-revolutions",
+      "term": "The Structure of Scientific Revolutions",
+      "aka": [
+        "Structure",
+        "Kuhn’s Structure"
+      ],
+      "category": "text",
+      "when": "1962 (2nd ed. 1970)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "historiography",
+        "what-is-science"
+      ],
+      "identification": "Thomas Kuhn’s 1962 book (2nd ed. 1970) that challenged the dominant popular and philosophical pictures of science, attacking Whig history and arguing that science alternates between paradigm-based normal science and non-cumulative revolutions; it made ‘paradigm’ an everyday word.",
+      "significance": [
+        {
+          "x": "the book’s reception",
+          "y": "it was read as calling science irrational ‘mob rule’, yet in retrospect it contains little irrationalism and can even look politically conservative",
+          "z": "its real legacy was making room to study scientific practice in local terms rather than as contributions to progress or examples of ideals",
+          "pages": "21–22"
+        },
+        {
+          "x": "how the book answers each part of the standard view",
+          "y": "against positivism, theory change follows changes of vision; against falsificationism, anomalies are set aside; against Merton, communities organize bottom-up around ideas and practices",
+          "z": "the widespread perception that history had refuted the standard view made history of science central to debates about what science is",
+          "pages": "21"
+        }
+      ],
+      "keyFacts": [
+        "Published 1962; second edition 1970",
+        "Rejected the formalist view with its normative stance: science is what scientists do",
+        "One target: ‘Whig history’ (a term used since Butterfield 1931)",
+        "Made ‘paradigm’ — a way things are done or seen — a word in common usage",
+        "Argued the history of science should be told as change, not uninterrupted progress",
+        "Sometimes read as claiming science is irrational or ‘mob rule’; arguably conservative (Fuller)",
+        "Few specific ideas survived intact, but it ‘profoundly affected’ the study of science and technology"
+      ],
+      "keywords": [
+        [
+          "1962"
+        ],
+        [
+          "kuhn"
+        ],
+        [
+          "paradigm"
+        ],
+        [
+          "whig history",
+          "whig"
+        ],
+        [
+          "normal science"
+        ],
+        [
+          "mob rule",
+          "irrational"
+        ],
+        [
+          "progress"
+        ]
+      ],
+      "related": [
+        "kuhn",
+        "paradigm",
+        "whig-history",
+        "kuhnian-revolution",
+        "science-and-technology-studies"
+      ],
+      "pitfalls": [
+        "Sismondo reports the ‘widespread perception’ that Kuhn refuted the standard view by examining history; he does not say it was definitively refuted."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21–22"
+        }
+      ]
+    },
+    {
+      "id": "whig-history",
+      "term": "Whig history",
+      "aka": [
+        "Whig interpretation of history",
+        "presentism"
+      ],
+      "category": "concept",
+      "when": "term used since Butterfield (1931)",
+      "year": 1931,
+      "importance": 3,
+      "themes": [
+        "historiography",
+        "continuity-vs-revolution"
+      ],
+      "identification": "History that constructs the past as a series of steps toward (and occasionally away from) present views — so named since Butterfield (1931) and a target of Kuhn’s *Structure*; in science it treats moves toward today’s truths as more rational and less in need of explanation.",
+      "significance": [
+        {
+          "x": "how Whig history explains past science",
+          "y": "it treats moves toward what we now believe as natural, needing no causal explanation — explaining events teleologically by the fact that they represent progress",
+          "z": "since events must follow their causes, removing Whig history makes room for explanations of irregular, non-progressive change",
+          "pages": "12"
+        },
+        {
+          "x": "Newton’s physics in modern textbooks versus its original form",
+          "y": "rewritten for today it looks strikingly modern, but in its original form — and linked to his religious and alchemical research — much less so",
+          "z": "finding old science too easy to understand in present terms is a sign of ‘interpretive violence’ to the past",
+          "pages": "16–17"
+        }
+      ],
+      "keyFacts": [
+        "Term used since Butterfield (1931)",
+        "Constructs the past as steps toward (and occasionally away from) present views",
+        "A special temptation in history of science: seeing the past ‘through the lens of the present’",
+        "Treats moves toward present truth as more rational, more natural, and less in need of causal explanation",
+        "But events must follow their causes, so progress cannot explain them teleologically",
+        "One of ‘the common buttresses of too-simple progressivism’; a target of Kuhn’s *Structure*",
+        "The danger illustrated: Newton’s physics looks modern only when rewritten for today’s textbooks"
+      ],
+      "keywords": [
+        [
+          "whig"
+        ],
+        [
+          "butterfield"
+        ],
+        [
+          "1931"
+        ],
+        [
+          "present views",
+          "presentism",
+          "lens of the present"
+        ],
+        [
+          "steps toward",
+          "progressivism",
+          "progress"
+        ],
+        [
+          "teleologically",
+          "teleological"
+        ],
+        [
+          "causal explanation",
+          "causes"
+        ]
+      ],
+      "related": [
+        "kuhn",
+        "structure-of-scientific-revolutions",
+        "newton",
+        "modernity-of-science",
+        "incommensurability"
+      ],
+      "pitfalls": [
+        "Whig history is not just ‘bias’: Sismondo’s specific complaint is that it explains past events by their progress toward the present (teleologically) rather than by their causes."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "16–17"
+        }
+      ]
+    },
+    {
+      "id": "paradigm",
+      "term": "Paradigm",
+      "aka": [
+        "paradigms",
+        "Kuhnian paradigm"
+      ],
+      "category": "concept",
+      "when": "Thomas Kuhn (1962)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "what-is-science"
+      ],
+      "identification": "Kuhn’s term for what members of a field share during normal science: recognition of key past achievements, beliefs about which theories are right, the important problems, and methods for solving them; originally meaning a grammatical model, it stresses exemplary achievements others follow (e.g. Newton’s mechanics, Lavoisier’s chemistry).",
+      "significance": [
+        {
+          "x": "the two sides of a paradigm",
+          "y": "it is both a worldview (categories for slotting phenomena) and a ‘form of life’ — Lavoisier’s paradigm included the work habits built around the balance",
+          "z": "a paradigm is more than a theory: it includes shared practices and values, so paradigm change is practical and social as well as intellectual",
+          "pages": "14"
+        },
+        {
+          "x": "the original meaning of the word ‘paradigm’",
+          "y": "it first meant a grammatical model or pattern, pointing to a concrete achievement that serves as an example for others to follow",
+          "z": "scientists learn a paradigm by imitating exemplary work through textbooks and standard problems, which explains how training transmits it",
+          "pages": "12–14"
+        }
+      ],
+      "keyFacts": [
+        "Shared by members of a field doing normal science",
+        "Components: key past achievements, beliefs about which theories are right, important problems, methods for solving them",
+        "Originally a grammatical model or pattern",
+        "Examples: Newton’s mechanics, Lavoisier’s chemistry, Mendel’s genetics",
+        "Theoretical side = a worldview; practical side = a form of life",
+        "Lavoisier: ideas about elements and conservation of mass; the balance shaped chemists’ work practices",
+        "The word came into common usage ‘largely because of Kuhn’"
+      ],
+      "keywords": [
+        [
+          "paradigm",
+          "paradigms"
+        ],
+        [
+          "kuhn"
+        ],
+        [
+          "shared"
+        ],
+        [
+          "exemplary achievement",
+          "achievement",
+          "example"
+        ],
+        [
+          "worldview"
+        ],
+        [
+          "form of life"
+        ],
+        [
+          "lavoisier",
+          "newton"
+        ]
+      ],
+      "related": [
+        "kuhn",
+        "normal-science",
+        "kuhnian-revolution",
+        "incommensurability",
+        "structure-of-scientific-revolutions"
+      ],
+      "pitfalls": [
+        "A paradigm is not just a theory or model of the world; it includes exemplary achievements, problems, methods and practices.",
+        "Life under a paradigm is not stasis — research there is creative but well structured."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12–14"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "normal-science",
+      "term": "Normal science",
+      "aka": [
+        "puzzle-solving"
+      ],
+      "category": "concept",
+      "when": "Thomas Kuhn (1962)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "what-is-science"
+      ],
+      "identification": "Kuhn’s name for research within a shared paradigm, which he calls ‘puzzle-solving’: problems are solved within the paradigm’s terms, failures reflect on the researcher rather than the paradigm, and the paradigm itself is not open to serious question.",
+      "significance": [
+        {
+          "x": "how normal science treats failure",
+          "y": "an unsolved problem reflects badly on the researcher, not the paradigm — it is simply an anomaly left for future researchers",
+          "z": "scientists do not routinely try to refute their basic theories, contradicting the Popperian picture of constant testing",
+          "pages": "14"
+        },
+        {
+          "x": "the way science students are trained",
+          "y": "textbooks with standardized histories, long apprenticeships and well-structured problems with known answers make the natural sciences ‘particularly successful at socializing practitioners’",
+          "z": "a paradigm’s stability comes from education and community, not logic alone, which is why it is rarely questioned",
+          "pages": "14"
+        },
+        {
+          "x": "where Kuhn locates scientific progress",
+          "y": "progress is easiest to recognize within normal science, when scientists readily acknowledge each other’s achievements — not across revolutions",
+          "z": "progress becomes paradigm-relative: measurable inside a framework, but not a single cumulative line through history",
+          "pages": "15–16"
+        }
+      ],
+      "keyFacts": [
+        "Done when a field shares a paradigm",
+        "‘Puzzle-solving’: problems are solved within the terms of the paradigm",
+        "Failure to solve a problem reflects on the researcher, not the paradigm",
+        "Not stasis: research is creative but ‘embedded in firm conceptual and social backdrops’",
+        "The paradigm is not open to serious question",
+        "Socialization via textbooks, apprenticeship, and well-structured problems with well-known answers",
+        "Progress is most easily recognized during normal science"
+      ],
+      "keywords": [
+        [
+          "normal science"
+        ],
+        [
+          "puzzle-solving",
+          "puzzles",
+          "puzzle"
+        ],
+        [
+          "paradigm"
+        ],
+        [
+          "textbooks",
+          "training",
+          "socializing"
+        ],
+        [
+          "anomaly",
+          "anomalies"
+        ],
+        [
+          "serious question",
+          "not questioned"
+        ]
+      ],
+      "related": [
+        "paradigm",
+        "anomaly",
+        "kuhnian-revolution",
+        "kuhn",
+        "falsificationism"
+      ],
+      "pitfalls": [
+        "Normal science is not a period of stasis or boredom — Sismondo stresses research ‘often with tremendous creativity’."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12–16"
+        }
+      ]
+    },
+    {
+      "id": "anomaly",
+      "term": "Anomaly",
+      "aka": [
+        "anomalies"
+      ],
+      "category": "concept",
+      "when": "Thomas Kuhn (1962)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "experiment-and-evidence"
+      ],
+      "identification": "In Kuhn’s account, a problem that resists solution within a paradigm; during normal science it is set aside as ‘fodder for future researchers’, but because paradigms are only partial, anomalies accumulate and may become real problems that trigger a crisis.",
+      "significance": [
+        {
+          "x": "how normal science handles anomalies",
+          "y": "contrary results are typically set aside rather than used to reject a theory; only during revolutions do anomalies justify abandoning one",
+          "z": "it directly contradicts falsificationism — scientists’ refusal to drop a theory at the first failure is normal, not irrational",
+          "pages": "14, 21"
+        },
+        {
+          "x": "the shift from ‘puzzle’ to ‘real problem’",
+          "y": "anomalies can be harmless for years, then — as more accumulate — cause the ‘discomfort and unease’ that Kuhn calls a crisis",
+          "z": "whether evidence counts against a theory depends on the state of the community and its paradigm, not on the evidence alone",
+          "pages": "14"
+        }
+      ],
+      "keyFacts": [
+        "An unsolved problem with respect to a paradigm",
+        "‘Fodder for future researchers’ during normal science",
+        "Paradigms are only ever partial representations, so anomalies accumulate",
+        "Accumulated anomalies may become ‘real problems, rather than mere puzzles’ → crisis",
+        "Against falsificationism: anomalies are typically set aside",
+        "Only during revolutions are anomalies used to justify rejecting a theory"
+      ],
+      "keywords": [
+        [
+          "anomaly",
+          "anomalies"
+        ],
+        [
+          "set aside"
+        ],
+        [
+          "accumulate",
+          "accumulation"
+        ],
+        [
+          "crisis"
+        ],
+        [
+          "puzzle",
+          "real problems"
+        ],
+        [
+          "falsification",
+          "falsificationism",
+          "popper"
+        ]
+      ],
+      "related": [
+        "normal-science",
+        "paradigm",
+        "kuhnian-revolution",
+        "falsificationism",
+        "kuhn"
+      ],
+      "pitfalls": [
+        "A single anomaly does not cause a revolution: anomalies must accumulate and take on the character of ‘real problems’."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "14"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "kuhnian-revolution",
+      "term": "Scientific revolution (Kuhn's concept)",
+      "aka": [
+        "paradigm shift",
+        "Kuhnian revolution",
+        "crisis"
+      ],
+      "category": "concept",
+      "when": "Thomas Kuhn (1962)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution"
+      ],
+      "identification": "For Kuhn, the replacement of one paradigm by another: accumulating anomalies produce a crisis, an alternative that solves central problems is adopted (especially by younger scientists), and as older scientists are marginalized it structures a new period of normal science.",
+      "significance": [
+        {
+          "x": "who adopts a new paradigm",
+          "y": "younger scientists not yet ‘fully indoctrinated’ take it up, while the old paradigm fades as older, conservative scientists become marginalized",
+          "z": "theory change depends on generations and communities, not just on evidence and logic",
+          "pages": "14"
+        },
+        {
+          "x": "whether revolutions count as progress",
+          "y": "Kuhn says revolutions are not progressive because they both build and destroy — some earlier research stops making sense under the new regime",
+          "z": "science does not simply accumulate truths, so its history should be told as change rather than uninterrupted progress",
+          "pages": "15–16, 21"
+        },
+        {
+          "x": "historians’ evidence of continuity across ‘revolutions’",
+          "y": "instruments, theories and experiments change at different times (Galison), so discontinuity in one realm is bounded by continuity in others",
+          "z": "the image of complete breaks is misleading — revolutions are neither instantaneous nor total",
+          "pages": "17–18"
+        }
+      ],
+      "keyFacts": [
+        "Sequence: anomalies accumulate → crisis → alternative paradigm → new normal science",
+        "Crisis: real problems ‘cause discomfort and unease with the terms of the paradigm’",
+        "Younger scientists adopt the alternative; older, conservative scientists are marginalized",
+        "Revolutions ‘both build and destroy’; they are not progressive",
+        "Some pre-revolutionary research ‘will fail to make sense under the new regime’",
+        "Critics (Barnes, Galison) stress continuity: complete ruptures are inexplicable"
+      ],
+      "keywords": [
+        [
+          "revolution",
+          "revolutions",
+          "paradigm shift"
+        ],
+        [
+          "crisis"
+        ],
+        [
+          "anomalies",
+          "anomaly"
+        ],
+        [
+          "younger scientists",
+          "older scientists"
+        ],
+        [
+          "not progressive",
+          "build and destroy"
+        ],
+        [
+          "continuity"
+        ],
+        [
+          "new normal science"
+        ]
+      ],
+      "related": [
+        "paradigm",
+        "normal-science",
+        "anomaly",
+        "incommensurability",
+        "kuhn",
+        "disunity-of-science"
+      ],
+      "pitfalls": [
+        "Kuhn’s ‘scientific revolutions’ are a recurring pattern in many fields (e.g. Lavoisier’s chemistry), not the same thing as ‘the Scientific Revolution’ of the 16th–17th centuries.",
+        "Kuhn does not call revolutions irrational; he says they are not cumulative progress."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "12"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "14–18"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "incommensurability",
+      "term": "Incommensurability",
+      "aka": [
+        "incommensurable",
+        "semantic incommensurability"
+      ],
+      "category": "concept",
+      "when": "Thomas Kuhn (1962; softened by 1965)",
+      "year": 1962,
+      "importance": 3,
+      "themes": [
+        "continuity-vs-revolution",
+        "historiography"
+      ],
+      "identification": "Kuhn’s claim that theories from different paradigms lack a common measure, because key terms change meaning and people in different paradigms see the world differently — proponents ‘practice their trades in different worlds’; by 1965 Kuhn softened it to ‘incomplete communication’ or ‘difficulty of translation’.",
+      "significance": [
+        {
+          "x": "the three roots of Kuhn’s incommensurability claim",
+          "y": "it combines a positivist theory of meaning, the theory-dependence of observation, and Kuhn’s own experience as a historian that past science is often opaque",
+          "z": "a historian’s difficulty in understanding the past became a philosophical thesis about how science changes",
+          "pages": "16"
+        },
+        {
+          "x": "the fate of radical (semantic) incommensurability",
+          "y": "most philosophers and linguists reject it, and the very fact that historians can challenge present-centered readings of past science shows its limits",
+          "z": "paradigms must share enough concepts and practices to communicate, so even revolutions involve substantial continuity",
+          "pages": "17"
+        },
+        {
+          "x": "incommensurability between modern disciplines",
+          "y": "it is almost trivial that a molecular biologist’s work may be incomprehensible to an ecologist, yet the sciences still coordinate through trading zones, boundary objects and translation",
+          "z": "the real question is how communication across social worlds is achieved — something STS studies empirically",
+          "pages": "19–21"
+        }
+      ],
+      "keyFacts": [
+        "‘Lacking a common measure’ between theories of different paradigms",
+        "Root 1: positivist view of meaning — terms get their meaning from the claims they are embedded in",
+        "Root 2: theory-dependence of observation (from N. R. Hanson)",
+        "Root 3: Kuhn’s experience as a historian that past science is hard to make sense of",
+        "Kuhn: proponents of competing paradigms ‘practice their trades in different worlds’ (*Structure*, p. 150)",
+        "Semantic incommensurability is widely rejected (e.g. Davidson)",
+        "By 1965 Kuhn meant only ‘incomplete communication’ or ‘difficulty of translation’"
+      ],
+      "keywords": [
+        [
+          "incommensurable",
+          "incommensurability"
+        ],
+        [
+          "common measure"
+        ],
+        [
+          "meaning",
+          "meanings"
+        ],
+        [
+          "different worlds"
+        ],
+        [
+          "translation",
+          "communication"
+        ],
+        [
+          "1965"
+        ],
+        [
+          "see the world differently",
+          "theory-dependence"
+        ]
+      ],
+      "related": [
+        "paradigm",
+        "kuhnian-revolution",
+        "theory-dependence-of-observation",
+        "kuhn",
+        "trading-zone",
+        "boundary-object"
+      ],
+      "pitfalls": [
+        "Kuhn himself retreated from the strong version — by 1965 he meant ‘incomplete communication’, not total incomparability.",
+        "Incommensurability does not require different subject matter: scientists can fail to communicate ‘even when dealing with the same subject matter’."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "15–17"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "19–21"
+        }
+      ]
+    },
+    {
+      "id": "theory-dependence-of-observation",
+      "term": "Theory-dependence of observation",
+      "aka": [
+        "theory-laden observation",
+        "no raw observation"
+      ],
+      "category": "concept",
+      "when": "N. R. Hanson (1958); Kuhn (1962)",
+      "year": 1958,
+      "importance": 2,
+      "themes": [
+        "experiment-and-evidence",
+        "what-is-science"
+      ],
+      "identification": "The claim, from N. R. Hanson (1958) and adopted by Kuhn, that there is no raw observation: we see recognizable objects and patterns, not dots and lines, so observation is guided by concepts — and during revolutions people ‘stop seeing one way, and start seeing another’.",
+      "significance": [
+        {
+          "x": "how scientific observation actually works",
+          "y": "it is rarely brute perception by an isolated individual — much data is machine-collected and then organized by scientists to display phenomena publicly",
+          "z": "if that organizing counts as observation, theory-dependence is straightforward, and evidence cannot serve as a neutral foundation for theory",
+          "pages": "18"
+        },
+        {
+          "x": "theory and practice dependence more broadly",
+          "y": "background beliefs decide which objects are worth looking at, which experiments to design, and what information counts as relevant to remember and communicate",
+          "z": "evidence is shaped by a community’s practices before any test begins, undermining both positivist and falsificationist pictures of neutral data",
+          "pages": "18"
+        },
+        {
+          "x": "the foundationalist hope that knowledge rests on secure sense experience",
+          "y": "if revolutions change what scientists observe, even beliefs about sense impressions are not perfectly secure",
+          "z": "Sismondo concludes we are ‘best off to abandon’ the metaphor of solid foundations for knowledge",
+          "pages": "15"
+        }
+      ],
+      "keyFacts": [
+        "From N. R. Hanson (1958); central to Kuhn’s incommensurability",
+        "We see recognizable objects and patterns, not dots and lines",
+        "During revolutions people ‘stop seeing one way, and start seeing another way’",
+        "Psychologists show expectations shape how people interpret images",
+        "Scientific observation is rarely ‘brute perception, experienced by an isolated individual’ (Daston)",
+        "Much data is machine-collected, then organized by scientists to display phenomena (Bogen and Woodward)",
+        "Undermines foundationalism: even beliefs about sense impressions are not perfectly secure"
+      ],
+      "keywords": [
+        [
+          "theory-dependent",
+          "theory-dependence",
+          "theory-laden"
+        ],
+        [
+          "hanson"
+        ],
+        [
+          "raw observation"
+        ],
+        [
+          "seeing",
+          "see differently",
+          "perception"
+        ],
+        [
+          "background beliefs",
+          "beliefs"
+        ],
+        [
+          "foundationalism",
+          "foundations"
+        ]
+      ],
+      "related": [
+        "incommensurability",
+        "kuhn",
+        "paradigm",
+        "logical-positivism"
+      ],
+      "pitfalls": [
+        "The claim is not that observations are invented but that they are interpreted through concepts; Sismondo notes substantial disagreement about how much this matters for science."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "15–16"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "18"
+        }
+      ]
+    },
+    {
+      "id": "disunity-of-science",
+      "term": "Disunity of science (Wittgenstein’s thread)",
+      "aka": [
+        "disunified science",
+        "Wittgenstein’s thread",
+        "continuity across revolutions"
+      ],
+      "category": "concept",
+      "when": "1980s–1990s (Barnes 1982; Galison 1997)",
+      "year": 1997,
+      "importance": 2,
+      "themes": [
+        "continuity-vs-revolution"
+      ],
+      "identification": "The argument, drawing on Peter Galison’s 1997 study of particle detectors, that instruments, theories and experiments change at different times, so science gains stability through change by being disunified — like Wittgenstein’s thread, strong because of ‘the overlapping of many fibres’.",
+      "significance": [
+        {
+          "x": "Galison’s study of particle detectors",
+          "y": "new detectors were first used for the same experiments and theories as their predecessors, and theory change did not immediately alter instruments or experiments",
+          "z": "discontinuity in one realm is bounded by continuity in others, so the image of complete breaks between periods is misleading",
+          "pages": "17–18"
+        },
+        {
+          "x": "Wittgenstein’s image of a thread whose strength lies in overlapping fibres",
+          "y": "science’s stability comes not from one unifying method or theory but from the fact that its key components rarely change together",
+          "z": "it offers an alternative to both steady progress and total rupture — change happens strand by strand",
+          "pages": "18"
+        },
+        {
+          "x": "Barnes’s argument that complete ruptures are inexplicable",
+          "y": "every new idea, practice and object has sources, so assuming a total break would be ‘akin to magic’",
+          "z": "historians must trace even revolutionary innovations — Copernicus’s included — to reworkings of available resources",
+          "pages": "17"
+        }
+      ],
+      "keyFacts": [
+        "Barnes (1982): complete ruptures in ideas or practices are inexplicable",
+        "‘Every new idea, practice, and object has its sources’",
+        "Galison (1997): new particle detectors were first used for the same experiments and theoretical contexts as their predecessors",
+        "When theories change, experiments and instruments do not immediately change",
+        "Science gains ‘an ad hoc unity’ and ‘maintains stability through change by being disunified’",
+        "Wittgenstein: the strength of a thread lies ‘in the overlapping of many fibres’",
+        "A disunified science needs communication or coordination (Dupré; Galison and Stump)"
+      ],
+      "keywords": [
+        [
+          "disunity",
+          "disunified"
+        ],
+        [
+          "galison"
+        ],
+        [
+          "thread",
+          "fibres",
+          "fibers"
+        ],
+        [
+          "continuity"
+        ],
+        [
+          "instruments",
+          "detectors"
+        ],
+        [
+          "different times"
+        ],
+        [
+          "barnes",
+          "reworking"
+        ]
+      ],
+      "related": [
+        "kuhnian-revolution",
+        "incommensurability",
+        "trading-zone",
+        "paradigm"
+      ],
+      "pitfalls": [
+        "Disunity is not a weakness here: Sismondo argues science gains strength — ‘an ad hoc unity’ — because its parts rarely change together."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "17–18"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "21"
+        }
+      ]
+    },
+    {
+      "id": "trading-zone",
+      "term": "Trading zone",
+      "aka": [
+        "trading zones",
+        "pidgin"
+      ],
+      "category": "concept",
+      "when": "Peter Galison (1997)",
+      "year": 1997,
+      "importance": 2,
+      "themes": [
+        "transmission-and-translation",
+        "craft-and-practical-knowledge"
+      ],
+      "identification": "Peter Galison’s (1997) term for an area where different scientific or technical practices interact productively through simplified languages or ‘pidgins’, without full assimilation — so collaboration can succeed even when the groups disagree on problems or definitions.",
+      "significance": [
+        {
+          "x": "Feynman diagrams in 1950s physics",
+          "y": "they spread because they were simple and open to various interpretations, and different schools adapted them into local styles while still using them to communicate",
+          "z": "shared tools can coordinate people who do not share a full framework, softening Kuhn’s incommensurability",
+          "pages": "19"
+        },
+        {
+          "x": "Sismondo’s caution that the concept is ‘flexible, perhaps overly so’",
+          "y": "almost any communication can be described as a trading zone, and such concepts ‘may overstate difficulties in communication’ that straightforward translation often handles",
+          "z": "incommensurability in practice ‘may not always be a very serious barrier’",
+          "pages": "19–21"
+        }
+      ],
+      "keyFacts": [
+        "Coined by Peter Galison (1997)",
+        "Interaction via simplified languages or pidgins, without requiring full assimilation",
+        "Develops at the contact points of specialties, around the transfer of valuable goods",
+        "Collaboration can succeed even without agreement on problems or definitions",
+        "Example: Feynman diagrams, spread in the 1950s by visiting postdocs and adapted into local styles (Kaiser)",
+        "Disciplines as ‘epistemic cultures’ with different orientations (Knorr Cetina)"
+      ],
+      "keywords": [
+        [
+          "trading zone",
+          "trading zones"
+        ],
+        [
+          "galison"
+        ],
+        [
+          "pidgin",
+          "pidgins",
+          "simplified languages"
+        ],
+        [
+          "feynman"
+        ],
+        [
+          "assimilation"
+        ],
+        [
+          "collaboration",
+          "collaborations"
+        ]
+      ],
+      "related": [
+        "boundary-object",
+        "incommensurability",
+        "disunity-of-science"
+      ],
+      "pitfalls": [],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "19–21"
+        }
+      ]
+    },
+    {
+      "id": "boundary-object",
+      "term": "Boundary object",
+      "aka": [
+        "boundary objects"
+      ],
+      "category": "concept",
+      "when": "Star and Griesemer (1989)",
+      "year": 1989,
+      "importance": 2,
+      "themes": [
+        "transmission-and-translation",
+        "patronage-and-institutions"
+      ],
+      "identification": "Susan Leigh Star and James Griesemer’s (1989) concept, from a study of Berkeley’s Museum of Vertebrate Zoology: an object that serves as a focus of attention in different social worlds yet keeps its identity, allowing coordination without much translation — e.g. standardized specimen records.",
+      "significance": [
+        {
+          "x": "Berkeley’s Museum of Vertebrate Zoology",
+          "y": "amateur collectors, professional scientists, philanthropists and administrators held incommensurable visions of the museum, yet cooperated through standardized specimen records each group used differently",
+          "z": "knowledge-making can bind together patrons, amateurs and experts without shared goals or full agreement",
+          "pages": "20"
+        },
+        {
+          "x": "the many boundary objects STS has found, from engineers’ sketches to breeds of rabbits and poultry",
+          "y": "despite incommensurability across social boundaries there is considerable coordination and probably some communication",
+          "z": "science’s unity comes from practical coordination, not from a single method or worldview",
+          "pages": "20–21"
+        }
+      ],
+      "keyFacts": [
+        "Introduced by Susan Leigh Star and James Griesemer (1989)",
+        "Case: Berkeley’s Museum of Vertebrate Zoology",
+        "Social worlds: amateur collectors, professional scientists, philanthropists, administrators",
+        "Standardized specimen records were key boundary objects",
+        "Must be a focus of attention in different worlds and robust enough to keep its identity",
+        "Other examples: the museum itself, the animal species in its scope, the state of California",
+        "Later uses: engineers’ sketches, climate-model parameterizations, breeds of rabbits and poultry"
+      ],
+      "keywords": [
+        [
+          "boundary object",
+          "boundary objects"
+        ],
+        [
+          "griesemer",
+          "leigh star"
+        ],
+        [
+          "museum of vertebrate zoology",
+          "berkeley"
+        ],
+        [
+          "specimen records",
+          "standardized records"
+        ],
+        [
+          "social worlds"
+        ],
+        [
+          "coordination"
+        ]
+      ],
+      "related": [
+        "trading-zone",
+        "incommensurability",
+        "science-and-technology-studies"
+      ],
+      "pitfalls": [
+        "Boundary objects coordinate action ‘without large measures of translation’ — each group keeps its own practices and meanings."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "20–21"
+        }
+      ]
+    },
+    {
+      "id": "modernity-of-science",
+      "term": "The modernity of science (Price’s exponential growth)",
+      "aka": [
+        "Derek de Solla Price",
+        "exponential growth of science",
+        "research front"
+      ],
+      "category": "concept",
+      "when": "Derek de Solla Price (1963)",
+      "year": 1963,
+      "importance": 1,
+      "themes": [
+        "historiography",
+        "patronage-and-institutions"
+      ],
+      "identification": "Sismondo’s Box 2.1: following Derek de Solla Price (1963), science has grown exponentially for some three hundred years — so 80–90% of all scientists who ever lived are alive now — giving science a present-centered outlook that leaves its past to historians.",
+      "significance": [
+        {
+          "x": "Price’s finding that 80–90% of all scientists who have ever lived are alive now",
+          "y": "for working scientists the distant past of their field is ‘almost entirely irrelevant’, buried under recent work",
+          "z": "science is ‘modern’ in having a present-centered outlook, which is why its past is left to historians to reconstruct",
+          "pages": "13"
+        },
+        {
+          "x": "the usual claim that science is a distinctively modern institution",
+          "y": "Sismondo calls its supposed exceptional rationality or freedom from local context ‘contentious’, yet finds a straightforward sense of modernity in its sheer growth",
+          "z": "calling science ‘modern’ need not imply superior rationality — a caution against triumphalist histories",
+          "pages": "13"
+        }
+      ],
+      "keyFacts": [
+        "Science’s growth has been steadily exponential over the past three hundred years (Price)",
+        "Share of US GNP doubled every 20 years; journals, institute membership and degrees every 15; articles in many sub-fields every 10",
+        "80–90% of all scientists who have ever lived are alive now",
+        "Older research is cited less; a ‘research front’ of frequently cited articles keeps moving",
+        "Science is ‘modern in the sense of having a present-centered outlook, leaving its past to historians’",
+        "Rapid growth creates an impression of youth, though individuals may contribute as much in middle age as in youth (Wray)",
+        "These growth patterns have not continued since Price’s analysis"
+      ],
+      "keywords": [
+        [
+          "de solla price",
+          "price"
+        ],
+        [
+          "exponential",
+          "doubled",
+          "doubling"
+        ],
+        [
+          "alive now",
+          "80 and 90 percent"
+        ],
+        [
+          "present-centered",
+          "present-centred"
+        ],
+        [
+          "research front"
+        ],
+        [
+          "left to historians",
+          "historians"
+        ]
+      ],
+      "related": [
+        "whig-history",
+        "normal-science"
+      ],
+      "pitfalls": [
+        "Price’s growth rates could not continue indefinitely — Sismondo notes they have not continued since Price’s analysis."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "13"
+        }
+      ]
+    },
+    {
+      "id": "newton",
+      "term": "Isaac Newton",
+      "aka": [
+        "Newton"
+      ],
+      "category": "person",
+      "when": "1642–1727",
+      "year": 1642,
+      "importance": 1,
+      "themes": [
+        "experiment-and-evidence",
+        "historiography",
+        "magic-and-the-occult"
+      ],
+      "identification": "English natural philosopher whose mechanics Sismondo cites as a Kuhnian paradigm. He also illustrates two arguments: he fudged his data when predictions of the moon’s path failed, and his physics looks modern only when rewritten for today’s textbooks, not beside his religious and alchemical research.",
+      "significance": [
+        {
+          "x": "Newton’s reaction when his lunar predictions failed",
+          "y": "he kept his theory of gravity and laws of motion and fudged the data, trusting theory and mathematics over observation — and later physicists agreed",
+          "z": "even the archetypal scientist did not follow falsificationist rules, illustrating the Duhem–Quine thesis",
+          "pages": "5"
+        },
+        {
+          "x": "Newton’s physics in its originally published form",
+          "y": "it looks ‘much less’ modern than textbook versions, especially once connected to his religious and alchemical research",
+          "z": "presenting Newton as simply modern is Whig history that does ‘interpretive violence’ to the past",
+          "pages": "16–17"
+        }
+      ],
+      "keyFacts": [
+        "Newton’s mechanics: an example of a paradigm that structured research",
+        "When predictions of the moon’s path failed, he assumed the observations were wrong and fudged his data",
+        "He judged the theory, the laws and the mathematics ‘stronger than the data’",
+        "The fault was later traced to optical assumptions; corrected, his theory predicted excellently",
+        "His physics looks ‘strikingly modern’ only when rewritten for today’s textbooks",
+        "Connections to his religious and alchemical research (Dobbs and Jacob)"
+      ],
+      "keywords": [
+        [
+          "newton"
+        ],
+        [
+          "moon",
+          "lunar"
+        ],
+        [
+          "fudged",
+          "fudge"
+        ],
+        [
+          "gravity"
+        ],
+        [
+          "alchemical",
+          "alchemy"
+        ],
+        [
+          "religious",
+          "religion"
+        ],
+        [
+          "textbooks"
+        ]
+      ],
+      "related": [
+        "duhem-quine-thesis",
+        "whig-history",
+        "paradigm",
+        "principia",
+        "alchemy"
+      ],
+      "pitfalls": [
+        "Sismondo treats Newton’s fudging as understandable — he judged theory and mathematics ‘stronger than the data’, and later physicists agreed the data were the problem."
+      ],
+      "sources": [
+        {
+          "reading": "w2-sismondo",
+          "pages": "5"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "14"
+        },
+        {
+          "reading": "w2-sismondo",
+          "pages": "16–17"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "w2-sismondo-q1",
+      "type": "mcq",
+      "prompt": "According to Sismondo, what do logical positivism, falsificationism, realism and Merton’s functionalism have in common?",
+      "choices": [
+        "They all deny that science makes progress",
+        "They all locate science’s success and authority in standards or norms, offering a view of ideal science",
+        "They all treat scientific theories as condensed summaries of observations",
+        "They were all developed by members of the Vienna Circle"
+      ],
+      "answer": 1,
+      "explanation": "‘Common to all of these views is the idea that standards or norms are the source of science’s success and authority’ — a view of ideal science. Only positivists treat theories as summaries of observations.",
+      "terms": [
+        "standard-view-of-science"
+      ],
+      "pages": "8"
+    },
+    {
+      "id": "w2-sismondo-q2",
+      "type": "mcq",
+      "prompt": "Why does the comparison of Copernican and Ptolemaic astronomy cause trouble for logical positivism?",
+      "choices": [
+        "Copernicus had far better observational data than Ptolemy",
+        "Ptolemaic astronomy could not be expressed mathematically",
+        "Copernicus rejected observation in favor of pure reason",
+        "The two systems made roughly equivalent predictions yet clearly meant very different things"
+      ],
+      "answer": 3,
+      "explanation": "If meaning is exhausted by observations, empirically equivalent systems would be ‘synonyms’ — yet one put Earth at the center and the other set it spinning around the Sun. Copernican astronomy was designed to duplicate Ptolemaic predictions, not to beat them.",
+      "terms": [
+        "logical-positivism",
+        "copernicus"
+      ],
+      "pages": "2"
+    },
+    {
+      "id": "w2-sismondo-q3",
+      "type": "mcq",
+      "prompt": "For Popper, Marxism and Freudianism were pseudo-sciences because they:",
+      "choices": [
+        "lacked a mathematical formulation",
+        "had never been tested in a laboratory",
+        "could explain, or explain away, any fact and so made no risky predictions",
+        "were rejected by the Vienna Circle"
+      ],
+      "answer": 2,
+      "explanation": "Popper’s demarcation criterion is falsifiability: genuine theories make risky predictions. Pseudo-sciences are ‘insulated from criticism, able to explain and incorporate any fact’ — for Popper, explaining everything is a weakness, not a strength.",
+      "terms": [
+        "karl-popper",
+        "falsificationism"
+      ],
+      "pages": "4"
+    },
+    {
+      "id": "w2-sismondo-q4",
+      "type": "mcq",
+      "prompt": "What does the Duhem–Quine thesis imply when a theory’s prediction fails?",
+      "choices": [
+        "The failure cannot be pinned on the theory alone, since data, auxiliary hypotheses or instruments may be at fault",
+        "The theory must be abandoned at once",
+        "The data must have been fudged",
+        "Induction, not deduction, is always the source of the error"
+      ],
+      "answer": 0,
+      "explanation": "A theory is tested as part of a web of belief, so any part can be adjusted; Newton blamed his lunar data and was later vindicated. ‘Abandon the theory’ is the answer Sismondo calls ‘too easy’ — he even calls Duhem–Quine a problem of deduction.",
+      "terms": [
+        "duhem-quine-thesis",
+        "newton"
+      ],
+      "pages": "5"
+    },
+    {
+      "id": "w2-sismondo-q5",
+      "type": "mcq",
+      "prompt": "According to Kuhn, what typically happens to an anomaly during normal science?",
+      "choices": [
+        "It immediately falsifies the paradigm",
+        "It is announced as a revolutionary discovery",
+        "It is set aside as a puzzle for future research, and failure reflects on the researcher rather than the paradigm",
+        "It proves the paradigm was irrational"
+      ],
+      "answer": 2,
+      "explanation": "In normal science the paradigm is not open to serious question; unsolved problems are ‘fodder for future researchers’. Only when anomalies accumulate into real problems and crisis do they justify rejecting a theory — contrary to falsificationism.",
+      "terms": [
+        "anomaly",
+        "normal-science"
+      ],
+      "pages": "14"
+    },
+    {
+      "id": "w2-sismondo-q6",
+      "type": "mcq",
+      "prompt": "Which best describes a Kuhnian paradigm?",
+      "choices": [
+        "A single mathematical model of nature",
+        "Shared exemplary achievements, accepted theories, key problems and methods — both a worldview and a form of life",
+        "A rule for separating science from pseudo-science",
+        "A summary of all the observations in a field"
+      ],
+      "answer": 1,
+      "explanation": "A paradigm has a theoretical side (worldview) and a practical side (form of life), e.g. Lavoisier’s elements plus his balance-centered practices. Reducing it to a model of nature misses shared problems, methods and practices; C is Popper’s demarcation criterion.",
+      "terms": [
+        "paradigm"
+      ],
+      "pages": "12–14"
+    },
+    {
+      "id": "w2-sismondo-q7",
+      "type": "mcq",
+      "prompt": "In Sismondo’s account of Kuhn, who is most likely to adopt a new paradigm?",
+      "choices": [
+        "The most senior and established scientists",
+        "Philosophers of science",
+        "Government patrons of research",
+        "Younger scientists not yet fully indoctrinated into the old paradigm"
+      ],
+      "answer": 3,
+      "explanation": "Younger scientists adopt the alternative; eventually ‘older and conservative scientists become marginalized’. Theory change is partly generational and social, not just a matter of logic and evidence.",
+      "terms": [
+        "kuhnian-revolution"
+      ],
+      "pages": "14"
+    },
+    {
+      "id": "w2-sismondo-q8",
+      "type": "mcq",
+      "prompt": "By 1965, what did Kuhn say he meant by ‘incommensurability’?",
+      "choices": [
+        "Only ‘incomplete communication’ or ‘difficulty of translation’",
+        "A total impossibility of comparing paradigms",
+        "That rival paradigms study entirely different subject matters",
+        "That older theories are simply false"
+      ],
+      "answer": 0,
+      "explanation": "Kuhn distanced himself from the strongest readings, meaning only incomplete communication or difficulty of translation, sometimes leading to ‘communication breakdown’. Scientists can fail to communicate ‘even when dealing with the same subject matter’, so C is wrong.",
+      "terms": [
+        "incommensurability",
+        "kuhn"
+      ],
+      "pages": "17"
+    },
+    {
+      "id": "w2-sismondo-q9",
+      "type": "mcq",
+      "prompt": "What is ‘Whig history’, one target of Kuhn’s *Structure*?",
+      "choices": [
+        "History written by political liberals",
+        "History that constructs the past as a series of steps toward present views",
+        "History based only on primary sources",
+        "History that emphasizes revolutions over continuity"
+      ],
+      "answer": 1,
+      "explanation": "Named since Butterfield (1931), Whig history treats moves toward present beliefs as more rational and less in need of causal explanation. ‘Political liberals’ is a tempting misreading of the name.",
+      "terms": [
+        "whig-history"
+      ],
+      "pages": "12"
+    },
+    {
+      "id": "w2-sismondo-q10",
+      "type": "mcq",
+      "prompt": "How does Peter Galison’s study of particle detectors challenge Kuhn’s picture of revolutions?",
+      "choices": [
+        "It shows that new detectors immediately overturned existing theories",
+        "It shows that physics never had paradigms",
+        "It shows instruments, theories and experiments change at different times, so discontinuity in one realm is bounded by continuity in others",
+        "It proves that observation is never theory-dependent"
+      ],
+      "answer": 2,
+      "explanation": "New detectors were first used for the same experiments and theories as their predecessors, and theory change did not instantly change instruments. Science is stable because it is disunified, like Wittgenstein’s thread — so ‘complete breaks’ are misleading.",
+      "terms": [
+        "disunity-of-science",
+        "kuhnian-revolution"
+      ],
+      "pages": "17–18"
+    },
+    {
+      "id": "w2-sismondo-q11",
+      "type": "mcq",
+      "prompt": "Star and Griesemer developed the idea of ‘boundary objects’ from a study of:",
+      "choices": [
+        "Feynman diagrams in 1950s physics",
+        "particle detectors in physics",
+        "the Vienna Circle’s meetings",
+        "Berkeley’s Museum of Vertebrate Zoology"
+      ],
+      "answer": 3,
+      "explanation": "At Berkeley’s Museum of Vertebrate Zoology, standardized specimen records let amateur collectors, scientists, philanthropists and administrators coordinate. Feynman diagrams are Sismondo’s trading-zone example; particle detectors are Galison’s continuity case.",
+      "terms": [
+        "boundary-object",
+        "trading-zone"
+      ],
+      "pages": "19–20"
+    },
+    {
+      "id": "w2-sismondo-q12",
+      "type": "mcq",
+      "prompt": "What does STS mean by calling science and technology ‘thoroughly social’?",
+      "choices": [
+        "That scientific knowledge is mere opinion in which nature plays no role",
+        "That researchers work in communities that set standards, must persuade others, and use the material world to construct knowledge",
+        "That governments should control science",
+        "That technology is simply applied science"
+      ],
+      "answer": 1,
+      "explanation": "STS sees no method apart from evolving community norms and stresses rhetoric and investments — yet ‘almost all work in STS’ explores how researchers use the material world. The ‘no role for nature’ view is what Sismondo calls the crude form.",
+      "terms": [
+        "science-and-technology-studies"
+      ],
+      "pages": "10–11"
+    },
+    {
+      "id": "w2-sismondo-q13",
+      "type": "mcq",
+      "prompt": "How does Sismondo assess readings of *Structure* as claiming that science is irrational?",
+      "choices": [
+        "In retrospect he finds little irrationalism in it and notes it can even look conservative",
+        "He agrees that Kuhn reduced science to ‘mob rule’",
+        "He argues that Kuhn was really a logical positivist",
+        "He says all of Kuhn’s specific ideas have survived intact"
+      ],
+      "answer": 0,
+      "explanation": "Kuhn violated ‘almost everybody’s ideas of the rationality and progress of science’, prompting ‘mob rule’ readings, but Sismondo says ‘it is difficult to find much irrationalism there’ and cites Fuller on its conservatism. Few of Kuhn’s ideas survived fully intact.",
+      "terms": [
+        "structure-of-scientific-revolutions",
+        "kuhn"
+      ],
+      "pages": "21–22"
+    },
+    {
+      "id": "w2-sismondo-q14",
+      "type": "mcq",
+      "prompt": "According to the theory-dependence of observation (Hanson, Kuhn):",
+      "choices": [
+        "observations are random and unreliable",
+        "we first see raw dots and lines, then infer objects from them",
+        "observation is guided by concepts, so during revolutions people start seeing differently",
+        "only machines can make genuine scientific observations"
+      ],
+      "answer": 2,
+      "explanation": "Hanson and Kuhn deny ‘raw observation’: we see recognizable objects and patterns, so observation is interpreted. Box 2.3 adds that much data is machine-collected and then organized by scientists — which makes it more theory-dependent, not less.",
+      "terms": [
+        "theory-dependence-of-observation"
+      ],
+      "pages": "16, 18"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1739,
+      "date": "18th century",
+      "event": "David Hume raises the problem of induction",
+      "termId": "problem-of-induction",
+      "pages": "3"
+    },
+    {
+      "year": 1930,
+      "date": "early 1930s",
+      "event": "The Vienna Circle meets; logical positivism takes shape",
+      "termId": "logical-positivism",
+      "pages": "1"
+    },
+    {
+      "year": 1931,
+      "date": "1931",
+      "event": "Butterfield’s critique gives ‘Whig history’ its name",
+      "termId": "whig-history",
+      "pages": "12"
+    },
+    {
+      "year": 1945,
+      "date": "after 1945",
+      "event": "After Hiroshima and Nagasaki, scientists who built the bomb start *The Bulletin of the Atomic Scientists*",
+      "termId": "science-and-technology-studies",
+      "pages": "10"
+    },
+    {
+      "year": 1950,
+      "date": "1950s",
+      "event": "Feynman diagrams spread among physicists through visiting postdocs and researchers",
+      "termId": "trading-zone",
+      "pages": "19"
+    },
+    {
+      "year": 1955,
+      "date": "from 1955",
+      "event": "The Pugwash Conferences on Science and World Affairs respond to the threat of nuclear war",
+      "termId": "science-and-technology-studies",
+      "pages": "10"
+    },
+    {
+      "year": 1958,
+      "date": "1958",
+      "event": "N. R. Hanson argues there is no raw observation",
+      "termId": "theory-dependence-of-observation",
+      "pages": "16"
+    },
+    {
+      "year": 1960,
+      "date": "through the 1960s",
+      "event": "Merton’s functionalism dominates the sociology of science",
+      "termId": "robert-merton",
+      "pages": "6"
+    },
+    {
+      "year": 1962,
+      "date": "1962",
+      "event": "Kuhn publishes *The Structure of Scientific Revolutions* (2nd ed. 1970)",
+      "termId": "structure-of-scientific-revolutions",
+      "pages": "12"
+    },
+    {
+      "year": 1963,
+      "date": "1963",
+      "event": "Derek de Solla Price analyzes the exponential growth of science",
+      "termId": "modernity-of-science",
+      "pages": "13"
+    },
+    {
+      "year": 1965,
+      "date": "by 1965",
+      "event": "Kuhn recasts incommensurability as ‘incomplete communication’ or ‘difficulty of translation’",
+      "termId": "incommensurability",
+      "pages": "17"
+    },
+    {
+      "year": 1970,
+      "date": "1970s",
+      "event": "‘Science, Technology and Society’ becomes the label for progressive academic study of science and technology",
+      "termId": "science-and-technology-studies",
+      "pages": "10"
+    },
+    {
+      "year": 1989,
+      "date": "1989",
+      "event": "Star and Griesemer introduce ‘boundary objects’",
+      "termId": "boundary-object",
+      "pages": "20"
+    },
+    {
+      "year": 1997,
+      "date": "1997",
+      "event": "Galison’s study of particle detectors introduces ‘trading zones’ and stresses continuity",
+      "termId": "disunity-of-science",
+      "pages": "17–19"
+    }
+  ]
+}
