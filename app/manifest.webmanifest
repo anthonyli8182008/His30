@@ -1,0 +1,13 @@
+{
+  "name": "His30 Study — History 30 companion",
+  "short_name": "His30 Study",
+  "description": "Evidence-based study companion for History 30: spaced retrieval, ID and essay practice, mock exams and reading guides.",
+  "start_url": "./index.html#/today",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#2e4ea6",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

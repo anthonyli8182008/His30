@@ -1,0 +1,222 @@
+/*
+ * study.js — the study engine: combines the catalog (what to learn), the store (what the student
+ * has done) and FSRS (the memory model) to answer:
+ *   - which exam are we preparing for, and which weeks does it cover?
+ *   - which cards are due / new / at risk on exam day?
+ *   - how "exam-ready" is each term, week and exam (predicted recall on exam day)?
+ *   - what is the single best next step right now?
+ */
+(function (root) {
+  'use strict';
+  const H30 = (root.H30 = root.H30 || {});
+  const U = H30.util;
+  const C = H30.catalog;
+  const F = H30.fsrs;
+  const store = H30.store;
+
+  const READY = 0.85; // predicted recall on exam day that counts as "exam-ready"
+
+  // ---------- clock (overridable for demos/tests: ?now=2026-11-03T10:00) ----------
+  const bootTime = Date.now();
+  let nowOverride = null;
+  try {
+    const q = new URLSearchParams(root.location ? root.location.search : '');
+    if (q.get('now')) nowOverride = U.parseLocal(q.get('now'));
+  } catch (e) { /* ignore */ }
+  const now = () => (nowOverride != null ? nowOverride + (Date.now() - bootTime) : Date.now());
+
+  // ---------- exams ----------
+  function examTime(exam) {
+    if (!exam) return null;
+    const override = store.state.settings.examDates[exam.id];
+    return U.parseLocal(override || exam.date);
+  }
+  const examDateIsEstimate = (exam) => !store.state.settings.examDates[exam.id] && !!exam.dateEstimated;
+  function activeExam() {
+    const sel = store.state.settings.examId;
+    if (sel && sel !== 'auto' && C.exam(sel)) return C.exam(sel);
+    const t = now();
+    const upcoming = C.exams
+      .map((e) => ({ e, t: examTime(e) }))
+      .filter((x) => x.t && U.calendarDaysBetween(t, x.t) >= 0)
+      .sort((a, b) => a.t - b.t);
+    return upcoming.length ? upcoming[0].e : C.exams[C.exams.length - 1];
+  }
+  const scopeWeeks = (exam = activeExam()) => C.examWeeks(exam, store.state.settings.finalScope);
+  function daysUntil(exam = activeExam()) {
+    const t = examTime(exam);
+    return t == null ? null : U.calendarDaysBetween(now(), t);
+  }
+
+  // ---------- cards ----------
+  const cardState = (id) => store.state.cards[id];
+  const isNew = (id) => { const s = store.state.cards[id]; return !s || s.state === 'new'; };
+  const scopeCards = (exam = activeExam()) => C.cardsForWeeks(scopeWeeks(exam), store.state.settings.cardTypes);
+
+  function dueCards(exam = activeExam(), t = now()) {
+    const end = U.studyDayEnd(t);
+    return scopeCards(exam)
+      .filter((c) => { const s = cardState(c.id); return s && s.state !== 'new' && s.due <= end; })
+      .sort((a, b) => cardState(a.id).due - cardState(b.id).due);
+  }
+  // Due anywhere in the course (reviews should not be lost when the active exam changes)
+  function dueAllCount(t = now()) {
+    const end = U.studyDayEnd(t);
+    let n = 0;
+    for (const id in store.state.cards) { const s = store.state.cards[id]; if (s.state !== 'new' && s.due <= end) n++; }
+    return n;
+  }
+  const newCards = (exam = activeExam()) => scopeCards(exam).filter((c) => isNew(c.id)).sort(C.comparePriorityFor(scopeWeeks(exam)));
+
+  /** Cards to "top up" before the exam: lowest predicted recall on exam day first. */
+  function boostCards(exam = activeExam(), limit = 40) {
+    const et = examTime(exam) || now();
+    const t = Math.max(et, now());
+    return scopeCards(exam)
+      .filter((c) => !isNew(c.id))
+      .map((c) => ({ c, r: F.retrievabilityAt(cardState(c.id), t) }))
+      .filter((x) => x.r < 0.92)
+      .sort((a, b) => (a.r - (a.c.importance - 2) * 0.05) - (b.r - (b.c.importance - 2) * 0.05))
+      .slice(0, limit)
+      .map((x) => x.c);
+  }
+
+  function grade(cardId, g, ms) {
+    const t = now();
+    const next = F.review(cardState(cardId), g, t, { retention: store.state.settings.retention });
+    store.update((st) => {
+      st.cards[cardId] = next;
+      st.log.push({ t, c: cardId, g, ms: ms || 0 });
+      const k = U.dayKey(t);
+      const a = (st.activity[k] = st.activity[k] || { reviews: 0, minutes: 0 });
+      a.reviews += 1;
+      a.minutes += Math.min(3, (ms || 20000) / 60000);
+    });
+    return next;
+  }
+  function logMinutes(minutes) {
+    const k = U.dayKey(now());
+    store.update((st) => {
+      const a = (st.activity[k] = st.activity[k] || { reviews: 0, minutes: 0 });
+      a.minutes += minutes;
+    });
+  }
+  /** Make cards due now (e.g. after missing a quiz question or a mock-exam ID). */
+  function flagForReview(termIds) {
+    const t = now();
+    store.update((st) => {
+      for (const id of termIds) {
+        const cid = `id:${id}`;
+        const s = st.cards[cid];
+        if (s && s.state !== 'new') st.cards[cid] = Object.assign({}, s, { due: Math.min(s.due, t) });
+      }
+    });
+  }
+
+  // ---------- readiness ----------
+  function termReadiness(termId, exam = activeExam()) {
+    const et = Math.max(examTime(exam) || now(), now());
+    const ids = [`id:${termId}`, `sig:${termId}`].filter((id) => store.state.settings.cardTypes[id.split(':')[0]] !== false);
+    const states = ids.map(cardState).filter((s) => s && s.state !== 'new');
+    if (!states.length || isNew(`id:${termId}`)) return { studied: false, r: 0, ready: false };
+    const r = Math.min(...states.map((s) => F.retrievabilityAt(s, et)));
+    return { studied: true, r, ready: r >= READY };
+  }
+  function readinessFor(terms, exam = activeExam()) {
+    const rs = terms.map((t) => termReadiness(t.id, exam));
+    return {
+      total: terms.length,
+      studied: rs.filter((x) => x.studied).length,
+      ready: rs.filter((x) => x.ready).length,
+      mean: terms.length ? U.mean(rs.map((x) => x.r)) : 0,
+    };
+  }
+  const scopeTerms = (exam = activeExam()) => C.termsForWeeks(scopeWeeks(exam));
+  const examReadiness = (exam = activeExam()) => readinessFor(scopeTerms(exam), exam);
+  const weekReadiness = (week, exam = activeExam()) => readinessFor(C.termsForWeeks([week]), exam);
+
+  // ---------- ID Gym ----------
+  const idAttempts = (termId) => store.state.idgym[termId] || [];
+  function idBest(termId) {
+    const a = idAttempts(termId).filter((x) => x.max);
+    return a.length ? Math.max(...a.map((x) => x.score / x.max)) : null;
+  }
+  function recommendLevel(termId) {
+    const a = idAttempts(termId);
+    if (!a.length) return isNew(`id:${termId}`) ? 1 : 2;
+    const last = a[a.length - 1];
+    const ratio = last.max ? last.score / last.max : 0;
+    if (last.level === 1) return 2;
+    if (last.level === 2) return ratio >= 0.7 ? 3 : 2;
+    return ratio >= 0.6 ? 3 : 2;
+  }
+  function recordId(termId, attempt) {
+    store.update((st) => { (st.idgym[termId] = st.idgym[termId] || []).push(Object.assign({ t: now() }, attempt)); });
+  }
+
+  /** Terms most worth practising: important, weakly remembered, never written. */
+  function weakTerms(exam = activeExam(), n = 6) {
+    return scopeTerms(exam)
+      .map((t) => {
+        const rd = termReadiness(t.id, exam);
+        const best = idBest(t.id);
+        const score = (rd.studied ? rd.r : 0.3) + (best == null ? 0 : best * 0.5) - t.importance * 0.15;
+        return { t, rd, best, score };
+      })
+      .sort((a, b) => a.score - b.score)
+      .slice(0, n);
+  }
+
+  // ---------- quizzes & calibration ----------
+  function recordQuiz(qid, ok, conf) {
+    store.update((st) => {
+      const q = (st.quiz[qid] = st.quiz[qid] || { n: 0, ok: 0 });
+      q.n += 1; if (ok) q.ok += 1; q.last = now(); q.lastOk = ok;
+      if (conf) st.calib.push({ t: now(), conf, ok });
+    });
+  }
+
+  // ---------- activity ----------
+  function daysStudiedThisWeek() {
+    const out = [];
+    const t = now();
+    for (let i = 6; i >= 0; i--) {
+      const d = U.addDays(t, -i);
+      const k = U.dayKey(d);
+      const a = store.state.activity[k];
+      out.push({ key: k, t: d, active: !!(a && (a.reviews > 0 || a.minutes >= 5)), minutes: a ? a.minutes : 0, reviews: a ? a.reviews : 0 });
+    }
+    return out;
+  }
+
+  // ---------- next best action ----------
+  function nextAction(exam = activeExam()) {
+    const due = dueCards(exam).length;
+    const fresh = newCards(exam);
+    const days = daysUntil(exam);
+    const mocks = store.state.mocks.filter((m) => m.examId === exam.id && m.finished);
+    if (!C.hasContent) return { title: 'Content not built yet', detail: 'Run npm run build to compile the study content.', route: '#/settings', minutes: 0 };
+    if (days != null && days <= 1 && boostCards(exam).length > 0) {
+      const n = Math.min(30, boostCards(exam).length);
+      return { title: `Exam boost: ${n} cards most at risk`, detail: 'Lowest predicted recall on exam day first.', route: '#/review?mode=boost', minutes: Math.round(n * 0.4) };
+    }
+    if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: 'Spaced retrieval keeps what you learned.', route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
+    if (days != null && days <= 2 && days >= 1 && !mocks.length) return { title: 'Take a timed mock exam', detail: '10 terms → write 5 IDs, plus 1 essay, in 90 minutes.', route: '#/mock', minutes: 105 };
+    if (fresh.length > 0) {
+      const n = Math.min(store.state.settings.newPerSession, fresh.length);
+      const stars = fresh[0].importance === 3 ? '★★★ ' : '';
+      return { title: `Learn ${n} new ${stars}card${n === 1 ? '' : 's'}`, detail: `${fresh.length} not yet studied for ${exam.name}.`, route: '#/review?mode=new', minutes: Math.round(n * 1.0) };
+    }
+    const weak = weakTerms(exam, 1)[0];
+    if (weak) return { title: `Write a timed ID: ${U.plain(weak.t.term)}`, detail: 'Your weakest term right now.', route: `#/idgym/${weak.t.id}`, minutes: 8 };
+    return { title: 'Plan an essay', detail: 'Five-minute outline, then compare with the model.', route: '#/essays', minutes: 10 };
+  }
+
+  H30.study = {
+    READY, now, examTime, examDateIsEstimate, activeExam, scopeWeeks, daysUntil,
+    cardState, isNew, scopeCards, dueCards, dueAllCount, newCards, boostCards, grade, logMinutes, flagForReview,
+    termReadiness, readinessFor, scopeTerms, examReadiness, weekReadiness,
+    idAttempts, idBest, recommendLevel, recordId, weakTerms,
+    recordQuiz, daysStudiedThisWeek, nextAction,
+  };
+})(typeof self !== 'undefined' ? self : this);
