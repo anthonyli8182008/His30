@@ -165,16 +165,13 @@
       </section>
     `);
 
-    // Save every guess field together, so moving quickly between fields never drops one.
-    const saveGuesses = () => saveReading(r.id, (x) => {
-      x.pre = x.pre || {};
-      main.querySelectorAll('[data-pre]').forEach((el) => { x.pre[el.dataset.pre] = el.value; });
-      const tt = main.querySelector('#thesis-try');
-      if (tt) x.thesisTry = tt.value;
+    // Each guess field saves itself immediately (the store batches writes), so moving quickly between
+    // fields never drops one and untouched fields never overwrite another tab's edits.
+    main.addEventListener('input', (e) => {
+      const pre = e.target.closest('[data-pre]');
+      if (pre) saveReading(r.id, (x) => { x.pre = x.pre || {}; x.pre[pre.dataset.pre] = pre.value; });
+      if (e.target.id === 'thesis-try') saveReading(r.id, (x) => { x.thesisTry = e.target.value; });
     });
-    main.addEventListener('input', U.debounce((e) => {
-      if (e.target.closest('[data-pre]') || e.target.id === 'thesis-try') saveGuesses();
-    }, 400));
     main.addEventListener('click', (e) => {
       const rv = e.target.closest('[data-reveal]');
       if (rv) {
@@ -229,11 +226,14 @@
     ta.addEventListener('input', countWords);
     countWords();
     setTimeout(() => ta.focus(), 50);
-    main.querySelector('#dump-done').addEventListener('click', () => {
+    main.querySelector('#dump-done').addEventListener('click', (ev) => {
+      if (ev.currentTarget.disabled) return;
+      ev.currentTarget.disabled = true; // one brain dump per press — no duplicate records
+      ta.readOnly = true;
       timer.stop();
       draft.clear();
       const res = G.mentionedTerms(ta.value, terms);
-      S.logMinutes((Date.now() - started) / 60000);
+      S.logMinutes(Math.min(timer.elapsed, 3600) / 60);
       saveReading(r.id, (x) => { (x.dumps = x.dumps || []).push({ t: S.now(), ratio: res.ratio, words: U.words(ta.value) }); });
       const misses = C.sortTerms(res.misses);
       ui.setHTML(main.querySelector('#dump-result'), html`<section class="card" style="margin-top:1rem" aria-live="polite">
@@ -245,7 +245,8 @@
       </section>`);
       main.querySelector('#dump-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-    return () => { draft.save(); if (timer) timer.stop(); };
+    H30.busy = true;
+    return () => { draft.stop(); if (timer) timer.stop(); };
   };
 
   // "More" page (mobile navigation hub)

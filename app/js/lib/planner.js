@@ -34,14 +34,17 @@
     const now = p.now;
     // Days are "study days" (they roll over at 4 am), matching how progress and checkmarks are stored.
     const today = U.studyDayStart(now);
-    const daysLeft = p.examOver ? -1 : U.calendarDaysBetween(today, p.examTime); // 0 = exam is today
+    // The exam's own calendar day is always exam day (even between midnight and 4 am).
+    const examToday = U.calendarDaysBetween(now, p.examTime) === 0;
+    const daysLeft = p.examOver ? -1 : examToday ? 0 : U.calendarDaysBetween(today, p.examTime); // 0 = exam is today
+    const firstDay = examToday ? U.startOfDay(now) : U.startOfDay(today);
     const budget = Math.max(15, p.dailyMinutes || 60);
     const nb = Object.assign({ 3: 0, 2: 0, 1: 0 }, p.newByImportance || {});
     const totalNew = nb[3] + nb[2] + nb[1];
     const weeks = p.weeks || [];
     const warnings = [];
 
-    if (daysLeft < 0) return { daysLeft, days: [], warnings: ['This exam is over. Choose the next exam in the “Studying for” menu (top of the screen on phones).'], totalNew };
+    if (daysLeft < 0) return { daysLeft, days: [], warnings: ['This exam is over.'], totalNew, over: true };
 
     // Day roles for every day until the exam (capacity uses all of them; only the first HORIZON+1 are shown)
     const roles = [];
@@ -93,7 +96,7 @@
     let weekIdx = 0;
     let essayCount = 0;
     roles.slice(0, HORIZON + 1).forEach((role, i) => {
-      const t = U.addDays(U.startOfDay(today), i);
+      const t = U.addDays(firstDay, i);
       const tasks = [];
       const add = (kind, title, minutes, detail, route) => tasks.push({ kind, title, minutes: Math.round(minutes), detail, route });
       const isToday = i === 0;

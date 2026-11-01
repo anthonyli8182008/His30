@@ -42,9 +42,10 @@
     return null;
   }
 
-  function render() {
+  function render(opts) {
     if (cleanup) { try { cleanup(); } catch (e) { console.error(e); } cleanup = null; }
     H30.ui.clearKeys();
+    H30.busy = false; // views in the middle of a session (cards, quiz, timed writing) set this again
     // Views attach event listeners to <main>; give every view a fresh element so listeners from
     // previously visited views can never pile up or fire on the wrong page.
     const old = root.document.getElementById('main');
@@ -74,7 +75,7 @@
     const h1 = main.querySelector('h1');
     root.document.title = (h1 ? h1.textContent.trim() + ' · ' : '') + 'His30 Study';
     // Move focus to the new page heading for keyboard and screen-reader users (not on first load).
-    if (render.count++ > 0) {
+    if (render.count++ > 0 && !(opts && opts.keepFocus)) {
       root.scrollTo(0, 0);
       if (h1 && !main.querySelector('[autofocus]')) { h1.setAttribute('tabindex', '-1'); h1.focus({ preventScroll: true }); }
     }
@@ -85,6 +86,11 @@
 
   function go(hash) {
     if (root.location.hash === hash) render(); else root.location.hash = hash;
+  }
+  /** Navigate without adding a history entry (for redirects, so Back never loops into them). */
+  function replace(hash) {
+    if (root.location.hash !== hash) root.history.replaceState(null, '', hash);
+    render();
   }
 
   // A link to the page you are already on (e.g. "End session", "Quit quiz", "Another round") would not
@@ -99,6 +105,7 @@
   H30.router = {
     add,
     go,
+    replace,
     refresh: render,
     start() {
       root.addEventListener('hashchange', onHashChange);

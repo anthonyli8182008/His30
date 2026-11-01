@@ -42,7 +42,7 @@
         <p class="small muted">${store.state.lastBackup ? `Last backup: ${U.fmtDate(store.state.lastBackup)}.` : 'No backup yet.'} ${Object.keys(store.state.cards).length} cards with history.</p>
         <div class="btn-row">
           <button class="btn btn-primary" id="export">${ui.icon('download')} Export backup</button>
-          <label class="btn" for="import-file">${ui.icon('upload')} Import backup</label><input type="file" id="import-file" accept="application/json,.json" class="sr-only">
+          <input type="file" id="import-file" accept="application/json,.json" class="sr-only file-proxy"><label class="btn" for="import-file">${ui.icon('upload')} Import backup</label>
           <button class="btn btn-danger" id="reset">${ui.icon('trash')} Reset all progress</button>
         </div>
       </section>
@@ -54,7 +54,7 @@
       </section>
     `);
 
-    const set = (fn, rerender = false) => { store.update((st) => fn(st.settings)); H30.applySettings(); if (rerender) H30.router.refresh(); };
+    const set = (fn, rerender = false) => { store.updateSettings(fn); H30.applySettings(); if (rerender) H30.router.refresh(); };
     main.addEventListener('change', (e) => {
       const t = e.target;
       if (t.name === 'theme') set((x) => { x.theme = t.value; });
@@ -75,6 +75,7 @@
           catch (err) { ui.toast(`Import failed: ${err.message}`, 'danger', 5000); }
         };
         reader.readAsText(t.files[0]);
+        t.value = ''; // so choosing the same file again (after Cancel or a failed import) still works
       }
     });
     main.querySelector('#export').addEventListener('click', () => {

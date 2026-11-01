@@ -71,7 +71,9 @@
   V.idgym = function (main, { params, query }) {
     const t = C.term(params.id);
     if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', action: html`<a class="btn" href="#/idgym">ID Gym</a>` })); return; }
-    const level = U.clamp(+(query.level || S.recommendLevel(t.id)), 1, 3);
+    const drafts = store.state.drafts || {};
+    const hasDraft = (lv) => drafts[`id:${t.id}:${lv}`] && !drafts[`id:${t.id}:${lv}`].deleted;
+    const level = U.clamp(+(query.level || (hasDraft(3) ? 3 : hasDraft(2) ? 2 : S.recommendLevel(t.id))), 1, 3);
     // A restored draft keeps the significance statement (X) it was written against.
     const draftKey = `id:${t.id}:${level}`;
     const prior = (store.state.drafts || {})[draftKey];
@@ -123,15 +125,20 @@
           ${movesHTML()}
           <div class="btn-row" style="margin-top:1rem"><button class="btn btn-primary" id="submit">${ui.icon('check')} Check my answer</button></div>
         </section>`);
-      const draft2 = ui.draftBinder(main, draftKey, ['f-id', 'f-y', 'f-z'], null, { sig: sigIndex });
+      const watch = new ui.Stopwatch();
+      const draft2 = ui.draftBinder(main, draftKey, ['f-id', 'f-y', 'f-z'], watch, { sig: sigIndex });
       if (draft2.notice) main.querySelector('section.card').insertAdjacentHTML('afterbegin', String(draft2.notice));
       main.querySelector('#submit').addEventListener('click', () => {
-        const text = `${main.querySelector('#f-id').value.trim()} By looking at ${sig ? U.plain(sig.x) : ''}, we can see that ${main.querySelector('#f-y').value.trim()}, which is significant because ${main.querySelector('#f-z').value.trim()}.`;
+        const parts = { id: main.querySelector('#f-id').value.trim(), y: main.querySelector('#f-y').value.trim(), z: main.querySelector('#f-z').value.trim() };
+        if (U.words(parts.id + ' ' + parts.y + ' ' + parts.z) < 5) { ui.toast('Fill in the frame first — even a rough attempt helps you learn.', 'danger'); return; }
+        const text = `${parts.id} By looking at ${sig ? U.plain(sig.x) : ''}, we can see that ${parts.y}, which is significant because ${parts.z}.`;
         draft2.clear();
-        feedback(main, t, text, 2, Math.round((Date.now() - started) / 1000), sigIndex);
+        H30.busy = false;
+        feedback(main, t, text, 2, Math.round(watch.elapsed), sigIndex, false, parts);
       });
       setTimeout(() => main.querySelector('#f-id').focus(), 50);
-      return () => draft2.save();
+      H30.busy = true;
+      return () => draft2.stop();
     }
 
     // Level 3 — cold and timed
@@ -164,13 +171,20 @@
       if (U.words(ta.value) < 5) { ui.toast('Write your answer first — even a rough attempt helps you learn.', 'danger'); return; }
       timer.stop();
       draft3.clear();
-      feedback(main, t, ta.value, 3, Math.round(timer.elapsed), sigIndex, overtime);
+      H30.busy = false;
+      feedback(main, t, ta.value, 3, Math.round(timer.elapsed), sigIndex, overtime || timer.overtime);
     });
-    return () => { draft3.save(); if (timer) timer.stop(); };
+    H30.busy = true;
+    return () => { draft3.stop(); if (timer) timer.stop(); };
   };
 
-  function feedback(main, t, text, level, sec, sigIndex, overtime) {
-    const chk = G.checkId(text, t);
+  function feedback(main, t, text, level, sec, sigIndex, overtime, parts) {
+    // Level 2 is checked on what the student wrote, never on the app's own sentence frame.
+    const chk = parts ? G.checkFrame(parts, t) : G.checkId(text, t);
+    // Record the attempt now (unscored) so the answer is kept even if the rubric is never filled in.
+    const attemptT = S.now();
+    S.recordId(t.id, { t: attemptT, level, score: null, max: 0, sec, words: chk.words, cov: Math.round(chk.coverage.ratio * 100) / 100, text: text.slice(0, 2000), overtime: !!overtime });
+    S.logMinutes(sec / 60);
     const scores = {};
     let saved = false; // one attempt is recorded once, even if rubric buttons are clicked again
     ui.setHTML(main, html`
@@ -214,8 +228,10 @@
       if (saved) return;
       saved = true;
       const score = U.sum(Object.values(scores));
-      S.recordId(t.id, { level, score, max: 10, sec, words: chk.words, cov: Math.round(chk.coverage.ratio * 100) / 100, text: text.slice(0, 2000), overtime: !!overtime });
-      S.logMinutes(sec / 60);
+      store.update((st) => {
+        const a = (st.idgym[t.id] || []).find((x) => x.t === attemptT);
+        if (a) { a.score = score; a.max = 10; } else (st.idgym[t.id] = st.idgym[t.id] || []).push({ t: attemptT, level, score, max: 10, sec, text: text.slice(0, 2000) });
+      });
       if (score < 7) S.flagForReview([t.id]);
       main.querySelector('#save').disabled = true;
       main.querySelector('#save').textContent = 'Saved';

@@ -37,6 +37,9 @@ test('exam today yields only exam-day tasks; past exams yield a warning', () => 
   const past = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 5), examTime: at(2026, 11, 4) }));
   assert.equal(past.days.length, 0);
   assert.ok(past.warnings[0].includes('over'));
+  const examDayEarly = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 4, 1), examTime: at(2026, 11, 4, 10) }));
+  assert.equal(examDayEarly.daysLeft, 0, '1am on the exam date is exam day');
+  assert.deepEqual(examDayEarly.days.map((d) => d.role), ['exam']);
   const sameDayAfter = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 4, 13), examTime: at(2026, 11, 4, 10), examOver: true }));
   assert.equal(sameDayAfter.days.length, 0);
 });

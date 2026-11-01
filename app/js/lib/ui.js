@@ -120,8 +120,9 @@
     return html`<span class="source">${r.authorShort || r.author}, <em>${U.plain(r.shortTitle || r.title)}</em>, p. ${src.pages} ${pdfLink(src.reading, src.pages, 'PDF')}</span>`;
   }
 
-  function emptyState({ iconName = 'info', title, text, action }) {
-    return html`<div class="empty">${icon(iconName, { size: 36 })}<h2>${title}</h2>${text ? html`<p>${text}</p>` : ''}${action || ''}</div>`;
+  function emptyState({ iconName = 'info', title, text, action, level = 2 }) {
+    const heading = level === 1 ? html`<h1 tabindex="-1">${title}</h1>` : html`<h2>${title}</h2>`;
+    return html`<div class="empty">${icon(iconName, { size: 36 })}${heading}${text ? html`<p>${text}</p>` : ''}${action || ''}</div>`;
   }
 
   // ---------- toast ----------
@@ -196,6 +197,8 @@
     constructor(seconds, { onTick, onDone, milestones = [] } = {}) {
       this.total = seconds; this.left = seconds; this.onTick = onTick; this.onDone = onDone;
       this.milestones = milestones; this.running = false; this.id = null; this.last = 0;
+      this.extra = 0;   // overtime carried over from a restored draft (seconds)
+      this.doneAt = 0;  // when the countdown reached zero; time keeps counting as overtime after that
     }
     start() {
       if (this.running) return this;
@@ -212,14 +215,21 @@
       for (const m of this.milestones) {
         if (!m.done && this.left <= m.at) { m.done = true; announce(m.say); m.toast && toast(m.say, 'info'); }
       }
-      if (this.left <= 0) { this.left = 0; this.stop(); this._emit(); this.onDone && this.onDone(); return; }
+      if (this.left <= 0) { this.left = 0; this.doneAt = this.doneAt || t; this.stop(); this._emit(); this.onDone && this.onDone(); return; }
       this._emit();
     }
     _emit() { this.onTick && this.onTick(this.left, this.total - this.left); }
     pause() { if (!this.running) return; this._tick(); this.running = false; clearInterval(this.id); }
     resume() { this.start(); }
     stop() { this.running = false; clearInterval(this.id); }
-    get elapsed() { return this.total - this.left; }
+    /** Seconds used so far, including overtime after the countdown ended. */
+    get elapsed() { return this.total - this.left + this.extra + (this.doneAt ? (Date.now() - this.doneAt) / 1000 : 0); }
+    get overtime() { return this.elapsed > this.total; }
+  }
+  /** Counts up (for untimed exercises) with the same interface draftBinder uses for timers. */
+  class Stopwatch {
+    constructor() { this.total = 0; this.left = 0; this.extra = 0; this.started = Date.now(); }
+    get elapsed() { return this.extra + (Date.now() - this.started) / 1000; }
   }
 
   // ---------- drafts: autosave unsubmitted writing so navigating away never loses it ----------
@@ -234,20 +244,33 @@
     const fields = () => { const o = {}; ids.forEach((id) => { o[id] = (el(id) || {}).value || ''; }); return o; };
     const hasText = () => ids.some((id) => ((el(id) || {}).value || '').trim());
     let cleared = false;
+    // Deleting is recorded as a timestamped marker (not removal) so other open tabs can't bring it back.
+    const tombstone = (s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), deleted: true }; };
     function save() {
-      if (cleared || !hasText()) return;
+      if (cleared) return;
+      const existing = (store.state.drafts || {})[key];
+      if (!hasText()) { if (existing && !existing.deleted) store.update(tombstone); return; } // erased → gone
       store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), elapsed: timer ? Math.round(timer.elapsed) : 0, fields: fields(), meta: meta || null }; });
     }
-    function clear() { cleared = true; store.update((s) => { if (s.drafts) delete s.drafts[key]; }); }
+    function clear() { cleared = true; store.update(tombstone); }
     const d = (store.state.drafts || {})[key];
     let restored = null;
-    if (d && d.fields) {
+    if (d && d.fields && !d.deleted) {
       ids.forEach((id) => { if (el(id) && d.fields[id] != null) el(id).value = d.fields[id]; });
-      if (timer && d.elapsed) timer.left = Math.max(0, timer.total - d.elapsed);
+      if (timer && d.elapsed) {
+        timer.left = Math.max(0, timer.total - d.elapsed);
+        timer.extra = Math.max(0, d.elapsed - timer.total);
+      }
       restored = d;
     }
     const deb = U.debounce(save, 500);
     main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) deb(); });
+    // Closing or hiding the tab must not lose the last burst of typing (or the time used).
+    const flush = () => { save(); store.flush(); };
+    const onVis = () => { if (doc.visibilityState === 'hidden') flush(); };
+    root.addEventListener('pagehide', flush);
+    doc.addEventListener('visibilitychange', onVis);
+    function stop() { save(); root.removeEventListener('pagehide', flush); doc.removeEventListener('visibilitychange', onVis); }
     const notice = restored ? html`<div class="callout" style="margin-bottom:1rem" id="draft-note">${icon('info')}<div>Restored your unsaved draft from ${U.fmtDate(restored.t, { weekday: false })}, ${U.fmtTime(restored.t)}.
       <button class="btn btn-sm btn-ghost" id="discard-draft">Discard draft</button></div></div>` : '';
     main.addEventListener('click', (e) => {
@@ -256,7 +279,7 @@
       ids.forEach((id) => { if (el(id)) el(id).value = ''; });
       H30.router.refresh();
     });
-    return { restored, notice, save, clear };
+    return { restored, notice, save, clear, stop };
   }
 
   // ---------- keyboard shortcuts (auto-cleared on navigation) ----------
@@ -293,6 +316,6 @@
 
   H30.ui = {
     icon, stars, pageHeader, progressBar, ring, xyz, xyzText, termLink, pdfLink, sourceLine, emptyState,
-    toast, announce, modal, confirm: confirmDialog, Timer, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
+    toast, announce, modal, confirm: confirmDialog, Timer, Stopwatch, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
   };
 })(typeof self !== 'undefined' ? self : this);

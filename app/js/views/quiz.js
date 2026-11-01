@@ -15,13 +15,7 @@
   const LETTERS = ['A', 'B', 'C', 'D'];
   const CONF = [{ v: 1, label: 'Guessing' }, { v: 2, label: 'Fairly sure' }, { v: 3, label: 'Certain' }];
 
-  function mask(text, term) {
-    let out = U.plain(text);
-    G.nameVariants(term).sort((a, b) => b.length - a.length).forEach((n) => {
-      out = out.replace(new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), '▁▁▁▁');
-    });
-    return out;
-  }
+  const mask = (text, term) => G.maskNames(text, term);
 
   // ---------- generators ----------
   function genWhichTerm(terms, pool, rand) {
@@ -116,7 +110,8 @@
 
   function setup(main, query) {
     const exam = S.activeExam();
-    const weeks = S.scopeWeeks(exam).map((w) => C.week(w)).filter((w) => w && w.readings.length);
+    // Every week with readings is listed, so a link to a week outside the current exam still selects it.
+    const weeks = C.weeks.filter((w) => (w.readings || []).length);
     ui.setHTML(main, html`
       ${ui.pageHeader({ title: 'Quiz', sub: 'Quick rounds that train you to tell similar people, ideas and dates apart. You will rate your confidence before seeing each answer.' })}
       <form class="card" id="qform">
@@ -194,6 +189,8 @@
         ${CONF.map((c) => html`<button class="btn btn-sm" data-conf="${c.v}">${c.label} <kbd>${c.v}</kbd></button>`)}</div>`);
       main.querySelector('#conf').addEventListener('click', (e) => { const b = e.target.closest('[data-conf]'); if (b) answer(+b.dataset.conf); });
       const first = main.querySelector('[data-conf="2"]'); if (first) first.focus({ preventScroll: true });
+      // On a phone the confidence row appears below the fold — bring it into view.
+      main.querySelector('#conf').scrollIntoView({ block: 'nearest' });
     }
     function answer(conf) {
       if (picked == null || answered) return;
@@ -222,10 +219,12 @@
       </div>`);
       main.querySelector('#next').addEventListener('click', () => { i++; render(); });
       main.querySelector('#next').focus({ preventScroll: true });
+      main.querySelector('#fb').scrollIntoView({ block: 'nearest' });
       ui.announce(ok ? 'Correct.' : `Incorrect. The answer is ${q.choices[q.answer]}.`);
     }
     function summary() {
       if (unbind) unbind();
+      H30.busy = false;
       const right = log.filter((x) => x.ok).length;
       const byConf = CONF.map((c) => { const xs = log.filter((x) => x.conf === c.v); return { c, n: xs.length, acc: xs.length ? xs.filter((x) => x.ok).length / xs.length : null }; });
       const misses = log.filter((x) => !x.ok);
@@ -253,6 +252,7 @@
       Enter: () => { if (answered) { i++; render(); } },
     });
     render();
+    H30.busy = true; // switching exams mid-quiz must not wipe the round
     H30.router.setCleanup(() => unbind && unbind());
   }
 

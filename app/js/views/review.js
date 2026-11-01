@@ -20,15 +20,7 @@
     check: { label: 'Reading check', prompt: 'Answer from memory.' },
   };
 
-  function maskNames(text, term) {
-    let out = U.plain(text);
-    const names = G.nameVariants(term).sort((a, b) => b.length - a.length);
-    for (const n of names) {
-      const re = new RegExp(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
-      out = out.replace(re, '▁▁▁▁');
-    }
-    return out;
-  }
+  const maskNames = (text, term) => G.maskNames(text, term);
 
   function buildQueue(query) {
     const exam = S.activeExam();
@@ -81,7 +73,7 @@
       <div class="grid" style="margin-top:1rem">
         <a class="card" href="#/review?mode=due"><h3>${ui.icon('review')} Due today</h3><p class="score-big mb0">${due}</p><p class="small muted mb0">≈ ${Math.max(1, Math.round(due * 0.35))} min</p></a>
         <a class="card" href="#/review?mode=new"><h3>${ui.icon('star')} Learn new</h3><p class="score-big mb0">${Math.min(fresh, store.state.settings.newPerSession)}</p><p class="small muted mb0">${fresh} not started · ★★★ first</p></a>
-        <a class="card" href="#/review?mode=boost"><h3>${ui.icon('bolt')} Exam boost</h3><p class="score-big mb0">${Math.min(boost, BATCH)}</p><p class="small muted mb0">Lowest predicted recall on exam day${days != null && days <= 2 ? ' — use this now' : ''}</p></a>
+        <a class="card" href="#/review?mode=boost"><h3>${ui.icon('bolt')} Exam boost</h3><p class="score-big mb0">${Math.min(boost, BATCH)}</p><p class="small muted mb0">Lowest predicted recall on exam day${days != null && days >= 0 && days <= 2 && !S.examPast(exam) ? ' — use this now' : ''}</p></a>
       </div>
       ${allDue > due ? html`<p class="small muted mt1">${allDue - due} more cards from other exams are due. <a href="#/review?mode=all-due">Review all due cards</a></p>` : ''}
       <h2 class="section-title">By week</h2>
@@ -216,6 +208,7 @@
 
     function finish() {
       if (unbind) unbind();
+      H30.busy = false;
       const res = Array.from(results.entries());
       const firstTry = res.filter(([, r]) => r.first >= 3).length;
       const relearned = res.filter(([, r]) => r.first === 1).length;
@@ -259,6 +252,7 @@
       Enter: () => { if (!revealed) reveal(); },
       1: () => rate(1), 2: () => rate(2), 3: () => rate(3), 4: () => rate(4),
     });
+    H30.busy = true; // an exam switch mid-session must not throw the queue away
     render();
     return () => { if (unbind) unbind(); };
   };

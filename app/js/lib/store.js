@@ -10,9 +10,13 @@
   const KEY = 'his30.study.v1';
   const VERSION = 1;
 
+  const newGen = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
   const defaults = () => ({
     version: VERSION,
+    gen: newGen(),              // "generation": changes on reset/import so other tabs replace, not merge
     created: Date.now(),
+    settingsUpdated: 0,         // when settings were last changed (newest wins across tabs)
+    gradesUpdated: 0,
     settings: {
       theme: 'system',          // system | light | dark
       textSize: 'm',            // s | m | l | xl
@@ -39,7 +43,7 @@
     plan: {},                   // dayKey -> {intention, done: {taskIdx: true}}
     activity: {},               // dayKey -> {reviews, minutes}
     grades: { reading: null, participation: null, mt1: null, mt2: null, final: null },
-    drafts: {},                 // autosaved unsubmitted writing: key -> {t, elapsed, fields}
+    drafts: {},                 // autosaved unsubmitted writing: key -> {t, elapsed, fields, meta} or {t, deleted}
     flags: {},                  // one-off UI flags (welcome seen, etc.)
     lastBackup: 0,
   });
@@ -67,6 +71,7 @@
     out.settings.cardTypes = Object.assign(defaults().settings.cardTypes, (saved.settings || {}).cardTypes || {});
     out.grades = Object.assign(defaults().grades, saved.grades || {});
     out.version = VERSION;
+    if (!saved.gen) out.gen = 'legacy'; // same value in every tab, so legacy data still merges
     return out;
   }
 
@@ -99,6 +104,9 @@
       // Keep logs bounded so storage never fills up.
       if (state.log.length > 6000) state.log = state.log.slice(-6000);
       if (state.calib.length > 3000) state.calib = state.calib.slice(-3000);
+      // Forget deletion markers after two weeks.
+      const cutoff = Date.now() - 14 * 86400000;
+      for (const [k, d] of Object.entries(state.drafts || {})) if (d && d.deleted && d.t < cutoff) delete state.drafts[k];
       root.localStorage.setItem(KEY, JSON.stringify(state));
       dirty = false;
       return true;
@@ -141,7 +149,7 @@
     const mocks = new Map(out.mocks.map((m) => [m.id, m]));
     for (const m of inc.mocks || []) {
       const mine = mocks.get(m.id);
-      if (!mine || (m.finished && !mine.finished) || (m.submittedAt && !mine.submittedAt)) mocks.set(m.id, m);
+      if (!mine || (m.updated || m.startedAt || 0) > (mine.updated || mine.startedAt || 0)) mocks.set(m.id, m);
     }
     out.mocks = Array.from(mocks.values()).sort((a, b) => a.startedAt - b.startedAt);
     for (const [id, r] of Object.entries(inc.readings || {})) {
@@ -160,7 +168,8 @@
       const mine = out.activity[k] || { reviews: 0, minutes: 0 };
       out.activity[k] = { reviews: Math.max(mine.reviews || 0, a.reviews || 0), minutes: Math.max(mine.minutes || 0, a.minutes || 0) };
     }
-    for (const [k, v] of Object.entries(inc.grades || {})) if (out.grades[k] == null && v != null) out.grades[k] = v;
+    if ((inc.settingsUpdated || 0) > (out.settingsUpdated || 0)) { out.settings = inc.settings; out.settingsUpdated = inc.settingsUpdated; }
+    if ((inc.gradesUpdated || 0) > (out.gradesUpdated || 0)) { out.grades = inc.grades; out.gradesUpdated = inc.gradesUpdated; }
     for (const [k, v] of Object.entries(inc.drafts || {})) if (!out.drafts[k] || (v.t || 0) > (out.drafts[k].t || 0)) out.drafts[k] = v;
     out.flags = Object.assign({}, inc.flags, out.flags);
     out.lastBackup = Math.max(out.lastBackup || 0, inc.lastBackup || 0);
@@ -172,10 +181,17 @@
     if (e.newValue == null) { if (!dirty) { state = defaults(); notify(); } return; } // reset in another tab
     let incoming;
     try { incoming = hydrate(JSON.parse(e.newValue)); } catch (err) { return; }
+    if (incoming.gen !== state.gen) {
+      // Another tab reset or imported: its data replaces ours outright (merging would resurrect it).
+      clearTimeout(saveTimer); dirty = false; state = incoming; notify(); return;
+    }
     if (dirty) { state = merge(state, incoming); save(); } else { state = incoming; notify(); }
   }
 
   function update(fn) { fn(state); save(); }
+  /** Change settings (stamped so the newest settings win when two tabs both changed something). */
+  function updateSettings(fn) { fn(state.settings); state.settingsUpdated = Date.now(); save(); }
+  function updateGrades(fn) { fn(state.grades); state.gradesUpdated = Date.now(); save(); }
 
   function exportJSON() {
     return JSON.stringify({ app: 'his30-study', exported: new Date().toISOString(), data: state }, null, 1);
@@ -186,6 +202,7 @@
     const data = parsed && parsed.app === 'his30-study' ? parsed.data : parsed;
     if (!data || typeof data !== 'object' || !data.settings || !data.cards) throw new Error('This file is not a His30 Study backup.');
     state = hydrate(data);
+    state.gen = newGen();
     dirty = true;
     writeNow();
     notify();
@@ -213,6 +230,8 @@
     save,
     flush: writeNow,
     update,
+    updateSettings,
+    updateGrades,
     get state() { return state; },
     get dirty() { return dirty; },
     merge,

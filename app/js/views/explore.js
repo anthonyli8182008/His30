@@ -82,16 +82,22 @@
         const k = +(up ? up.dataset.up : dn.dataset.down); const j = up ? k - 1 : k + 1;
         [order[k], order[j]] = [order[j], order[k]];
         render();
-        const btn = main.querySelector(`[data-${up ? 'up' : 'down'}="${j}"]`) || main.querySelector(`[data-k="${j}"] button`);
+        // Keep focus on the moved item: the same arrow if it can still move, otherwise the other one
+        // (a disabled button can't take focus, which would drop keyboard users back to the page top).
+        const same = main.querySelector(`[data-${up ? 'up' : 'down'}="${j}"]`);
+        const other = main.querySelector(`[data-${up ? 'down' : 'up'}="${j}"]`);
+        const btn = same && !same.disabled ? same : other;
         if (btn) btn.focus();
+        ui.announce(`Moved to position ${j + 1} of ${order.length}.`);
       }
       if (e.target.closest('#check')) {
         checked = true;
         const correct = items.slice().sort((a, b) => a.year - b.year);
         const right = order.filter((x, k) => x === correct[k]).length;
         render();
-        ui.setHTML(main.querySelector('#gres'), html`<div class="callout ${right === order.length ? 'good' : 'warn'}" style="margin-top:1rem">${ui.icon(right === order.length ? 'check' : 'info')}<div><strong>${right} of ${order.length} in the right position.</strong>
+        ui.setHTML(main.querySelector('#gres'), html`<div class="callout ${right === order.length ? 'good' : 'warn'}" style="margin-top:1rem" tabindex="-1" id="gres-box">${ui.icon(right === order.length ? 'check' : 'info')}<div><strong>${right} of ${order.length} in the right position.</strong>
           <ol class="mb0">${correct.map((x) => html`<li><strong>${x.date}</strong> — ${U.md(x.event)}</li>`)}</ol></div></div>`);
+        main.querySelector('#gres-box').focus(); // the Check button is gone; land on the result
       }
     });
     // Drag and drop (pointer users); arrow buttons remain for keyboard/touch (WCAG 2.5.7).

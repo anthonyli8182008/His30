@@ -41,7 +41,7 @@
         <h2>Exam dates</h2>
         <div class="grid-3">${C.exams.map((e) => html`<label class="field"><span>${e.name}${S.examDateIsEstimate(e) ? html` <span class="badge warn">estimate</span>` : ''}</span>
           <input type="datetime-local" data-exam="${e.id}" value="${toInputValue(S.examTime(e))}"></label>`)}</div>
-        ${C.exam('final').note ? html`<p class="small muted">${C.exam('final').note}</p>` : ''}
+        ${(C.exam('final') || {}).note ? html`<p class="small muted">${C.exam('final').note}</p>` : ''}
         <div class="field"><span class="field-label">Final exam scope</span>
           ${ui.segmented('finalScope', [{ value: 'new', label: 'Weeks 12–15 only' }, { value: 'cumulative', label: 'Cumulative (whole course)' }], st.settings.finalScope, { label: 'Final exam scope' })}
           <p class="hint">The syllabus doesn't say whether the final is cumulative. Ask your GSI; switch this when you know.</p></div>
@@ -64,24 +64,26 @@
     main.addEventListener('change', (e) => {
       const ex = e.target.closest('[data-exam]');
       if (ex && ex.value && U.parseLocal(ex.value)) {
-        store.update((s) => { s.settings.examDates[ex.dataset.exam] = ex.value; });
+        store.updateSettings((st) => { st.examDates[ex.dataset.exam] = ex.value; });
         refreshPlan();
       }
-      if (e.target.name === 'finalScope') { store.update((s) => { s.settings.finalScope = e.target.value; }); refreshPlan(); }
+      if (e.target.name === 'finalScope') { store.updateSettings((st) => { st.finalScope = e.target.value; }); refreshPlan(); }
       if (e.target.id === 'mins') {
         const v = U.clamp(Math.round(+e.target.value) || 60, 15, 300);
-        store.update((s) => { s.settings.dailyMinutes = v; });
+        store.updateSettings((st) => { st.dailyMinutes = v; });
         refreshPlan();
       }
     });
-    // Save every grade field together (a single shared debounce must not drop the field edited first).
-    main.addEventListener('input', U.debounce((e) => {
-      if (!e.target.closest('[data-grade]')) return;
-      store.update((s) => {
-        main.querySelectorAll('[data-grade]').forEach((gi) => { s.grades[gi.dataset.grade] = gi.value === '' || !Number.isFinite(+gi.value) ? null : +gi.value; });
-      });
-      ui.setHTML(main.querySelector('#gcalc'), calcHTML(gradeCalc(store.state.grades)));
-    }, 250));
+    // Each grade field saves itself immediately (the store batches the write), so quick Tab-and-type
+    // never drops a field, and untouched fields never overwrite values another tab saved.
+    const recalc = U.debounce(() => ui.setHTML(main.querySelector('#gcalc'), calcHTML(gradeCalc(store.state.grades))), 200);
+    main.addEventListener('input', (e) => {
+      const gi = e.target.closest('[data-grade]');
+      if (!gi) return;
+      const v = gi.value === '' || !Number.isFinite(+gi.value) ? null : +gi.value;
+      store.updateGrades((g) => { g[gi.dataset.grade] = v; });
+      recalc();
+    });
   };
 
   function planCardHTML() {
@@ -89,7 +91,7 @@
     const plan = V.planFor(exam);
     return html`
         <div class="card-head"><h2>Your plan for ${exam.name}</h2>${plan && plan.daysLeft >= 0 ? html`<span class="badge info">${plan.daysLeft} day${plan.daysLeft === 1 ? '' : 's'} left</span>` : ''}</div>
-        ${plan ? html`
+        ${plan && plan.over ? html`<p class="muted">${exam.name} is over. ${S.allExamsOver() ? 'All of this course’s exams are done.' : 'Choose the next exam in the “Studying for” menu.'}</p>` : plan ? html`
           ${plan.warnings.map((w) => html`<div class="callout warn" style="margin-bottom:.8rem">${ui.icon('info')}<div class="small">${w}</div></div>`)}
           ${plan.days.map((d) => html`<details class="disclosure" ${d.isToday ? U.raw('open') : ''}>
             <summary><span>${d.isToday ? 'Today' : U.fmtDate(d.t)} · <span class="muted" style="font-weight:500">${{ learn: 'Learn & relearn', mock: 'Mock exam day', light: 'Light review + sleep', exam: 'Exam day' }[d.role]}</span></span>

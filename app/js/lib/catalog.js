@@ -13,7 +13,16 @@
   'use strict';
   const H30 = (root.H30 = root.H30 || {});
   const U = H30.util;
-  const RAW = root.H30_CONTENT || { course: { weeks: [], exams: [], books: {} }, readings: [], terms: [], questions: [], timeline: [], themes: [], essays: [], moves: [] };
+  // Tolerate missing, empty or partial content (the app then explains instead of crashing).
+  const SRC = root.H30_CONTENT && typeof root.H30_CONTENT === 'object' ? root.H30_CONTENT : {};
+  const arr = (x) => (Array.isArray(x) ? x : []);
+  const RAW = Object.assign({}, SRC, {
+    course: Object.assign({ books: {}, grading: [], letterGrades: [] }, SRC.course || {}, {
+      weeks: arr((SRC.course || {}).weeks), exams: arr((SRC.course || {}).exams), books: (SRC.course || {}).books || {},
+    }),
+    readings: arr(SRC.readings), terms: arr(SRC.terms), questions: arr(SRC.questions), timeline: arr(SRC.timeline),
+    themes: arr(SRC.themes), essays: arr(SRC.essays), moves: arr(SRC.moves),
+  });
 
   const termsById = new Map(RAW.terms.map((t) => [t.id, t]));
   const readingsById = new Map(RAW.readings.map((r) => [r.id, r]));
@@ -167,7 +176,8 @@
     comparePriorityFor,
     tierOf,
     cardTerm,
-    hasContent: RAW.terms.length > 0,
+    hasContent: RAW.terms.length > 0 && RAW.course.exams.length > 0,
+    hasCard: (id) => { if (!H30.catalog._ids) H30.catalog._ids = new Set(deck().map((c) => c.id)); return H30.catalog._ids.has(id); },
     readingLabel: (r) => (r ? `${r.authorShort || r.author} ${r.pages}` : ''),
     sortTerms: (arr, mode) => {
       const a = arr.slice();

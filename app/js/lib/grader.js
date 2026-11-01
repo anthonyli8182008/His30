@@ -42,15 +42,33 @@
     return { found, missing, ratio: n ? found.length / n : 0 };
   }
 
+  // First names too common to identify one person on their own ("William" could be William Gilbert).
+  const COMMON_FIRST = /^(william|nicholas|john|thomas|robert|peter|henry|richard|hugh|james|george|francis|charles|albert)$/i;
+
   /** Names a student might use for a term: display name, aliases, and a person's surname. */
   function nameVariants(term) {
     const names = [term.term].concat(term.aka || [])
-      .map((n) => String(n).replace(/\([^)]*\)/g, '').split(/[:;]/)[0].trim())
+      .map((n) => U.plain(n).replace(/\([^)]*\)/g, '').split(/[:;]/)[0]
+        .replace(/\s+/g, ' ').trim().replace(/^[“"‘']+|[”"’']+$/g, '').trim())
       .filter(Boolean);
+    // "The Roman court" is usually written "the Roman court" or just "Roman court".
+    for (const n of names.slice()) if (/^the\s+\S/i.test(n)) names.push(n.replace(/^the\s+/i, ''));
     if (term.category === 'person') {
-      for (const n of names.slice()) {
-        const parts = n.split(/\s+/).filter((p) => !/^(of|de|da|di|von|van|the|al|ibn|bin)$/i.test(p));
-        if (parts.length > 1) names.push(parts[parts.length - 1]);
+      // Surnames come from the display name only: aliases often name works ("On Floating Bodies").
+      for (const n of names.slice(0, 1)) {
+        // "Homer and Hesiod" names two people; "Thomas Burnet and the Sacred Theory…" a person and a book.
+        const segs = n.split(/\s+(?:and|&)\s+/i);
+        if (segs.length > 1) names.push(...segs);
+        for (const seg of segs) {
+          const tokens = seg.split(/\s+/);
+          if (tokens.length < 2 || tokens.length > 4) continue; // not a personal name ("Duhem's thesis about…")
+          const of = seg.match(/^(\S+)\s+of\s+\S/i); // "Adelard of Bath" is Adelard, not Bath
+          if (of) { if (!COMMON_FIRST.test(of[1])) names.push(of[1]); continue; }
+          const parts = tokens.filter((p) => !/^(of|de|da|di|du|von|van|the|al|ibn|bin|la|le|great|elder|younger)$/i.test(p) && !/^[IVXLC]+$/.test(p));
+          const last = parts[parts.length - 1];
+          // Only a capitalised final word is a surname ("Ptolemaic system" does not make "system" a name).
+          if (parts.length > 1 && /^[A-Z\u00C0-\u024F]/.test(last)) names.push(last);
+        }
       }
     }
     return Array.from(new Set(names.filter((n) => n.length > 2)));
@@ -81,6 +99,45 @@
     return { words: w, sentences: s, framework: has, coverage: cov, checks, passed: checks.filter((c) => c.ok).length };
   }
 
+  /**
+   * Checks for a Level 2 (sentence-frame) ID. Only the parts the student wrote are checked: the app
+   * supplies "By looking at X, we can see … which is significant because …", so those phrases must
+   * never earn credit by themselves.  parts = { id, y, z }.
+   */
+  function checkFrame(parts, term) {
+    const p = { id: String((parts && parts.id) || ''), y: String((parts && parts.y) || ''), z: String((parts && parts.z) || '') };
+    const own = `${p.id} ${p.y} ${p.z}`;
+    const w = { id: U.words(p.id), y: U.words(p.y), z: U.words(p.z) };
+    const sId = U.sentences(p.id);
+    const cov = coverage(own, (term && term.keywords) || []);
+    const nameHit = term ? nameVariants(term).some((n) => containsVariant(U.normalize(p.id), n)) : true;
+    const checks = [
+      { id: 'idlen', ok: w.id >= 8 && sId <= 3, label: 'Identification: who/what, when, where', detail: `${w.id} word${w.id === 1 ? '' : 's'} in ${sId} sentence${sId === 1 ? '' : 's'} — aim for 1–2 full sentences.` },
+      { id: 'y', ok: w.y >= 8, label: 'A specific Y (what we can see)', detail: w.y >= 8 ? `${w.y} words.` : `${w.y} word${w.y === 1 ? '' : 's'} — say what the evidence reveals, specifically.` },
+      { id: 'z', ok: w.z >= 6, label: 'A real Z (why it matters)', detail: w.z >= 6 ? `${w.z} words.` : `${w.z} word${w.z === 1 ? '' : 's'} — tie it to a course theme or big question.` },
+      { id: 'facts', ok: cov.ratio >= 0.5, label: 'Includes key specifics', detail: `${cov.found.length} of ${cov.found.length + cov.missing.length} key ideas mentioned.` },
+    ];
+    if (term) checks.splice(1, 0, { id: 'name', ok: nameHit, label: 'Names the term', detail: nameHit ? 'Found.' : 'Open the identification by naming the term exactly.' });
+    return {
+      words: w.id + w.y + w.z, sentences: sId, framework: { x: true, y: w.y > 0, z: w.z > 0 }, coverage: cov, checks,
+      passed: checks.filter((c) => c.ok).length,
+    };
+  }
+
+  /**
+   * Hide a term's names in a text (for "which term is this?" prompts). Whole words only, so a short
+   * name like "Dee" never blanks part of "indeed". Returns plain text (markdown stripped).
+   */
+  function maskNames(text, term, blank = '▁▁▁▁') {
+    let out = U.plain(text);
+    for (const n of nameVariants(term).sort((a, b) => b.length - a.length)) {
+      // Whole words, plus plurals ("epicycles"), which would otherwise give the answer away.
+      const re = new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRe(n)}(?:e?s)?(?=$|[^\\p{L}\\p{N}])`, 'giu');
+      out = out.replace(re, (m, pre) => pre + blank);
+    }
+    return out;
+  }
+
   /** Which of the given terms (objects with term/aka) are mentioned in a free-recall text. */
   function mentionedTerms(text, terms) {
     const t = U.normalize(text);
@@ -108,5 +165,5 @@
     return { words: w, paragraphs: paras, terms: mt, checks, passed: checks.filter((c) => c.ok).length };
   }
 
-  return { coverage, checkId, mentionedTerms, checkEssay, containsVariant, nameVariants };
+  return { coverage, checkId, checkFrame, mentionedTerms, checkEssay, containsVariant, nameVariants, maskNames };
 });

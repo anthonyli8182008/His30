@@ -83,11 +83,14 @@
   };
 
   function cardStatus(t) {
-    const st = S.cardState(`id:${t.id}`);
-    if (!st || st.state === 'new') return html`<span class="badge">Not studied yet</span>`;
+    // Same rule as every readiness number in the app: the term's existing, enabled ID/significance cards.
     const r = S.termReadiness(t.id);
-    const dueIn = (st.due - S.now()) / U.DAY_MS;
+    if (!r.studied) return html`<span class="badge">Not studied yet</span>`;
+    const dues = [`id:${t.id}`, `sig:${t.id}`].filter((id) => C.hasCard(id)).map((id) => S.cardState(id))
+      .filter((st) => st && st.state !== 'new').map((st) => st.due);
+    const dueIn = dues.length ? (Math.min(...dues) - S.now()) / U.DAY_MS : 0;
     return html`<span class="badge ${r.ready ? 'good' : 'warn'}">${Math.round(r.r * 100)}% predicted recall on exam day</span>
+      ${r.partial ? html`<span class="badge">Significance card not started</span>` : ''}
       <span class="small muted">Next review ${dueIn <= 0 ? 'now' : 'in ' + U.fmtInterval(dueIn)}</span>`;
   }
 

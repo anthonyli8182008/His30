@@ -11,7 +11,7 @@
 
   V.practice = function (main) {
     const exam = S.activeExam();
-    const mocks = store.state.mocks.filter((m) => m.finished);
+    const mocks = store.state.mocks.filter((m) => m.finished && !m.discarded);
     const idCount = Object.values(store.state.idgym).reduce((s, a) => s + a.length, 0);
     const essays = C.essays.filter((e) => e.exam === exam.id);
     ui.setHTML(main, html`

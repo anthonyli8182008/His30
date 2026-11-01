@@ -58,3 +58,43 @@ test('checkEssay counts substantial paragraphs and thesis language', () => {
   assert.equal(r.paragraphs, 4);
   assert.equal(r.terms.hits.length, 1);
 });
+
+test('name variants ignore markdown, place names, titles and work titles', () => {
+  const md = G.nameVariants({ term: '*Opticks* (1704)', aka: ['*Newtonianism for Ladies*'], category: 'text' });
+  assert.ok(md.includes('Opticks') && md.includes('Newtonianism for Ladies'));
+  assert.ok(md.every((n) => !/[*_]/.test(n)), 'no markdown markers in variants');
+  assert.ok(G.nameVariants({ term: 'Adelard of Bath', category: 'person' }).includes('Adelard'));
+  assert.ok(!G.nameVariants({ term: 'Adelard of Bath', category: 'person' }).includes('Bath'));
+  assert.ok(!G.nameVariants({ term: 'William of Conches', category: 'person' }).includes('William'));
+  assert.ok(!G.nameVariants({ term: 'Pliny the Elder', aka: ['Natural History'], category: 'person' }).includes('Elder'));
+  assert.ok(!G.nameVariants({ term: 'Pliny the Elder', aka: ['Natural History'], category: 'person' }).includes('History'));
+  assert.ok(!G.nameVariants({ term: 'Ptolemy', aka: ['Ptolemaic system'], category: 'person' }).includes('system'));
+  assert.ok(!G.nameVariants({ term: 'Urban VIII (Maffeo Barberini)', category: 'person' }).includes('VIII'));
+  const hh = G.nameVariants({ term: 'Homer and Hesiod', category: 'person' });
+  assert.ok(hh.includes('Homer') && hh.includes('Hesiod'));
+});
+
+test('checkFrame grades only what the student wrote, never the app’s own frame', () => {
+  const term = { term: 'Nicolaus Copernicus', aka: ['Copernicus'], category: 'person', keywords: [['1543'], ['heliocentric', 'sun-centered']] };
+  const empty = G.checkFrame({ id: '', y: '', z: '' }, term);
+  assert.equal(empty.passed, 0, 'an empty frame passes nothing');
+  assert.equal(empty.words, 0);
+  const good = G.checkFrame({
+    id: 'Copernicus was a Polish astronomer and canon who published De revolutionibus in 1543.',
+    y: 'that his heliocentric system was offered as a reform of mathematical astronomy, not a new physics',
+    z: 'it shows the revolution began as a conservative technical project',
+  }, term);
+  assert.equal(good.passed, good.checks.length);
+  // The name must be in the identification itself, not just somewhere else.
+  const noName = G.checkFrame({ id: 'He was a Polish astronomer who published a book in 1543.', y: 'Copernicus put the sun at the centre of a heliocentric universe', z: 'it changed how astronomy related to physics' }, term);
+  assert.equal(noName.checks.find((c) => c.id === 'name').ok, false);
+});
+
+test('maskNames hides whole names and plurals without blanking parts of other words', () => {
+  const dee = { term: 'John Dee', category: 'person' };
+  assert.equal(G.maskNames('Indeed, John Dee lent books; Dee’s library was deep.', dee), 'Indeed, ▁▁▁▁ lent books; ▁▁▁▁’s library was deep.');
+  assert.equal(G.maskNames('Copernicus removed the major epicycles.', { term: 'Epicycle', aka: [] }), 'Copernicus removed the major ▁▁▁▁.');
+  assert.equal(G.maskNames('The Roman court was unstable; the Roman court fell.', { term: 'The Roman (papal) court', aka: [] }), '▁▁▁▁ was unstable; ▁▁▁▁ fell.');
+  assert.equal(G.maskNames('a revolution meant a cycle', { term: '“Revolution” (changing meaning)', aka: [] }), 'a ▁▁▁▁ meant a cycle');
+  assert.equal(G.maskNames('**Opticks** appeared in 1704.', { term: '*Opticks* (1704)', aka: [] }), '▁▁▁▁ appeared in 1704.');
+});

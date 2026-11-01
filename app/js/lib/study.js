@@ -38,14 +38,19 @@
     const t = examTime(exam);
     return t != null && now() > t + EXAM_MS;
   }
-  function activeExam() {
-    const sel = store.state.settings.examId;
-    if (sel && sel !== 'auto' && C.exam(sel)) return C.exam(sel);
+  /** The exam "auto" would pick: the next one that has not ended (or the last exam if all are over). */
+  function autoExam() {
     const upcoming = C.exams
       .map((e) => ({ e, t: examTime(e) }))
       .filter((x) => x.t && !examPast(x.e))
       .sort((a, b) => a.t - b.t);
     return upcoming.length ? upcoming[0].e : C.exams[C.exams.length - 1];
+  }
+  const allExamsOver = () => C.exams.every((e) => examPast(e));
+  function activeExam() {
+    const sel = store.state.settings.examId;
+    if (sel && sel !== 'auto' && C.exam(sel)) return C.exam(sel);
+    return autoExam();
   }
   const scopeWeeks = (exam = activeExam()) => C.examWeeks(exam, store.state.settings.finalScope);
   /** Whole study days until the exam: 0 = exam day, negative = the exam is over. */
@@ -53,6 +58,7 @@
     const t = examTime(exam);
     if (t == null) return null;
     if (examPast(exam)) return Math.min(-1, U.calendarDaysBetween(U.studyDayStart(now()), t));
+    if (U.calendarDaysBetween(now(), t) === 0) return 0; // the exam's own calendar day is exam day, even before 4 am
     return U.calendarDaysBetween(U.studyDayStart(now()), t);
   }
 
@@ -126,12 +132,15 @@
     const et = Math.max(examTime(exam) || now(), now());
     // Readiness = the weakest of the term's identification and significance cards (whichever card
     // types are enabled; if both are switched off, both still count).
-    let ids = [`id:${termId}`, `sig:${termId}`].filter((id) => store.state.settings.cardTypes[id.split(':')[0]] !== false);
-    if (!ids.length) ids = [`id:${termId}`, `sig:${termId}`];
+    const exists = [`id:${termId}`, `sig:${termId}`].filter((id) => C.hasCard(id));
+    let ids = exists.filter((id) => store.state.settings.cardTypes[id.split(':')[0]] !== false);
+    if (!ids.length) ids = exists; // the term's enabled card types don't exist for it: use what it has
     const states = ids.map(cardState).filter((s) => s && s.state !== 'new');
     if (!states.length || (ids.includes(`id:${termId}`) && isNew(`id:${termId}`))) return { studied: false, r: 0, ready: false };
     const r = Math.min(...states.map((s) => F.retrievabilityAt(s, et)));
-    return { studied: true, r, ready: r >= READY };
+    // A term whose significance card hasn't been started yet isn't exam-ready, however well its ID is known.
+    const partial = states.length < ids.length;
+    return { studied: true, r, ready: r >= READY && !partial, partial };
   }
   function readinessFor(terms, exam = activeExam()) {
     const rs = terms.map((t) => termReadiness(t.id, exam));
@@ -205,12 +214,13 @@
     const due = dueCards(exam).length;
     const fresh = newCards(exam);
     const days = daysUntil(exam);
-    const mocks = store.state.mocks.filter((m) => m.examId === exam.id && m.finished);
+    const mocks = store.state.mocks.filter((m) => m.examId === exam.id && m.finished && !m.discarded);
     if (!C.hasContent) return { title: 'Content not built yet', detail: 'Run npm run build to compile the study content.', route: '#/settings', minutes: 0 };
     if (days != null && days < 0) {
       // The exam is over: keep reviewing (long-term retention), but don't plan new learning for it.
-      if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: `${exam.name} is over — choose the next exam in the “Studying for” menu, or keep reviewing to retain what you learned.`, route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
-      return { title: `${exam.name} is over`, detail: 'Choose the next exam in the “Studying for” menu, or browse the terms and themes.', route: '#/terms', minutes: 0 };
+      const where = allExamsOver() ? 'All of this course’s exams are over — keep reviewing to retain what you learned.' : `${exam.name} is over — choose the next exam in the “Studying for” menu.`;
+      if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: where, route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
+      return { title: `${exam.name} is over`, detail: where, route: '#/terms', minutes: 0 };
     }
     if (days != null && days >= 0 && days <= 1 && boostCards(exam).length > 0) {
       const n = Math.min(30, boostCards(exam).length);
@@ -229,7 +239,7 @@
   }
 
   H30.study = {
-    READY, now, examTime, examDateIsEstimate, examPast, activeExam, scopeWeeks, daysUntil,
+    READY, now, examTime, examDateIsEstimate, examPast, autoExam, allExamsOver, activeExam, scopeWeeks, daysUntil,
     cardState, isNew, scopeCards, dueCards, dueAllCount, newCards, boostCards, grade, logMinutes, flagForReview,
     termReadiness, readinessFor, scopeTerms, examReadiness, weekReadiness,
     idAttempts, idBest, recommendLevel, recordId, weakTerms,

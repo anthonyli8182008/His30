@@ -31,7 +31,8 @@
         if (!list.length) return '';
         return html`<h2 class="section-title">${C.exam(eid).name}</h2><div class="grid">${list.map((e) => {
           const a = attempts(e.id);
-          const best = a.filter((x) => x.max).reduce((m, x) => Math.max(m, x.score / x.max), -1);
+          // Only full, scored essays count toward "best N/50" (5-minute plans are rated on a different scale).
+          const best = a.filter((x) => x.kind === 'full' && x.max).reduce((m, x) => Math.max(m, x.score / x.max), -1);
           return html`<a class="card" href="#/essays/${e.id}"><h3>${U.md(e.title)}</h3><p class="small muted">${U.md(e.prompt)}</p>
             <span class="small">${a.length ? `${a.length} attempt${a.length === 1 ? '' : 's'}${best >= 0 ? ` · best ${Math.round(best * 50)}/50` : ''}` : 'Not practised yet'} →</span></a>`;
         })}</div>`;
@@ -103,25 +104,31 @@
     if (draft.notice) main.querySelector('.sticky-bar').insertAdjacentHTML('afterend', String(draft.notice));
     if (draft.restored && timer.left <= 0) overtime = true;
     timer.start();
+    const val = (id) => { const f = main.querySelector('#' + id); return f ? f.value : ''; };
     const textOf = () => (mode === 'plan'
-      ? ['p-thesis', 'p-c1', 'p-c2', 'p-c3', 'p-counter'].map((id) => main.querySelector('#' + id).value).join('\n\n')
-      : main.querySelector('#essay').value);
-    main.addEventListener('input', () => { main.querySelector('#wc').textContent = `${U.words(textOf())} words`; });
+      ? ['p-thesis', 'p-c1', 'p-c2', 'p-c3', 'p-counter'].map(val).join('\n\n')
+      : val('essay'));
+    main.addEventListener('input', () => { const wc = main.querySelector('#wc'); if (wc) wc.textContent = `${U.words(textOf())} words`; });
     main.querySelector('#submit').addEventListener('click', () => {
       const text = textOf();
       if (U.words(text) < 10) { ui.toast('Write something first — even a rough plan.', 'danger'); return; }
+      const sec = Math.round(timer.elapsed); // includes time restored from a draft and any overtime
       timer.stop();
+      // Record the attempt now (unscored) so the text is safe even if the rubric is never filled in.
+      const attemptT = S.now();
+      store.update((st) => { (st.essays[e.id] = st.essays[e.id] || []).push({ t: attemptT, kind: mode, score: null, max: null, sec, words: U.words(text), text: text.slice(0, 12000) }); });
       draft.clear();
-      const sec = Math.round((Date.now() - started) / 1000);
       S.logMinutes(sec / 60);
-      result(main, e, mode, text, sec, overtime);
+      H30.busy = false;
+      result(main, e, mode, text, sec, overtime || sec > timer.total, attemptT);
     });
     main.querySelector('#wc').textContent = `${U.words(textOf())} words`;
     setTimeout(() => { const f = main.querySelector('textarea'); if (f) f.focus(); }, 50);
-    return () => { draft.save(); timer.stop(); };
+    H30.busy = true;
+    return () => { draft.stop(); timer.stop(); };
   };
 
-  function result(main, e, mode, text, sec, overtime) {
+  function result(main, e, mode, text, sec, overtime, attemptT) {
     const keyTerms = (e.keyTerms || []).map(C.term).filter(Boolean);
     const chk = mode === 'full' ? G.checkEssay(text, keyTerms) : { terms: G.mentionedTerms(text, keyTerms), checks: [] };
     const used = chk.terms.hits;
@@ -156,7 +163,11 @@
       </section>
     `);
     const save = (score, max) => {
-      store.update((st) => { (st.essays[e.id] = st.essays[e.id] || []).push({ t: S.now(), kind: mode, score, max, sec, words: U.words(text), text: text.slice(0, 12000) }); });
+      store.update((st) => {
+        const list = (st.essays[e.id] = st.essays[e.id] || []);
+        const a = list.find((x) => x.t === attemptT);
+        if (a) { a.score = score; a.max = max; } else list.push({ t: attemptT || S.now(), kind: mode, score, max, sec, words: U.words(text), text: text.slice(0, 12000) });
+      });
       ui.setHTML(main.querySelector('#after'), html`<div class="btn-row" style="margin-top:1rem"><a class="btn btn-primary" href="#/essays/${e.id}/write?mode=${mode === 'plan' ? 'full' : 'plan'}">${mode === 'plan' ? 'Write the full essay' : 'Plan another prompt'}</a><a class="btn" href="#/essays">Essay Lab</a></div>`);
       ui.toast('Saved.', 'good', 1500);
     };

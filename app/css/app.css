@@ -492,3 +492,9 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
   .flashcard { padding: 1.1rem 1rem 1rem; }
   .fc-front { font-size: 1.45rem; }
 }
+
+/* Keyboard focus for a visually hidden file input shows on its styled label. */
+.file-proxy:focus-visible + label { outline: 3px solid var(--focus); outline-offset: 2px; }
+/* Long unbroken strings (URLs, pasted text) must never push layouts off-screen. */
+.answer-text, .prose, .xyz, .fc-front, .t-id, .chip, .table td, .callout { overflow-wrap: anywhere; }
+.split > *, .grid > *, .grid-2 > *, .grid-3 > * { min-width: 0; }

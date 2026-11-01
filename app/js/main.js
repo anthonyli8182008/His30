@@ -23,6 +23,14 @@
   H30.applySettings = applySettings;
   applySettings();
 
+  if (!C.hasContent) {
+    // Without compiled content there is nothing to study; explain instead of showing a blank page, and
+    // register nothing else (no routes, no shortcuts) so the explanation stays on screen.
+    ui.setHTML(doc.getElementById('main'), html`<div class="empty"><h1>Study content is missing</h1>
+      <p>The file <code>app/data/content.js</code> was not found or is empty. From the repository folder run <code>npm run build</code>, then reload this page.</p></div>`);
+    return;
+  }
+
   // ---------- navigation ----------
   const NAV = [
     { group: 'Study' },
@@ -84,10 +92,11 @@
 
   function renderExamSelect() {
     const sel = store.state.settings.examId;
-    const auto = S.activeExam();
-    const opts = [html`<option value="auto" ${sel === 'auto' ? U.raw('selected') : ''}>${auto.name} (auto)</option>`].concat(C.exams.map((e) => {
+    const auto = S.autoExam();
+    const autoLabel = S.allExamsOver() ? 'All exams over (auto)' : `${auto.name} (auto)`;
+    const opts = [html`<option value="auto" ${sel === 'auto' ? U.raw('selected') : ''}>${autoLabel}</option>`].concat(C.exams.map((e) => {
       const t = S.examTime(e);
-      const past = t && U.calendarDaysBetween(S.now(), t) < 0;
+      const past = S.examPast(e);
       const label = `${e.name} · ${t ? U.fmtDate(t, { weekday: false }) : 'TBA'}${S.examDateIsEstimate(e) ? ' (est.)' : ''}${past ? ' — past' : ''}`;
       return html`<option value="${e.id}" ${sel === e.id ? U.raw('selected') : ''}>${label}</option>`;
     }));
@@ -97,14 +106,19 @@
       ui.setHTML(el, opts);
       if (id === 'exam-select-m') {
         // compact labels on mobile
-        Array.from(el.options).forEach((o) => { o.textContent = o.value === 'auto' ? `Next: ${auto.short || auto.name}` : (C.exam(o.value).short || o.textContent); });
+        Array.from(el.options).forEach((o) => {
+          if (o.value === 'auto') o.textContent = S.allExamsOver() ? 'All over' : `Next: ${auto.short || auto.name}`;
+          else o.textContent = `${C.exam(o.value).short || o.textContent}${S.examPast(C.exam(o.value)) ? ' (past)' : ''}`;
+        });
       }
+      // WCAG 3.2.2: changing the menu (even with arrow keys) must not yank the student out of a session
+      // or move their focus. Mid-session, the new exam applies from the next page instead.
       el.onchange = () => {
-        store.update((st) => { st.settings.examId = el.value; });
+        store.updateSettings((st) => { st.examId = el.value; });
         renderExamSelect();
         renderNav();
-        R.refresh();
-        ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000);
+        if (H30.busy) ui.toast(`Now studying for ${S.activeExam().name} — your current session continues.`, 'info', 2500);
+        else { R.refresh({ keepFocus: true }); ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000); }
       };
     }
   }
@@ -190,7 +204,9 @@
 
   // ---------- first visit ----------
   function welcome() {
-    if (store.state.flags.welcomed) return;
+    // Only on Today: a deep link (e.g. a brain dump with a running timer) must not be interrupted.
+    if (store.state.flags.welcomed || !R.current || R.current.route.name !== 'today' || welcome.shown) return;
+    welcome.shown = true;
     ui.modal({
       title: 'Welcome to His30 Study',
       body: html`<p>This app is built on the study techniques with the strongest evidence behind them:</p>
@@ -213,17 +229,11 @@
   }
 
   // ---------- go ----------
-  if (!C.exams.length || !C.hasContent) {
-    // Without compiled content there is nothing to study; explain instead of showing a blank page.
-    ui.setHTML(doc.getElementById('main'), html`<div class="empty"><h1>Study content is missing</h1>
-      <p>The file <code>app/data/content.js</code> was not found or is empty. From the repository folder run <code>npm run build</code>, then reload this page.</p></div>`);
-    return;
-  }
   renderNav();
   renderExamSelect();
   R.start();
   highlightNav();
   if (!store.persistent) ui.toast('Your browser is blocking storage, so progress will not be saved.', 'danger', 6000);
-  if (!C.hasContent) ui.toast('No study content found. Run “npm run build”.', 'danger', 6000);
   welcome();
+  root.addEventListener('hashchange', () => setTimeout(welcome, 0));
 })(typeof self !== 'undefined' ? self : this);

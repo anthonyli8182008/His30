@@ -30,7 +30,7 @@
       now: S.now(), examTime: t, dailyMinutes: store.state.settings.dailyMinutes, newByImportance: nb,
       dueToday: S.dueCards(exam).length, learned: S.scopeCards(exam).length - fresh.length, weeks,
       essayPrompts: C.essays.filter((e) => e.exam === exam.id).length,
-      mockDone: store.state.mocks.some((m) => m.examId === exam.id && m.finished),
+      mockDone: store.state.mocks.some((m) => m.examId === exam.id && m.finished && !m.discarded),
       examOver: S.examPast(exam),
     });
   }
@@ -46,7 +46,9 @@
     const next = S.nextAction(exam);
     const plan = planFor(exam);
     const today = plan && plan.days[0];
-    const dayKey = U.dayKey(S.now());
+    // Checkmarks belong to the plan's day (study day; the exam's own date on exam day) and to this exam.
+    const dayKey = today ? today.key : U.dayKey(S.now());
+    const doneKey = (kind) => `${exam.id}:${kind}`;
     const dayState = store.state.plan[dayKey] || {};
     const week = S.daysStudiedThisWeek();
     const weak = S.weakTerms(exam, 5);
@@ -61,7 +63,7 @@
 
     ui.setHTML(main, html`
       ${lateBanner()}
-      ${ui.pageHeader({ kicker: U.fmtDate(S.now()), title: 'Today', sub: html`Studying for <strong>${exam.name}</strong>${t ? html` — ${U.fmtDate(t)}${estimate ? html` <a href="#/plan" class="small">(estimated date — set it)</a>` : ''}` : ''}. Weeks ${S.scopeWeeks(exam).join(', ')}.` })}
+      ${ui.pageHeader({ kicker: U.fmtDate(today ? today.t : U.studyDayStart(S.now())), title: 'Today', sub: html`Studying for <strong>${exam.name}</strong>${t ? html` — ${U.fmtDate(t)}${estimate ? html` <a href="#/plan" class="small">(estimated date — set it)</a>` : ''}` : ''}. Weeks ${S.scopeWeeks(exam).join(', ')}.` })}
 
       <a class="next-action" href="${next.route}" style="margin-bottom:1rem">
         ${ui.icon('play', { size: 26 })}
@@ -88,8 +90,8 @@
           <div class="card-head"><h2 id="plan-h">Today's plan</h2>${today ? html`<span class="muted small">≈ ${today.minutes} min</span>` : ''}</div>
           ${today ? html`
             <div class="tasks">${today.tasks.map((task, i) => html`
-              <div class="task ${dayState.done && dayState.done[task.kind] ? 'done' : ''}">
-                <input type="checkbox" id="task-${i}" data-task="${task.kind}" ${dayState.done && dayState.done[task.kind] ? U.raw('checked') : ''} aria-label="Mark done: ${task.title}">
+              <div class="task ${dayState.done && dayState.done[doneKey(task.kind)] ? 'done' : ''}">
+                <input type="checkbox" id="task-${i}" data-task="${doneKey(task.kind)}" ${dayState.done && dayState.done[doneKey(task.kind)] ? U.raw('checked') : ''} aria-label="Mark done: ${task.title}">
                 <div class="task-body">
                   <label for="task-${i}" class="task-title">${task.route ? html`<a href="${task.route}">${task.title}</a>` : task.title}</label>
                   ${task.detail ? html`<div class="small muted">${task.detail}</div>` : ''}
@@ -103,7 +105,7 @@
             </label>
             ${plan.warnings.length ? html`<div class="callout warn">${ui.icon('info')}<div class="small">${plan.warnings[0]}</div></div>` : ''}
             <p class="mb0 mt1"><a href="#/plan">See the full plan →</a></p>
-          ` : plan && plan.warnings.length ? html`<p class="muted">${plan.warnings[0]}</p>` : html`<p class="muted">Set the exam date on the <a href="#/plan">Plan page</a> to get a day-by-day plan.</p>`}
+          ` : plan && plan.over ? html`<p class="muted">${exam.name} is over. ${S.allExamsOver() ? 'All of this course’s exams are done — keep reviewing to retain what you learned.' : 'Choose the next exam in the “Studying for” menu.'}</p>` : html`<p class="muted">Set the exam date on the <a href="#/plan">Plan page</a> to get a day-by-day plan.</p>`}
         </section>
 
         <div class="stack">
