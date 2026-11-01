@@ -231,10 +231,11 @@
       const n = Math.min(BOOST_BATCH, boostCards(exam).length); // the boost session's own size
       return { title: `Exam boost: ${n} cards most at risk`, detail: 'Lowest predicted recall on exam day first.', route: '#/review?mode=boost', minutes: Math.round(n * 0.4) };
     }
-    const unmarked = store.state.mocks.filter((m) => !m.discarded && m.submittedAt && !m.finished).pop();
+    // Marking comes first only while its exam is still ahead; older ones stay listed on Mock exam and Progress.
+    const unmarked = store.state.mocks.filter((m) => !m.discarded && m.submittedAt && !m.finished && C.exam(m.examId) && !examPast(C.exam(m.examId))).pop();
     if (unmarked) return { title: 'Mark your mock exam', detail: 'Score each answer against the model — the comparison is where most of the learning happens.', route: `#/mock/${unmarked.id}`, minutes: 20 };
     if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: 'Spaced retrieval keeps what you learned.', route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
-    if (days != null && days <= 2 && days >= 1 && !mocks.length) return { title: 'Take a timed mock exam', detail: '10 terms → write 5 IDs, plus 1 essay, in 90 minutes.', route: '#/mock', minutes: 105 };
+    if (days === 2 && !mocks.length) return { title: 'Take a timed mock exam', detail: '10 terms → write 5 IDs, plus 1 essay, in 90 minutes.', route: '#/mock', minutes: 105 };
     if (fresh.length > 0) {
       const n = Math.min(store.state.settings.newPerSession, fresh.length);
       const stars = fresh[0].importance === 3 ? '★★★ ' : '';

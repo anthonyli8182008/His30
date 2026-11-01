@@ -302,8 +302,10 @@
         edit(mid, (mm, st) => {
           mm.scores = JSON.parse(JSON.stringify(scores));
           mm.idTotal = t.idTotal; mm.essayTotal = mm.format === 'ids' ? 0 : t.essayTotal; mm.total = mm.idTotal + mm.essayTotal;
+          // Minutes are logged on the first save only (a mock finished by an earlier version has no flag).
+          if (!mm.finished && !mm.minutesLogged) minutes = (mm.durationUsed || 0) / 60;
+          mm.minutesLogged = true;
           mm.finished = true; mm.markedAt = Date.now();
-          if (!mm.minutesLogged) { mm.minutesLogged = true; minutes = (mm.durationUsed || 0) / 60; }
           // One ID Gym attempt per answered term per mock: re-saving updates it instead of adding another.
           for (const id of chosen) {
             const score = U.sum(Object.values(scores[id] || {}));

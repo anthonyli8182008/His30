@@ -496,7 +496,11 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
 /* Keyboard focus for a visually hidden file input shows on its styled label. */
 .file-proxy:focus-visible + label { outline: 3px solid var(--focus); outline-offset: 2px; }
 /* Long unbroken strings (URLs, pasted text) must never push layouts off-screen. */
-.answer-text, .prose, .xyz, .fc-front, .t-id, .chip, .table td, .callout { overflow-wrap: anywhere; }
+.answer-text, .prose, .xyz, .fc-front, .t-id, .chip, .callout { overflow-wrap: anywhere; }
+/* Tables keep numbers and words whole ("89/100", not "89/10 0"); a table too wide for a phone scrolls inside
+   its card instead of widening the page. */
+.table td { overflow-wrap: break-word; }
+.card:has(> .table), .disclosure-body:has(> .table) { overflow-x: auto; }
 .split > *, .grid > *, .grid-2 > *, .grid-3 > * { min-width: 0; }
 /* Phones: anything scrolled into view or focused stays clear of the fixed bottom navigation (WCAG 2.4.11). */
 @media (max-width: 899px) { html { scroll-padding-bottom: calc(var(--bottombar) + env(safe-area-inset-bottom) + 12px); } }

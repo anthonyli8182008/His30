@@ -56,3 +56,12 @@ test('study days roll over at 4am: 1am Tuesday still plans Monday', () => {
   assert.equal(p.days[0].key, '2026-11-02');
   assert.equal(p.daysLeft, 2);
 });
+
+test('two days out, today is the mock day (with new cards, since no learning day is left)', () => {
+  const p = P.buildPlan(Object.assign({}, base, { now: at(2026, 11, 2, 9), examTime: at(2026, 11, 4, 10) }));
+  assert.equal(p.daysLeft, 2);
+  assert.deepEqual(p.days.map((d) => d.role), ['mock', 'light', 'exam']);
+  assert.ok(p.days[0].isToday);
+  assert.ok(p.days[0].tasks.some((t) => t.kind === 'mock'));
+  assert.ok(p.days[0].tasks.some((t) => t.kind === 'new'));
+});

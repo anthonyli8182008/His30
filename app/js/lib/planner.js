@@ -53,7 +53,7 @@
       let role = 'learn';
       if (left === 0) role = 'exam';
       else if (left === 1) role = 'light';
-      else if (left === 2 && daysLeft >= 3) role = 'mock';
+      else if (left === 2) role = 'mock'; // also when that day is today
       roles.push(role);
     }
     const learnDays = roles.filter((r) => r === 'learn').length;

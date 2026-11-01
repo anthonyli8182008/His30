@@ -42,7 +42,9 @@
     return null;
   }
 
+  let renderSeq = 0;
   function render(opts) {
+    const seq = ++renderSeq;
     if (cleanup) { try { cleanup(); } catch (e) { console.error(e); } cleanup = null; }
     H30.ui.clearKeys();
     H30.busy = false; // views in the middle of a session (cards, quiz, timed writing) set this again
@@ -60,6 +62,8 @@
     main.className = `view view-${route.name || 'page'}`;
     try {
       const ret = route.view(main, ctx);
+      // A view that redirected (router.replace) has already been replaced by a complete render: leave it be.
+      if (seq !== renderSeq) return;
       if (typeof ret === 'function') cleanup = ret;
     } catch (e) {
       console.error(e);
