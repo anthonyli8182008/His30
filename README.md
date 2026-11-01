@@ -29,6 +29,13 @@ strongest research support (retrieval practice, spacing, successive relearning).
 - **GitHub Pages:** publish the repository root; `index.html` redirects to `app/`. Keep the `readings/` folder
   alongside `app/` so "open the PDF at this page" links work.
 
+## Your data
+
+Everything you do is saved only in this browser on this device — no account, no server, no tracking. You
+can keep several tabs open; each tab merges in what the others saved before it writes, so they never erase
+each other's work. To move to another device or browser, use **Settings → Export backup** and import the
+file there. Clearing the browser's site data deletes your progress, so export a backup now and then.
+
 ## What's inside
 
 | | |
