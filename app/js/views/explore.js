@@ -44,7 +44,16 @@
       })}</div>
       ${events.length ? '' : ui.emptyState({ title: 'No dated events in this scope yet' })}
     `);
-    main.addEventListener('change', (e) => { if (e.target.name === 'tscope') H30.router.go(`#/timeline${e.target.value === 'all' ? '?scope=all' : ''}`); });
+    // Filter in place: new address, same page, focus stays on the radio (arrow keys move through the
+    // options without throwing the student back to the page heading — WCAG 3.2.2).
+    main.addEventListener('change', (e) => {
+      if (e.target.name !== 'tscope') return;
+      const value = e.target.value;
+      H30.router.setHash(`#/timeline${value === 'all' ? '?scope=all' : ''}`);
+      H30.router.refresh({ keepFocus: true });
+      const radio = main.ownerDocument.querySelector(`#main input[name="tscope"][value="${value}"]`);
+      if (radio) radio.focus();
+    });
   };
 
   function game(main, query) {
