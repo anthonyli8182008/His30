@@ -222,8 +222,15 @@
       const mine = out.quiz[id];
       if (!mine || q.n > mine.n || (q.n === mine.n && (q.last || 0) > (mine.last || 0))) out.quiz[id] = q;
     }
+    // Attempts: one per time stamp. When both tabs have one, the later edit wins, and a scored copy beats
+    // an unscored one, so a score saved in one tab is never reverted by the other tab's older copy.
+    const newer = (a, b) => (b.updated || 0) > (a.updated || 0) || ((b.updated || 0) === (a.updated || 0) && b.score != null && a.score == null);
     for (const field of ['idgym', 'essays']) {
-      for (const [id, list] of Object.entries(inc[field] || {})) out[field][id] = unionBy(out[field][id], list, (x) => `${x.t}`).sort((a, b) => a.t - b.t);
+      for (const [id, list] of Object.entries(inc[field] || {})) {
+        const byT = new Map((out[field][id] || []).map((x) => [`${x.t}`, x]));
+        for (const x of list || []) { const k = `${x.t}`; const m = byT.get(k); if (!m || newer(m, x)) byT.set(k, x); }
+        out[field][id] = Array.from(byT.values()).sort((a, b) => a.t - b.t);
+      }
     }
     const mocks = new Map(out.mocks.map((m) => [m.id, m]));
     for (const m of inc.mocks || []) {

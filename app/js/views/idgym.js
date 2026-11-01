@@ -209,7 +209,7 @@
         </section>
         <section class="card"><h2>Model answer</h2>
           <p class="prose" style="max-width:none">${U.md(t.identification)}</p>
-          ${(t.significance || []).map((s, k) => html`<div>${k === sigIndex && (t.significance || []).length > 1 ? html`<span class="badge info">The lens you practised</span>` : ''}${ui.xyz(s)}</div>`)}
+          ${(t.significance || []).map((s, k) => html`<div>${k === sigIndex && level === 2 && (t.significance || []).length > 1 ? html`<span class="badge info">The lens you practised</span>` : ''}${ui.xyz(s)}</div>`)}
           <details class="disclosure mt1"><summary>Key facts</summary><div class="disclosure-body"><ul>${(t.keyFacts || []).map((k) => html`<li>${U.md(k)}</li>`)}</ul></div></details>
         </section>
       </div>
@@ -240,8 +240,9 @@
       const score = U.sum(Object.values(scores));
       store.update((st) => {
         const a = (st.idgym[t.id] || []).find((x) => x.t === attemptT);
-        if (a) { a.score = score; a.max = 10; } else (st.idgym[t.id] = st.idgym[t.id] || []).push({ t: attemptT, level, score, max: 10, sec, text: text.slice(0, 2000) });
+        if (a) { a.score = score; a.max = 10; a.updated = Date.now(); } else (st.idgym[t.id] = st.idgym[t.id] || []).push({ t: attemptT, level, score, max: 10, sec, text: text.slice(0, 2000), updated: Date.now() });
       });
+      H30.busy = false;
       if (score < 7) S.flagForReview([t.id]);
       main.querySelector('#save').disabled = true;
       main.querySelector('#save').textContent = 'Saved';
@@ -255,7 +256,9 @@
       // The Save button is now disabled: move focus to the result instead of letting it drop to the page.
       const h = main.querySelector('#after h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
     });
-    const h1 = main.querySelector('h1'); if (h1) h1.focus();
+    // Unscored, this screen is a session (an exam switch must not wipe the rubric choices).
+    H30.busy = true;
+    if (!existingT) { const h1 = main.querySelector('h1'); if (h1) h1.focus(); }
   }
   V.idFeedback = feedback;
 

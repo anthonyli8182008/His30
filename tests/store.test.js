@@ -154,3 +154,25 @@ test('two tabs opened before anything was saved share data instead of discarding
   assert.ok(stored(ls).cards['id:kuhn']);
   assert.equal(stored(ls).flags.welcomed, 2000);
 });
+
+test('a score saved in one tab is not reverted by another tab’s older, unscored copy of the attempt', () => {
+  const ls = sharedStorage();
+  const A = openTab(ls);
+  A.at(2000).store.update((st) => { st.essays['mt2-galileo-affair'] = [{ t: 2000, kind: 'full', score: null, max: null, text: 'essay' }]; });
+  A.store.flush();
+  const B = openTab(ls); // has the unscored attempt
+  A.at(3000).store.update((st) => { const a = st.essays['mt2-galileo-affair'][0]; a.score = 39; a.max = 50; a.updated = 3000; });
+  B.at(3100).store.update((st) => { st.drafts['id:hobbes:3'] = { t: 3100, elapsed: 5, fields: { answer: 'typing' } }; }); // B is dirty
+  A.store.flush();
+  B.store.flush(); // B has not heard about A's save
+  const a = stored(ls).essays['mt2-galileo-affair'];
+  assert.equal(a.length, 1);
+  assert.equal(a[0].score, 39);
+  assert.ok(stored(ls).drafts['id:hobbes:3'], 'B’s own change is kept too');
+  // Old data without edit times: a scored copy still beats an unscored one.
+  B.at(4000).store.update((st) => { st.idgym.kuhn = [{ t: 10, level: 3, score: null, max: 0, text: 'x' }]; });
+  B.store.flush();
+  A.at(4100).store.update((st) => { st.idgym.kuhn = [{ t: 10, level: 3, score: 8, max: 10, text: 'x' }]; });
+  A.store.flush();
+  assert.equal(stored(ls).idgym.kuhn[0].score, 8);
+});

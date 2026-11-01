@@ -125,7 +125,7 @@
       draft.clear();
       S.logMinutes(sec / 60);
       H30.busy = false;
-      result(main, e, mode, text, sec, overtime || sec > timer.total, attemptT);
+      result(main, e, mode, text, sec, overtime || sec > timer.total, attemptT, true);
     });
     main.querySelector('#wc').textContent = `${U.words(textOf())} words`;
     setTimeout(() => { const f = main.querySelector('textarea'); if (f) f.focus(); }, 50);
@@ -141,7 +141,7 @@
     result(main, e, a.kind === 'plan' ? 'plan' : 'full', a.text || '', a.sec || 0, !!a.overtime, a.t);
   };
 
-  function result(main, e, mode, text, sec, overtime, attemptT) {
+  function result(main, e, mode, text, sec, overtime, attemptT, fromSubmit) {
     const keyTerms = (e.keyTerms || []).map(C.term).filter(Boolean);
     const chk = mode === 'full' ? G.checkEssay(text, keyTerms) : { terms: G.mentionedTerms(text, keyTerms), checks: [] };
     const used = chk.terms.hits;
@@ -152,7 +152,7 @@
       ${ui.pageHeader({ kicker: `${mode === 'plan' ? '5-minute plan' : 'Full essay'} · ${U.fmtDuration(sec)}${overtime ? ' (overtime)' : ''}`, title: 'Compare with the model' })}
       <div class="split">
         <section class="card"><h2>Your ${mode === 'plan' ? 'plan' : 'essay'}</h2><p class="answer-text">${text}</p>
-          ${chk.checks.length ? html`<h3 class="mt1">Structure checks</h3><ul class="checks">${chk.checks.map((c) => html`<li><span class="${c.ok ? 'ok' : 'no'}">${ui.icon(c.ok ? 'check' : 'x')}</span><div><strong>${c.label}</strong><div class="small muted">${c.detail}</div></div></li>`)}</ul>` : ''}
+          ${chk.checks.length ? html`<h3 class="mt1">Structure checks</h3><ul class="checks">${chk.checks.map((c) => html`<li><span class="${c.ok ? 'ok' : 'no'}">${ui.icon(c.ok ? 'check' : 'x', { label: c.ok ? 'passed' : 'missing' })}</span><div><strong>${c.label}</strong><div class="small muted">${c.detail}</div></div></li>`)}</ul>` : ''}
           <h3 class="mt1">Evidence you used (${used.length})</h3><div class="chips">${used.map((t) => html`<span class="chip on">${U.md(t.term)}</span>`)}</div>
           ${unused.length ? html`<h3 class="mt1">Strong evidence you could add</h3><div class="chips">${unused.map((t) => html`<a class="chip" href="#/terms/${t.id}" target="_blank">${ui.stars(t.importance)} ${U.md(t.term)}</a>`)}</div>` : ''}
         </section>
@@ -179,8 +179,10 @@
       store.update((st) => {
         const list = (st.essays[e.id] = st.essays[e.id] || []);
         const a = list.find((x) => x.t === attemptT);
-        if (a) { a.score = score; a.max = max; } else list.push({ t: attemptT || S.now(), kind: mode, score, max, sec, words: U.words(text), text: text.slice(0, 12000) });
+        // `updated` lets a score saved here win over another tab's older, unscored copy (see store merge).
+        if (a) { a.score = score; a.max = max; a.updated = Date.now(); } else list.push({ t: attemptT || S.now(), kind: mode, score, max, sec, words: U.words(text), text: text.slice(0, 12000), updated: Date.now() });
       });
+      H30.busy = false;
       ui.setHTML(main.querySelector('#after'), html`<div class="btn-row" style="margin-top:1rem"><a class="btn btn-primary" href="#/essays/${e.id}/write?mode=${mode === 'plan' ? 'full' : 'plan'}">${mode === 'plan' ? 'Write the full essay' : 'Plan another prompt'}</a><a class="btn" href="#/essays">Essay Lab</a></div>`);
       ui.toast('Saved.', 'good', 1500);
       const next = main.querySelector('#after a'); if (next) next.focus(); // the pressed control is now disabled
@@ -201,6 +203,9 @@
         save(+b.dataset.plan, 4);
       });
     }
-    const h1 = main.querySelector('h1'); if (h1) h1.focus();
+    // Until it is scored this screen is a session: switching exams must not re-render it (and lose the
+    // rubric choices). Opened as its own page, the router already handles focus.
+    H30.busy = true;
+    if (fromSubmit) { const h1 = main.querySelector('h1'); if (h1) h1.focus(); }
   }
 })(typeof self !== 'undefined' ? self : this);

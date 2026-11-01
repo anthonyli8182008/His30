@@ -249,7 +249,7 @@
           <h2>ID ${k + 1}: ${U.md(t.term)}</h2>
           <div class="split">
             <div><h3>Your answer</h3><p class="answer-text">${ans || '(blank)'}</p>
-              <ul class="checks small">${chk.checks.map((c) => html`<li><span class="${c.ok ? 'ok' : 'no'}">${ui.icon(c.ok ? 'check' : 'x', { size: 16 })}</span><span>${c.label} — <span class="muted">${c.detail}</span></span></li>`)}</ul></div>
+              <ul class="checks small">${chk.checks.map((c) => html`<li><span class="${c.ok ? 'ok' : 'no'}">${ui.icon(c.ok ? 'check' : 'x', { size: 16, label: c.ok ? 'passed' : 'missing' })}</span><span>${c.label} — <span class="muted">${c.detail}</span></span></li>`)}</ul></div>
             <div><h3>Model</h3><p class="prose" style="max-width:none;font-size:1rem">${U.md(t.identification)}</p>${(t.significance || []).slice(0, 2).map((s) => ui.xyz(s, { labels: false }))}</div>
           </div>
           <table class="rubric" style="margin-top:.8rem"><tbody>${RUB.map((r) => html`<tr><td><strong>${r.label}</strong> <span class="small muted">/ ${r.max}</span></td>
@@ -309,8 +309,8 @@
             const score = U.sum(Object.values(scores[id] || {}));
             const list = (st.idgym[id] = st.idgym[id] || []);
             const prev = list.find((x) => x.mock === mid);
-            if (prev) prev.score = score;
-            else list.push({ t: Date.now(), level: 3, score, max: 10, sec: 0, mock: mid });
+            if (prev) { prev.score = score; prev.updated = Date.now(); }
+            else list.push({ t: Date.now(), level: 3, score, max: 10, sec: 0, mock: mid, updated: Date.now() });
           }
         });
         const weak = chosen.filter((id) => U.sum(Object.values(scores[id] || {})) < 7).concat(skipped);

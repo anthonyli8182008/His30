@@ -248,9 +248,18 @@
     // Deleting is recorded as a timestamped marker (not removal) so other open tabs can't bring it back.
     const tombstone = (s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), deleted: true }; };
     function save() {
-      // Untouched: leave storage alone, so an empty page left open (or hidden) can't delete or overwrite a
-      // draft written meanwhile in another tab.
-      if (cleared || !edited) return;
+      if (cleared) return;
+      if (!edited) {
+        // Untouched: never write fields or delete, so a page left open (or hidden) can't overwrite or delete a
+        // draft written meanwhile in another tab. A restored draft still records the time spent on it this
+        // visit — only while it is still that same draft (same edit time), so a newer edit elsewhere wins.
+        const cur = (store.state.drafts || {})[key];
+        const spent = timer ? Math.round(timer.elapsed) : 0;
+        if (restored && cur && !cur.deleted && cur.t === restored.t && spent > (cur.elapsed || 0)) {
+          store.update((s) => { s.drafts[key] = Object.assign({}, cur, { elapsed: spent }); });
+        }
+        return;
+      }
       const existing = (store.state.drafts || {})[key];
       if (!hasText()) { if (existing && !existing.deleted) store.update(tombstone); return; } // erased → gone
       store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), elapsed: timer ? Math.round(timer.elapsed) : 0, fields: fields(), meta: meta || null }; });
