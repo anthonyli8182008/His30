@@ -373,7 +373,7 @@ input[type="checkbox"], input[type="radio"] { width: 1.15rem; height: 1.15rem; a
 .choice.wrong .letter { background: var(--danger); color: var(--surface); }
 .choice[disabled] { cursor: default; }
 .conf { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
-.feedback { margin-top: .8rem; animation: fadeUp .2s ease; }
+.feedback { margin-top: .8rem; animation: fade .2s ease; } /* opacity only: a transform would unpin the fixed Next bar */
 
 /* ---------- Writing (ID Gym / essays / mock) ---------- */
 .timer-pill { display: inline-flex; align-items: center; gap: .4rem; font: 700 1.05rem var(--font-mono); padding: .35rem .8rem; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); }
