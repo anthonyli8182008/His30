@@ -75,7 +75,7 @@
       </form>
       ${done.length ? html`<section class="card" style="margin-top:1rem"><h2>Past mock exams</h2>
         <table class="table"><thead><tr><th>Date</th><th>Exam</th><th>IDs</th><th>Essay</th><th>Total</th><th></th></tr></thead><tbody>
-        ${done.map((m) => html`<tr><td>${U.fmtDate(m.startedAt)}</td><td>${examOf(m).short || examOf(m).name}</td><td>${m.idTotal}/50</td><td>${m.format === 'ids' ? '—' : `${m.essayTotal}/50`}</td><td><strong>${m.total}/${m.format === 'ids' ? 50 : 100}</strong></td><td><a href="#/mock/${m.id}">Review</a></td></tr>`)}
+        ${done.map((m) => html`<tr><td><a href="#/mock/${m.id}">${U.fmtDate(m.startedAt)}</a></td><td>${examOf(m).short || examOf(m).name}</td><td>${m.idTotal}/50</td><td>${m.format === 'ids' ? '—' : `${m.essayTotal}/50`}</td><td><strong>${m.total}/${m.format === 'ids' ? 50 : 100}</strong></td><td><a href="#/mock/${m.id}">Review</a></td></tr>`)}
         </tbody></table></section>` : ''}
     `);
     const d = main.querySelector('#discard');

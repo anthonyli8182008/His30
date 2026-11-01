@@ -500,9 +500,27 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
 /* Tables keep numbers and words whole ("89/100", not "89/10 0"); a table too wide for a phone scrolls inside
    its card instead of widening the page. */
 .table td { overflow-wrap: break-word; }
-.card:has(> .table) { overflow-x: auto; }
-/* Text-heavy tables tucked in a disclosure (the "8 moves") wrap instead, so they never need scrolling. */
-.disclosure-body .table td { overflow-wrap: anywhere; }
+/* ui.wrapTables puts each table in this box: it scrolls sideways by itself (keyboard too), never the page. */
+.table-scroll { overflow-x: auto; max-width: 100%; border-radius: 8px; }
+.table-scroll:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+/* Narrow screens: the chronology game's arrows and long term names stay on screen. */
+.order-item .oi-text { min-width: 0; overflow-wrap: anywhere; }
+.term-row { grid-template-columns: minmax(0, 1fr) auto; }
+.term-row .t-name { overflow-wrap: anywhere; }
+/* Phone quiz: after answering, a bar above the bottom navigation shows the verdict and the Next button,
+   whatever the text size or how tall the choices are. */
+.fb-mini { display: none; font-weight: 700; }
+.fb-mini.ok { color: var(--success); }
+.fb-mini.no { color: var(--danger); }
+@media (max-width: 899px) {
+  .next-bar { position: fixed; left: 0; right: 0; bottom: calc(var(--bottombar) + env(safe-area-inset-bottom)); z-index: 25;
+    margin: 0 !important; padding: .55rem 1rem; background: var(--surface); border-top: 1px solid var(--border);
+    justify-content: space-between; align-items: center; }
+  .next-bar .fb-mini { display: inline; }
+  html:has(.next-bar) { scroll-padding-bottom: calc(var(--bottombar) + env(safe-area-inset-bottom) + 4.5rem); }
+  html:has(.next-bar) main { padding-bottom: calc(var(--bottombar) + 6rem); }
+  html:has(.next-bar) #toasts { bottom: calc(var(--bottombar) + 4.5rem); }
+}
 .split > *, .grid > *, .grid-2 > *, .grid-3 > * { min-width: 0; }
 /* Phones: anything scrolled into view or focused stays clear of the fixed bottom navigation (WCAG 2.4.11). */
 @media (max-width: 899px) { html { scroll-padding-bottom: calc(var(--bottombar) + env(safe-area-inset-bottom) + 12px); } }

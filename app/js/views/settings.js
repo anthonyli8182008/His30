@@ -32,7 +32,7 @@
           ${types.map(([k, l]) => html`<label class="check"><input type="checkbox" data-type="${k}" ${s.cardTypes[k] !== false ? U.raw('checked') : ''}> ${l}</label>`)}</fieldset>
         <label class="check"><input type="checkbox" id="typeAnswers" ${s.typeAnswers ? U.raw('checked') : ''}> Show an answer box on flashcards (typing makes you commit, and lets the app check key ideas)</label>
         <label class="check"><input type="checkbox" id="hideTerm" ${s.hideTermAnswers ? U.raw('checked') : ''}> Hide answers on term pages until I try to recall them</label>
-        <label class="check"><input type="checkbox" id="pdfLinks" ${s.pdfLinks !== false ? U.raw('checked') : ''}> Show “open the PDF at this page” links (needs the <code>readings</code> folder next to <code>app</code>)</label>
+        <label class="check"><input type="checkbox" id="pdfLinks" ${s.pdfLinks !== false ? U.raw('checked') : ''}> <span>Show “open the PDF at this page” links (needs the <code>readings</code> folder next to <code>app</code>)</span></label>
       </section>
 
       <section class="card"><h2>Exams</h2><p class="mb0">Exam dates and final-exam scope are on the <a href="#/plan">Plan page</a>.</p></section>

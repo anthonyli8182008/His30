@@ -65,6 +65,7 @@
       // A view that redirected (router.replace) has already been replaced by a complete render: leave it be.
       if (seq !== renderSeq) return;
       if (typeof ret === 'function') cleanup = ret;
+      H30.ui.syncScrollPadding();
     } catch (e) {
       console.error(e);
       main.innerHTML = `<div class="empty"><h1>Something went wrong</h1><p>${H30.util.esc(e.message)}</p><p><a class="btn" href="#/today">Back to Today</a></p></div>`;

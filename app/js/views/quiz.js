@@ -192,6 +192,21 @@
       // On a phone the confidence row appears below the fold — bring it into view.
       main.querySelector('#conf').scrollIntoView({ block: 'nearest' });
     }
+    // After answering, show the marked choices and the verdict. If they and the feedback don't all fit on
+    // the screen, start at the choices: on phones the verdict and Next also sit in a bar above the bottom
+    // navigation, so they are always visible.
+    function revealFeedback() {
+      const choices = main.querySelector('.choices');
+      const fb = main.querySelector('#fb');
+      if (!choices || !fb) return;
+      const cs = getComputedStyle(document.documentElement);
+      const room = window.innerHeight - (parseFloat(cs.scrollPaddingTop) || 0) - (parseFloat(cs.scrollPaddingBottom) || 0);
+      const span = fb.getBoundingClientRect().bottom - choices.getBoundingClientRect().top;
+      if (span <= room) { fb.scrollIntoView({ block: 'nearest' }); return; }
+      choices.scrollIntoView({ block: 'start' });
+      const correct = main.querySelector('.choice.correct'); // with large text it may be below the fold
+      if (correct) correct.scrollIntoView({ block: 'nearest' });
+    }
     function answer(conf) {
       if (picked == null || answered) return;
       answered = true;
@@ -213,13 +228,14 @@
           ${!ok && conf === 3 ? html` <span class="badge warn">High-confidence miss</span><br><span class="small">Confident mistakes are the ones you're most likely to fix for good — read this carefully.</span>` : ''}
           <p class="mb0" style="margin-top:.4rem">${U.md(q.explanation)}</p>
           ${src ? html`<p class="small muted mb0" style="margin-top:.3rem">${src.authorShort}${src.medium === 'audio' || !q.source.pages ? '' : `, p. ${q.source.pages}`} ${src.medium === 'audio' ? '' : ui.pdfLink(src.id, q.source.pages, 'PDF')}
-            ${(q.terms || []).slice(0, 3).map((id) => C.term(id) ? html` · <a href="#/terms/${id}">${U.md(C.term(id).term)}</a>` : '')}</p>` : ''}
+            ${(q.terms || []).slice(0, 3).map((id) => C.term(id) ? html` · <a href="#/terms/${id}" target="_blank" rel="noopener">${U.md(C.term(id).term)}</a>` : '')}</p>` : ''}
         </div></div>
-        <div class="btn-row end" style="margin-top:.8rem"><button class="btn btn-primary" id="next">${i + 1 < qs.length ? 'Next question' : 'See results'} <kbd>Enter</kbd></button></div>
+        <div class="btn-row end next-bar" style="margin-top:.8rem"><span class="fb-mini ${ok ? 'ok' : 'no'}" aria-hidden="true">${ok ? '✓ Correct' : `✗ Answer: ${LETTERS[q.answer]}`}</span>
+          <button class="btn btn-primary" id="next">${i + 1 < qs.length ? 'Next question' : 'See results'} <kbd>Enter</kbd></button></div>
       </div>`);
       main.querySelector('#next').addEventListener('click', () => { i++; render(); });
       main.querySelector('#next').focus({ preventScroll: true });
-      main.querySelector('#next').scrollIntoView({ block: 'nearest' }); // the feedback above it comes into view too
+      revealFeedback();
       ui.announce(ok ? 'Correct.' : `Incorrect. The answer is ${q.choices[q.answer]}.`);
     }
     function summary() {

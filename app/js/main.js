@@ -92,9 +92,17 @@
 
   // Arrowing through the menu changes the value on every key press: save each change at once, but
   // re-render the page and announce it only once the student pauses.
+  let examChangedOn = null; // the page the menu was changed on
   const applyExamChange = U.debounce(() => {
     if (H30.busy) ui.toast(`Now studying for ${S.activeExam().name} — your current session continues.`, 'info', 2500);
-    else { R.refresh({ keepFocus: true }); ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000); }
+    else {
+      // If the student has already moved to another page, that page was drawn with the new exam; and a page
+      // they are typing in is not redrawn (it would lose the text). Either way the next page uses the new exam.
+      const a = doc.activeElement;
+      const typing = a && doc.getElementById('main').contains(a) && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
+      if (examChangedOn === root.location.hash && !typing) R.refresh({ keepFocus: true });
+      ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000);
+    }
   }, 400);
 
   function renderExamSelect() {
@@ -124,6 +132,7 @@
         store.updateSettings((st) => { st.examId = el.value; });
         renderExamSelect();
         renderNav();
+        examChangedOn = root.location.hash;
         applyExamChange();
       };
     }
@@ -207,7 +216,12 @@
   });
 
   // Re-render navigation after each route change and whenever progress changes.
-  root.addEventListener('hashchange', () => setTimeout(highlightNav, 0));
+  // Each page change also redraws the exam menu: its "(auto)" label and "past" tags follow the clock.
+  root.addEventListener('hashchange', () => setTimeout(() => {
+    highlightNav();
+    const a = doc.activeElement;
+    if (!a || !/^exam-select/.test(a.id || '')) renderExamSelect();
+  }, 0));
   // Another tab's save (adopted by the store) can change the exam, theme or text size: refresh the chrome,
   // but leave the exam menu alone while the student is using it.
   store.onChange(U.debounce(() => {

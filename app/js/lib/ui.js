@@ -160,6 +160,7 @@
         <div class="modal-actions">${actions.map((a, i) => html`<button class="btn ${a.primary ? 'btn-primary' : ''} ${a.danger ? 'btn-danger' : ''}" data-i="${i}">${a.label}</button>`)}</div>
       </div>`);
       rootEl.appendChild(wrap);
+      wrapTables(wrap);
       const dialog = wrap.querySelector('.modal');
       const focusables = () => Array.from(dialog.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])')).filter((e) => !e.disabled);
       const close = (v) => {
@@ -333,12 +334,41 @@
   }
 
   // Arrays must be joined without separators (String([a, b]) would insert commas).
-  function setHTML(el, content) { el.innerHTML = String(html`${content}`); return el; }
+  /**
+   * Wrap each data table in a region that scrolls sideways on its own (never the page) and can be reached
+   * and scrolled with the keyboard. Labelled by the nearest heading.
+   */
+  function wrapTables(el) {
+    el.querySelectorAll('table.table').forEach((t) => {
+      if (t.parentElement && t.parentElement.classList.contains('table-scroll')) return;
+      const box = t.closest('section, .disclosure, .modal, .card');
+      const head = box && box.querySelector('h1, h2, h3, summary');
+      const w = doc.createElement('div');
+      w.className = 'table-scroll';
+      w.setAttribute('role', 'region');
+      w.setAttribute('tabindex', '0');
+      w.setAttribute('aria-label', (head && head.textContent.trim()) || 'Table');
+      t.parentNode.insertBefore(w, t);
+      w.appendChild(t);
+    });
+    return el;
+  }
+  function setHTML(el, content) { el.innerHTML = String(html`${content}`); return wrapTables(el); }
+
+  // Focused or scrolled-to elements must not hide under sticky bars (WCAG 2.4.11): the scroll padding at
+  // the top covers the phone top bar plus a page's own sticky bar (e.g. a timer), whatever the text size.
+  function syncScrollPadding() {
+    const tb = doc.querySelector('.topbar');
+    const tbH = tb && getComputedStyle(tb).display !== 'none' ? tb.offsetHeight : 0;
+    const sb = doc.querySelector('#main .sticky-bar');
+    doc.documentElement.style.scrollPaddingTop = sb ? `${tbH + sb.offsetHeight + 12}px` : '';
+  }
+  if (root.addEventListener) root.addEventListener('resize', U.debounce(syncScrollPadding, 200));
   const $ = (sel, el = doc) => el.querySelector(sel);
   const $$ = (sel, el = doc) => Array.from(el.querySelectorAll(sel));
 
   H30.ui = {
     icon, stars, pageHeader, progressBar, ring, xyz, xyzText, termLink, pdfLink, sourceLine, emptyState,
-    toast, announce, modal, confirm: confirmDialog, Timer, Stopwatch, cappedSeconds, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
+    toast, announce, modal, confirm: confirmDialog, Timer, Stopwatch, cappedSeconds, wrapTables, syncScrollPadding, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
   };
 })(typeof self !== 'undefined' ? self : this);
