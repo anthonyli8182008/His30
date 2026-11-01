@@ -123,7 +123,7 @@
       for (const id of termIds) {
         const cid = `id:${id}`;
         const s = st.cards[cid];
-        if (s && s.state !== 'new') st.cards[cid] = Object.assign({}, s, { due: Math.min(s.due, t) });
+        if (s && s.state !== 'new') st.cards[cid] = Object.assign({}, s, { due: Math.min(s.due, t), updated: t });
       }
     });
   }

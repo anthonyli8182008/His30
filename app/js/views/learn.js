@@ -189,7 +189,7 @@
         if (!ok) {
           // Put the matching check card into the review queue now.
           const id = `check:${r.id}:${ck.dataset.check}`;
-          if (S.isNew(id)) S.grade(id, 1); else store.update((stt) => { stt.cards[id].due = S.now(); });
+          if (S.isNew(id)) S.grade(id, 1); else store.update((stt) => { stt.cards[id].due = S.now(); stt.cards[id].updated = S.now(); });
         }
         const badge = card.querySelector('.badge');
         if (badge) { badge.className = `badge ${ok ? 'good' : 'bad'}`; badge.textContent = ok ? 'Got it' : 'Missed'; }

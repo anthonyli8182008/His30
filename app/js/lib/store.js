@@ -213,8 +213,10 @@
       decided.push([k, path, fromInc ? getAt(inc, path) : getAt(cur, path), Math.max(cs[k] || 0, is[k] || 0)]);
     }
     const out = cur;
+    // A card's version is its last review or its last flag ("due now"), whichever is later.
+    const ver = (c) => Math.max(c.last || 0, c.updated || 0);
     for (const [id, c] of Object.entries(inc.cards || {})) {
-      if (!out.cards[id] || (c.last || 0) > (out.cards[id].last || 0)) out.cards[id] = c;
+      if (!out.cards[id] || ver(c) > ver(out.cards[id])) out.cards[id] = c;
     }
     out.log = unionBy(out.log, inc.log, (x) => `${x.t}|${x.c}|${x.g}`).sort((a, b) => a.t - b.t);
     out.calib = unionBy(out.calib, inc.calib, (x) => `${x.t}|${x.conf}|${x.ok}`).sort((a, b) => a.t - b.t);

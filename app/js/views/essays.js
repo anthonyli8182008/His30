@@ -116,7 +116,7 @@
     main.querySelector('#submit').addEventListener('click', () => {
       const text = textOf();
       if (U.words(text) < 10) { ui.toast('Write something first — even a rough plan.', 'danger'); return; }
-      const sec = Math.round(timer.elapsed); // includes time restored from a draft and any overtime
+      const sec = ui.cappedSeconds(timer); // restored time + overtime, capped so an idle tab can't add hours
       timer.stop();
       // Record the attempt now (unscored) so the text is safe even if the rubric is never filled in.
       const attemptT = S.now();

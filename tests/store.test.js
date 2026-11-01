@@ -176,3 +176,20 @@ test('a score saved in one tab is not reverted by another tab’s older, unscore
   A.store.flush();
   assert.equal(stored(ls).idgym.kuhn[0].score, 8);
 });
+
+test('a "due now" flag set in one tab survives another tab’s older copy of the card', () => {
+  const ls = sharedStorage();
+  const A = openTab(ls);
+  A.at(2000).store.update((st) => { st.cards['id:kuhn'] = { state: 'review', last: 1000, due: 900000 }; });
+  A.store.flush();
+  const B = openTab(ls); // same card, not flagged
+  A.at(3000).store.update((st) => { st.cards['id:kuhn'] = Object.assign({}, st.cards['id:kuhn'], { due: 3000, updated: 3000 }); });
+  A.store.flush();
+  B.at(3100).store.update((st) => { st.flags.seen = 1; }); // B writes without having heard A
+  B.store.flush();
+  assert.equal(stored(ls).cards['id:kuhn'].due, 3000);
+  // A later review (newer `last`) still wins over the flag.
+  B.at(4000).store.update((st) => { st.cards['id:kuhn'] = { state: 'review', last: 4000, due: 999999 }; });
+  B.store.flush();
+  assert.equal(stored(ls).cards['id:kuhn'].due, 999999);
+});

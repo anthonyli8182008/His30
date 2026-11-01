@@ -208,7 +208,14 @@
 
   // Re-render navigation after each route change and whenever progress changes.
   root.addEventListener('hashchange', () => setTimeout(highlightNav, 0));
-  store.onChange(U.debounce(() => renderNav(), 300));
+  // Another tab's save (adopted by the store) can change the exam, theme or text size: refresh the chrome,
+  // but leave the exam menu alone while the student is using it.
+  store.onChange(U.debounce(() => {
+    renderNav();
+    applySettings();
+    const a = doc.activeElement;
+    if (!a || !/^exam-select/.test(a.id || '')) renderExamSelect();
+  }, 300));
 
   // ---------- first visit ----------
   function welcome() {

@@ -227,6 +227,11 @@
     get overtime() { return this.elapsed > this.total; }
   }
   /** Counts up (for untimed exercises) with the same interface draftBinder uses for timers. */
+  // Time on a timed task is capped at 30 minutes past its countdown, so a page left open for hours (or a
+  // stopwatch with no countdown) doesn't record hours of "practice".
+  const MAX_OVERTIME = 30 * 60;
+  const cappedSeconds = (timer) => Math.round(Math.min(timer.elapsed, (timer.total || 0) + MAX_OVERTIME));
+
   class Stopwatch {
     constructor() { this.total = 0; this.left = 0; this.extra = 0; this.started = Date.now(); }
     get elapsed() { return this.extra + (Date.now() - this.started) / 1000; }
@@ -243,26 +248,30 @@
     const el = (id) => main.querySelector('#' + id);
     const fields = () => { const o = {}; ids.forEach((id) => { o[id] = (el(id) || {}).value || ''; }); return o; };
     const hasText = () => ids.some((id) => ((el(id) || {}).value || '').trim());
+    const spent = () => (timer ? cappedSeconds(timer) : 0);
     let cleared = false;
-    let edited = false; // typed or erased in this page — an untouched page never writes or deletes a draft
+    // What this page last saved or restored. The page writes only when its text has changed since then, so
+    // an idle tab (left open, hidden or closed) can never overwrite a newer draft from another tab, bring a
+    // submitted draft back, or undo a reset.
+    let lastText = null;
+    let lastT = null; // edit time of the draft this page last saved or restored
     // Deleting is recorded as a timestamped marker (not removal) so other open tabs can't bring it back.
     const tombstone = (s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), deleted: true }; };
     function save() {
       if (cleared) return;
-      if (!edited) {
-        // Untouched: never write fields or delete, so a page left open (or hidden) can't overwrite or delete a
-        // draft written meanwhile in another tab. A restored draft still records the time spent on it this
-        // visit — only while it is still that same draft (same edit time), so a newer edit elsewhere wins.
-        const cur = (store.state.drafts || {})[key];
-        const spent = timer ? Math.round(timer.elapsed) : 0;
-        if (restored && cur && !cur.deleted && cur.t === restored.t && spent > (cur.elapsed || 0)) {
-          store.update((s) => { s.drafts[key] = Object.assign({}, cur, { elapsed: spent }); });
-        }
+      const cur = (store.state.drafts || {})[key];
+      const mine = !!cur && !cur.deleted && lastT != null && cur.t === lastT; // still the draft this page knows
+      const text = JSON.stringify(fields());
+      if (text === lastText) {
+        // Nothing new typed here: only record the time spent, and only on this page's own draft.
+        if (mine && spent() > (cur.elapsed || 0)) store.update((s) => { s.drafts[key] = Object.assign({}, cur, { elapsed: spent() }); });
         return;
       }
-      const existing = (store.state.drafts || {})[key];
-      if (!hasText()) { if (existing && !existing.deleted) store.update(tombstone); return; } // erased → gone
-      store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), elapsed: timer ? Math.round(timer.elapsed) : 0, fields: fields(), meta: meta || null }; });
+      lastText = text;
+      if (!hasText()) { if (mine) store.update(tombstone); lastT = null; return; } // erased → gone (never someone else's)
+      const t = Date.now();
+      store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t, elapsed: spent(), fields: fields(), meta: meta || null }; });
+      lastT = t;
     }
     function clear() { cleared = true; store.update(tombstone); }
     const d = (store.state.drafts || {})[key];
@@ -274,9 +283,11 @@
         timer.extra = Math.max(0, d.elapsed - timer.total);
       }
       restored = d;
+      lastT = d.t;
     }
+    lastText = JSON.stringify(fields());
     const deb = U.debounce(save, 500);
-    main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) { edited = true; deb(); } });
+    main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) deb(); });
     // Closing or hiding the tab must not lose the last burst of typing (or the time used).
     const flush = () => { save(); store.flush(); };
     const onVis = () => { if (doc.visibilityState === 'hidden') flush(); };
@@ -328,6 +339,6 @@
 
   H30.ui = {
     icon, stars, pageHeader, progressBar, ring, xyz, xyzText, termLink, pdfLink, sourceLine, emptyState,
-    toast, announce, modal, confirm: confirmDialog, Timer, Stopwatch, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
+    toast, announce, modal, confirm: confirmDialog, Timer, Stopwatch, cappedSeconds, bindKeys, clearKeys, segmented, setHTML, $, $$, draftBinder,
   };
 })(typeof self !== 'undefined' ? self : this);

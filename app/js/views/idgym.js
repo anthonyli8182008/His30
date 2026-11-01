@@ -139,7 +139,7 @@
         const text = `${parts.id} By looking at ${sig ? U.plain(sig.x) : ''}, we can see that ${parts.y}, which is significant because ${parts.z}.`;
         draft2.clear();
         H30.busy = false;
-        feedback(main, t, text, 2, Math.round(watch.elapsed), sigIndex, false, parts);
+        feedback(main, t, text, 2, ui.cappedSeconds(watch), sigIndex, false, parts);
       });
       setTimeout(() => main.querySelector('#f-id').focus(), 50);
       H30.busy = true;
@@ -177,7 +177,7 @@
       timer.stop();
       draft3.clear();
       H30.busy = false;
-      feedback(main, t, ta.value, 3, Math.round(timer.elapsed), sigIndex, overtime || timer.overtime);
+      feedback(main, t, ta.value, 3, ui.cappedSeconds(timer), sigIndex, overtime || timer.overtime);
     });
     H30.busy = true;
     return () => { draft3.stop(); if (timer) timer.stop(); };
