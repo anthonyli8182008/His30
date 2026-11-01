@@ -498,3 +498,8 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
 /* Long unbroken strings (URLs, pasted text) must never push layouts off-screen. */
 .answer-text, .prose, .xyz, .fc-front, .t-id, .chip, .table td, .callout { overflow-wrap: anywhere; }
 .split > *, .grid > *, .grid-2 > *, .grid-3 > * { min-width: 0; }
+/* Phones: anything scrolled into view or focused stays clear of the fixed bottom navigation (WCAG 2.4.11). */
+@media (max-width: 899px) { html { scroll-padding-bottom: calc(var(--bottombar) + env(safe-area-inset-bottom) + 12px); } }
+/* Any other text (e.g. a long search query echoed back) wraps rather than widening the page. */
+main { overflow-wrap: break-word; }
+.break-any { overflow-wrap: anywhere; } /* inside grids, where break-word alone can't shrink the column */

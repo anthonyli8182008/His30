@@ -50,7 +50,7 @@
       return { title: `Week ${query.week}`, cards: due.concat(fresh) };
     }
     if (query.mode === 'new') return { title: `New cards · ${exam.name}`, cards: S.newCards(exam).slice(0, limitNew) };
-    if (query.mode === 'boost') return { title: `Exam boost · ${exam.name}`, cards: S.boostCards(exam, BATCH) };
+    if (query.mode === 'boost') return { title: `Exam boost · ${exam.name}`, cards: S.boostCards(exam, S.BOOST_BATCH) };
     if (query.mode === 'all-due') {
       const end = U.studyDayEnd(S.now());
       const ids = Object.keys(store.state.cards).filter((id) => { const s = store.state.cards[id]; return s.state !== 'new' && s.due <= end; });
@@ -73,7 +73,7 @@
       <div class="grid" style="margin-top:1rem">
         <a class="card" href="#/review?mode=due"><h3>${ui.icon('review')} Due today</h3><p class="score-big mb0">${due}</p><p class="small muted mb0">≈ ${Math.max(1, Math.round(due * 0.35))} min</p></a>
         <a class="card" href="#/review?mode=new"><h3>${ui.icon('star')} Learn new</h3><p class="score-big mb0">${Math.min(fresh, store.state.settings.newPerSession)}</p><p class="small muted mb0">${fresh} not started · ★★★ first</p></a>
-        <a class="card" href="#/review?mode=boost"><h3>${ui.icon('bolt')} Exam boost</h3><p class="score-big mb0">${Math.min(boost, BATCH)}</p><p class="small muted mb0">Lowest predicted recall on exam day${days != null && days >= 0 && days <= 2 && !S.examPast(exam) ? ' — use this now' : ''}</p></a>
+        <a class="card" href="#/review?mode=boost"><h3>${ui.icon('bolt')} Exam boost</h3><p class="score-big mb0">${Math.min(boost, S.BOOST_BATCH)}</p><p class="small muted mb0">Lowest predicted recall on exam day${days != null && days >= 0 && days <= 2 && !S.examPast(exam) ? ' — use this now' : ''}</p></a>
       </div>
       ${allDue > due ? html`<p class="small muted mt1">${allDue - due} more cards from other exams are due. <a href="#/review?mode=all-due">Review all due cards</a></p>` : ''}
       <h2 class="section-title">By week</h2>
@@ -114,7 +114,7 @@
         <p class="small"><a href="#/terms/${t.id}" target="_blank">Full term page</a></p>`;
       if (card.kind === 'sig') return html`${covHTML}${(t.significance || []).slice(0, 3).map((s) => ui.xyz(s, { labels: false }))}
         <p class="small mt1"><a href="#/terms/${t.id}" target="_blank">Full term page</a></p>`;
-      if (card.kind === 'rev') return html`<div class="fc-front" style="font-size:1.4rem">${U.md(t.term)}</div><p class="small muted mb0">${C.CATEGORY_LABEL[t.category]} · ${t.when}</p>`;
+      if (card.kind === 'rev') return html`<div class="fc-front" style="font-size:1.4rem">${U.md(t.term)}</div><p class="small muted mb0">${C.CATEGORY_LABEL[t.category]} · ${U.md(t.when)}</p>`;
       const r = C.reading(card.readingId);
       if (card.kind === 'quote') {
         const q = r.guide.keyQuotes[card.index];

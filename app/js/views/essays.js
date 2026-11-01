@@ -43,14 +43,17 @@
 
   V.essay = function (main, { params }) {
     const e = C.essay(params.id);
-    if (!e) { ui.setHTML(main, ui.emptyState({ title: 'Prompt not found', action: html`<a class="btn" href="#/essays">Essay Lab</a>` })); return; }
+    if (!e) { ui.setHTML(main, ui.emptyState({ title: 'Prompt not found', level: 1, action: html`<a class="btn" href="#/essays">Essay Lab</a>` })); return; }
     const a = attempts(e.id);
     const tried = a.length > 0;
+    const unscored = a.slice().reverse().find((x) => x.score == null && (x.text || '').trim());
     const keyTerms = (e.keyTerms || []).map(C.term).filter(Boolean);
     ui.setHTML(main, html`
       ${ui.pageHeader({ kicker: `${C.exam(e.exam).name} · Essay prompt`, title: U.md(e.title),
         actions: html`<a class="btn btn-primary" href="#/essays/${e.id}/write?mode=plan">${ui.icon('timer')} 5-minute plan</a><a class="btn" href="#/essays/${e.id}/write?mode=full">${ui.icon('pen')} Full timed essay</a>` })}
       <section class="card"><p class="prose" style="font-size:1.15rem;max-width:none">${U.md(e.prompt)}</p></section>
+      ${unscored ? html`<div class="callout warn" style="margin-top:1rem">${ui.icon('pen')}<div>Your ${unscored.kind === 'plan' ? 'plan' : 'essay'} from ${U.fmtDate(unscored.t, { weekday: false })}, ${U.fmtTime(unscored.t)} hasn’t been compared with the model yet.
+        <a class="btn btn-sm btn-primary" href="#/essays/${e.id}/attempt/${unscored.t}">Compare and score it</a></div></div>` : ''}
       ${tried ? '' : html`<div class="callout warn" style="margin-top:1rem">${ui.icon('info')}<div>Try a 5-minute plan <em>before</em> opening the model material below — generating your own argument first makes the comparison stick.</div></div>`}
       <div class="stack" style="margin-top:1rem">
         <details class="disclosure" ${tried ? U.raw('open') : ''}><summary>What the prompt is really asking</summary><div class="disclosure-body prose">${U.md(e.decode, { block: true })}</div></details>
@@ -65,14 +68,15 @@
         ${(e.pitfalls || []).length ? html`<details class="disclosure"><summary>Pitfalls that cost points</summary><div class="disclosure-body"><ul>${e.pitfalls.map((c) => html`<li>${U.md(c)}</li>`)}</ul></div></details>` : ''}
         <details class="disclosure"><summary>Terms to deploy (${keyTerms.length})</summary><div class="disclosure-body"><div class="chips">${keyTerms.map((t) => html`<a class="chip" href="#/terms/${t.id}">${V.masteryDot(t.id)} ${U.md(t.term)}</a>`)}</div></div></details>
       </div>
-      ${a.length ? html`<section class="card" style="margin-top:1rem"><h2>Your attempts</h2><table class="table"><thead><tr><th>Date</th><th>Type</th><th>Score</th><th>Time</th></tr></thead><tbody>
-        ${a.slice().reverse().map((x) => html`<tr><td>${U.fmtDate(x.t)}</td><td>${x.kind === 'plan' ? '5-min plan' : 'Full essay'}</td><td>${x.max ? `${x.score}/${x.max}` : '—'}</td><td>${U.fmtDuration(x.sec || 0)}</td></tr>`)}</tbody></table></section>` : ''}
+      ${a.length ? html`<section class="card" style="margin-top:1rem"><h2>Your attempts</h2><table class="table"><thead><tr><th>Date</th><th>Type</th><th>Score</th><th>Time</th><th><span class="sr-only">Open</span></th></tr></thead><tbody>
+        ${a.slice().reverse().map((x) => html`<tr><td>${U.fmtDate(x.t)}</td><td>${x.kind === 'plan' ? '5-min plan' : 'Full essay'}</td><td>${x.max ? `${x.score}/${x.max}` : '—'}</td><td>${U.fmtDuration(x.sec || 0)}</td>
+          <td>${(x.text || '').trim() ? html`<a href="#/essays/${e.id}/attempt/${x.t}">${x.max ? 'Review' : 'Score it'}</a>` : ''}</td></tr>`)}</tbody></table></section>` : ''}
     `);
   };
 
   V.essayWrite = function (main, { params, query }) {
     const e = C.essay(params.id);
-    if (!e) { ui.setHTML(main, ui.emptyState({ title: 'Prompt not found' })); return; }
+    if (!e) { ui.setHTML(main, ui.emptyState({ title: 'Prompt not found', level: 1 })); return; }
     const mode = query.mode === 'full' ? 'full' : 'plan';
     const secs = mode === 'plan' ? 5 * 60 : 40 * 60;
     const started = Date.now();
@@ -116,7 +120,8 @@
       timer.stop();
       // Record the attempt now (unscored) so the text is safe even if the rubric is never filled in.
       const attemptT = S.now();
-      store.update((st) => { (st.essays[e.id] = st.essays[e.id] || []).push({ t: attemptT, kind: mode, score: null, max: null, sec, words: U.words(text), text: text.slice(0, 12000) }); });
+      store.update((st) => { (st.essays[e.id] = st.essays[e.id] || []).push({ t: attemptT, kind: mode, score: null, max: null, sec, words: U.words(text), text: text.slice(0, 12000), overtime: !!(overtime || sec > timer.total) }); });
+      H30.router.setHash(`#/essays/${e.id}/attempt/${attemptT}`); // reload / exam switch come back to it
       draft.clear();
       S.logMinutes(sec / 60);
       H30.busy = false;
@@ -126,6 +131,14 @@
     setTimeout(() => { const f = main.querySelector('textarea'); if (f) f.focus(); }, 50);
     H30.busy = true;
     return () => { draft.stop(); timer.stop(); };
+  };
+
+  // Re-open a stored attempt (e.g. one submitted but never scored before a reload) on the compare screen.
+  V.essayAttempt = function (main, { params }) {
+    const e = C.essay(params.id);
+    const a = e && attempts(e.id).find((x) => String(x.t) === String(params.t));
+    if (!e || !a) { ui.setHTML(main, ui.emptyState({ title: 'Attempt not found', level: 1, action: html`<a class="btn" href="#/essays${e ? '/' + e.id : ''}">Back to the prompt</a>` })); return; }
+    result(main, e, a.kind === 'plan' ? 'plan' : 'full', a.text || '', a.sec || 0, !!a.overtime, a.t);
   };
 
   function result(main, e, mode, text, sec, overtime, attemptT) {
@@ -170,6 +183,7 @@
       });
       ui.setHTML(main.querySelector('#after'), html`<div class="btn-row" style="margin-top:1rem"><a class="btn btn-primary" href="#/essays/${e.id}/write?mode=${mode === 'plan' ? 'full' : 'plan'}">${mode === 'plan' ? 'Write the full essay' : 'Plan another prompt'}</a><a class="btn" href="#/essays">Essay Lab</a></div>`);
       ui.toast('Saved.', 'good', 1500);
+      const next = main.querySelector('#after a'); if (next) next.focus(); // the pressed control is now disabled
     };
     if (mode === 'full') {
       main.querySelector('.rubric').addEventListener('change', (ev) => {

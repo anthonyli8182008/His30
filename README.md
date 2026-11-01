@@ -94,9 +94,10 @@ npm run test:e2e   # end-to-end smoke test in Chromium (needs Playwright; skippe
 npm run test:a11y  # WCAG 2.2 A/AA audit of every view with axe-core (needs Playwright + axe-core; skipped if absent)
 ```
 
-Current status: 34 unit/content tests pass; the end-to-end test drives 24 views on desktop and mobile plus
-the flashcard, quiz, ID Gym, mock-exam and dark-mode flows with zero console errors; axe-core reports **no
-WCAG 2.2 A/AA violations** across 30 views × light/dark × desktop/mobile.
+Current status: 45 unit/content tests pass (including multi-tab storage tests: two open tabs never erase each
+other's work); the end-to-end test drives 24 views on desktop and mobile plus the flashcard, quiz, ID Gym,
+mock-exam and dark-mode flows with zero console errors; axe-core reports **no WCAG 2.2 A/AA violations** across
+36 views (including marking and feedback screens) × light/dark × desktop/mobile.
 
 ## The research
 

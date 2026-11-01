@@ -90,6 +90,13 @@
     });
   }
 
+  // Arrowing through the menu changes the value on every key press: save each change at once, but
+  // re-render the page and announce it only once the student pauses.
+  const applyExamChange = U.debounce(() => {
+    if (H30.busy) ui.toast(`Now studying for ${S.activeExam().name} — your current session continues.`, 'info', 2500);
+    else { R.refresh({ keepFocus: true }); ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000); }
+  }, 400);
+
   function renderExamSelect() {
     const sel = store.state.settings.examId;
     const auto = S.autoExam();
@@ -117,8 +124,7 @@
         store.updateSettings((st) => { st.examId = el.value; });
         renderExamSelect();
         renderNav();
-        if (H30.busy) ui.toast(`Now studying for ${S.activeExam().name} — your current session continues.`, 'info', 2500);
-        else { R.refresh({ keepFocus: true }); ui.toast(`Now studying for ${S.activeExam().name}`, 'info', 2000); }
+        applyExamChange();
       };
     }
   }
@@ -138,9 +144,11 @@
     ['/quiz', V.quiz, 'quiz'],
     ['/idgym', V.idgymIndex, 'idgym'],
     ['/idgym/:id', V.idgym, 'idgym'],
+    ['/idgym/:id/attempt/:t', V.idgymAttempt, 'idgym'],
     ['/essays', V.essays, 'essays'],
     ['/essays/:id', V.essay, 'essays'],
     ['/essays/:id/write', V.essayWrite, 'essays'],
+    ['/essays/:id/attempt/:t', V.essayAttempt, 'essays'],
     ['/mock', V.mockIndex, 'mock'],
     ['/mock/run', V.mockRun, 'mock'],
     ['/mock/:id', V.mockReview, 'mock'],

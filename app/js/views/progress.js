@@ -37,6 +37,8 @@
     const calLabel = { 1: 'Guessing', 2: 'Fairly sure', 3: 'Certain' };
     const ids = Object.entries(st.idgym).flatMap(([id, a]) => a.filter((x) => x.max).map((x) => Object.assign({ id }, x))).sort((a, b) => a.t - b.t);
     const mocks = st.mocks.filter((m) => m.finished && !m.discarded);
+    const unmarked = st.mocks.filter((m) => m.submittedAt && !m.finished && !m.discarded);
+    const examShort = (m) => (C.exam(m.examId) ? C.exam(m.examId).short || C.exam(m.examId).name : 'Mock');
 
     ui.setHTML(main, html`
       ${ui.pageHeader({ title: 'Progress', sub: 'Measured by what you can recall and write — not by time spent or pages viewed.' })}
@@ -75,7 +77,9 @@
             : html`<p class="muted mb0">No scored IDs yet. <a href="#/idgym">Write one</a> — 8 minutes.</p>`}
         </section>
         <section class="card"><h2>Mock exams</h2>
-          ${mocks.length ? html`<table class="table"><tbody>${mocks.slice(-6).reverse().map((m) => html`<tr><td>${U.fmtDate(m.startedAt)}</td><td>${C.exam(m.examId) ? C.exam(m.examId).short || C.exam(m.examId).name : 'Mock'}</td><td><strong>${m.total}/${m.format === 'ids' ? 50 : 100}</strong></td><td><a href="#/mock/${m.id}">Review</a></td></tr>`)}</tbody></table>`
+          ${mocks.length || unmarked.length ? html`<table class="table"><tbody>
+            ${unmarked.slice().reverse().map((m) => html`<tr><td>${U.fmtDate(m.startedAt)}</td><td>${examShort(m)}</td><td><span class="badge warn">Not marked yet</span></td><td><a href="#/mock/${m.id}">Mark it</a></td></tr>`)}
+            ${mocks.slice(-6).reverse().map((m) => html`<tr><td>${U.fmtDate(m.startedAt)}</td><td>${examShort(m)}</td><td><strong>${m.total}/${m.format === 'ids' ? 50 : 100}</strong></td><td><a href="#/mock/${m.id}">Review</a></td></tr>`)}</tbody></table>`
             : html`<p class="muted mb0">No mock exams yet. <a href="#/mock">Take one</a> two days before the exam.</p>`}
         </section>
       </div>

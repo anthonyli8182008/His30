@@ -8,6 +8,7 @@
  */
 (function (root) {
   'use strict';
+  const BOOST_BATCH = 40; // cards per exam-boost session (review.js uses the same number)
   const H30 = (root.H30 = root.H30 || {});
   const U = H30.util;
   const C = H30.catalog;
@@ -165,9 +166,13 @@
     const a = idAttempts(termId);
     if (!a.length) return isNew(`id:${termId}`) ? 1 : 2;
     const last = a[a.length - 1];
-    const ratio = last.max ? last.score / last.max : 0;
     if (last.level === 1) return 2;
-    if (last.level === 2) return ratio >= 0.7 ? 3 : 2;
+    // An answer that was never scored says nothing about how it went: judge by the last scored one.
+    const scored = a.filter((x) => x.max && x.level >= 2);
+    const ref = scored[scored.length - 1];
+    if (!ref) return last.level;
+    const ratio = ref.score / ref.max;
+    if (ref.level === 2) return ratio >= 0.7 ? 3 : 2;
     return ratio >= 0.6 ? 3 : 2;
   }
   function recordId(termId, attempt) {
@@ -223,9 +228,11 @@
       return { title: `${exam.name} is over`, detail: where, route: '#/terms', minutes: 0 };
     }
     if (days != null && days >= 0 && days <= 1 && boostCards(exam).length > 0) {
-      const n = Math.min(30, boostCards(exam).length);
+      const n = Math.min(BOOST_BATCH, boostCards(exam).length); // the boost session's own size
       return { title: `Exam boost: ${n} cards most at risk`, detail: 'Lowest predicted recall on exam day first.', route: '#/review?mode=boost', minutes: Math.round(n * 0.4) };
     }
+    const unmarked = store.state.mocks.filter((m) => !m.discarded && m.submittedAt && !m.finished).pop();
+    if (unmarked) return { title: 'Mark your mock exam', detail: 'Score each answer against the model — the comparison is where most of the learning happens.', route: `#/mock/${unmarked.id}`, minutes: 20 };
     if (due > 0) return { title: `Review ${due} due card${due === 1 ? '' : 's'}`, detail: 'Spaced retrieval keeps what you learned.', route: '#/review', minutes: Math.max(2, Math.round(due * 0.35)) };
     if (days != null && days <= 2 && days >= 1 && !mocks.length) return { title: 'Take a timed mock exam', detail: '10 terms → write 5 IDs, plus 1 essay, in 90 minutes.', route: '#/mock', minutes: 105 };
     if (fresh.length > 0) {
@@ -241,7 +248,7 @@
   H30.study = {
     READY, now, examTime, examDateIsEstimate, examPast, autoExam, allExamsOver, activeExam, scopeWeeks, daysUntil,
     cardState, isNew, scopeCards, dueCards, dueAllCount, newCards, boostCards, grade, logMinutes, flagForReview,
-    termReadiness, readinessFor, scopeTerms, examReadiness, weekReadiness,
+    BOOST_BATCH, termReadiness, readinessFor, scopeTerms, examReadiness, weekReadiness,
     idAttempts, idBest, recommendLevel, recordId, weakTerms,
     recordQuiz, daysStudiedThisWeek, nextAction,
   };

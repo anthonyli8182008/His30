@@ -131,7 +131,7 @@
 
   V.theme = function (main, { params }) {
     const th = C.theme(params.id);
-    if (!th) { ui.setHTML(main, ui.emptyState({ title: 'Theme not found', action: html`<a class="btn" href="#/themes">All themes</a>` })); return; }
+    if (!th) { ui.setHTML(main, ui.emptyState({ title: 'Theme not found', level: 1, action: html`<a class="btn" href="#/themes">All themes</a>` })); return; }
     const terms = C.terms.filter((t) => (t.themes || []).includes(th.id));
     const weeks = U.uniq(terms.flatMap((t) => t.weeks)).sort((a, b) => a - b);
     const essays = C.essays.filter((e) => (e.themes || []).includes(th.id));
@@ -193,7 +193,7 @@
         return U.raw(out2 + U.esc(s.slice(last)));
       };
       ui.setHTML(out, hits.length ? hits.map(({ it }) => html`<a href="${it.href}"><div class="kind">${it.kind}</div><strong>${mark(it.title)}</strong><div class="small muted">${mark(it.sub.slice(0, 180))}${it.sub.length > 180 ? '…' : ''}</div></a>`)
-        : html`<p class="muted">No results for “${input.value}”.</p>`);
+        : html`<p class="muted break-any">No results for “${input.value}”.</p>`);
     }
     input.addEventListener('input', U.debounce(run, 120));
     run();

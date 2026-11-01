@@ -18,6 +18,9 @@
   const byId = (id) => live().find((m) => m.id === id);
   const examOf = (m) => C.exam(m.examId) || { id: m.examId, name: 'Mock exam', short: 'Mock' };
   const termsOf = (ids) => (ids || []).filter((id) => C.term(id));
+  // Unsaved rubric choices carried across a re-render of the marking page (e.g. after picking the essay
+  // prompt), so the scores already chosen for the IDs aren't wiped. Used once, then dropped.
+  const carry = new Map();
   /** Apply a change to the stored mock (looked up fresh) and mark the store dirty immediately. */
   function edit(id, fn) {
     let found = false;
@@ -161,7 +164,9 @@
           if (!c.checked) mm.chosen = mm.chosen.filter((x) => x !== id);
         });
         render();
-        const ta = main.querySelector(`[data-answer="${id}"]`); if (ta) ta.focus();
+        // Chosen: start writing. Unchosen: stay on the checkbox (focus must not drop to the page).
+        const target = main.querySelector(`[data-answer="${id}"]`) || main.querySelector(`[data-choose="${id}"]`);
+        if (target) target.focus();
       }
       if (e.target.name === 'essay') edit(mid, (mm) => { mm.essayId = e.target.value; });
     });
@@ -219,7 +224,8 @@
     const RUB = V.ID_RUBRIC;
     const ERUB = V.ESSAY_RUBRIC;
     // Rubric choices are a working copy until "Save results" — unsaved edits never leak into storage.
-    const scores = JSON.parse(JSON.stringify(m0.scores || {}));
+    const scores = carry.get(mid) || JSON.parse(JSON.stringify(m0.scores || {}));
+    carry.delete(mid);
     const m = m0;
     const ex = examOf(m);
     const chosen = termsOf(m.chosen);
@@ -266,6 +272,12 @@
         <div class="btn-row" style="margin-top:.8rem"><a class="btn" href="#/review?terms=${skipped.join(',')}">Drill the skipped terms</a></div></section>` : ''}
       <section class="card" style="margin-top:1rem"><div class="row between"><span class="score-big" id="tot"></span><button class="btn btn-primary" id="finish">Save results</button></div></section>
     `);
+    // While a mock is still unmarked, marks are saved as they are given, so leaving the page halfway
+    // through marking loses nothing. A finished mock keeps its saved result until "Update results".
+    function keepPartial() {
+      const stored = byId(mid);
+      if (stored && !stored.finished) edit(mid, (mm) => { mm.scores = JSON.parse(JSON.stringify(scores)); });
+    }
     function updateTotal() {
       const t = totals();
       const stored = byId(mid) || m;
@@ -279,10 +291,11 @@
         const s = (scores[b.dataset.t] = scores[b.dataset.t] || {});
         s[b.dataset.r] = +b.dataset.v;
         b.parentElement.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+        keepPartial();
         updateTotal();
       }
       const pick = e.target.closest('[data-pick-essay]');
-      if (pick) { edit(mid, (mm) => { mm.essayId = pick.dataset.pickEssay; }); H30.router.refresh(); return; }
+      if (pick) { edit(mid, (mm) => { mm.essayId = pick.dataset.pickEssay; }); carry.set(mid, scores); H30.router.refresh(); return; }
       if (e.target.closest('#finish')) {
         const t = totals();
         let minutes = 0;
@@ -310,7 +323,7 @@
     });
     main.addEventListener('change', (e) => {
       const s = e.target.closest('[data-er]');
-      if (s) { (scores.__essay = scores.__essay || {})[s.dataset.er] = s.value === '' ? null : +s.value; updateTotal(); }
+      if (s) { (scores.__essay = scores.__essay || {})[s.dataset.er] = s.value === '' ? null : +s.value; keepPartial(); updateTotal(); }
     });
     updateTotal();
   };

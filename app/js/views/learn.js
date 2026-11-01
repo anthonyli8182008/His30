@@ -11,7 +11,8 @@
   const { html } = U;
 
   const readingState = (id) => store.state.readings[id] || {};
-  const saveReading = (id, fn) => store.update((st) => { st.readings[id] = st.readings[id] || {}; fn(st.readings[id]); });
+  // Stamped per field, so two tabs on the same reading combine their answers instead of overwriting.
+  const saveReading = (id, fn) => store.updateAt(['readings', id], fn);
 
   function masteryDot(termId) {
     const r = S.termReadiness(termId);
@@ -62,7 +63,7 @@
 
   V.learnWeek = function (main, { params }) {
     const w = C.week(params.week);
-    if (!w) { ui.setHTML(main, ui.emptyState({ title: 'Week not found' })); return; }
+    if (!w) { ui.setHTML(main, ui.emptyState({ title: 'Week not found', level: 1 })); return; }
     const terms = C.sortTerms(C.termsForWeeks([w.week]).filter((t) => t.weeks.includes(w.week)));
     const rd = S.weekReadiness(w.week);
     ui.setHTML(main, html`
@@ -84,7 +85,7 @@
 
   V.reading = function (main, { params }) {
     const r = C.reading(params.id);
-    if (!r) { ui.setHTML(main, ui.emptyState({ title: 'Reading not found', action: html`<a class="btn" href="#/learn">All readings</a>` })); return; }
+    if (!r) { ui.setHTML(main, ui.emptyState({ title: 'Reading not found', level: 1, action: html`<a class="btn" href="#/learn">All readings</a>` })); return; }
     const g = r.guide || {};
     const st = readingState(r.id);
     const terms = C.sortTerms(r.termIds.map(C.term).filter(Boolean));
@@ -198,7 +199,7 @@
 
   V.brainDump = function (main, { params }) {
     const r = C.reading(params.id);
-    if (!r) { ui.setHTML(main, ui.emptyState({ title: 'Reading not found' })); return; }
+    if (!r) { ui.setHTML(main, ui.emptyState({ title: 'Reading not found', level: 1 })); return; }
     const terms = r.termIds.map(C.term).filter(Boolean);
     let timer = null;
     ui.setHTML(main, html`

@@ -244,10 +244,13 @@
     const fields = () => { const o = {}; ids.forEach((id) => { o[id] = (el(id) || {}).value || ''; }); return o; };
     const hasText = () => ids.some((id) => ((el(id) || {}).value || '').trim());
     let cleared = false;
+    let edited = false; // typed or erased in this page — an untouched page never writes or deletes a draft
     // Deleting is recorded as a timestamped marker (not removal) so other open tabs can't bring it back.
     const tombstone = (s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), deleted: true }; };
     function save() {
-      if (cleared) return;
+      // Untouched: leave storage alone, so an empty page left open (or hidden) can't delete or overwrite a
+      // draft written meanwhile in another tab.
+      if (cleared || !edited) return;
       const existing = (store.state.drafts || {})[key];
       if (!hasText()) { if (existing && !existing.deleted) store.update(tombstone); return; } // erased → gone
       store.update((s) => { s.drafts = s.drafts || {}; s.drafts[key] = { t: Date.now(), elapsed: timer ? Math.round(timer.elapsed) : 0, fields: fields(), meta: meta || null }; });
@@ -264,7 +267,7 @@
       restored = d;
     }
     const deb = U.debounce(save, 500);
-    main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) deb(); });
+    main.addEventListener('input', (e) => { if (ids.includes(e.target.id)) { edited = true; deb(); } });
     // Closing or hiding the tab must not lose the last burst of typing (or the time used).
     const flush = () => { save(); store.flush(); };
     const onVis = () => { if (doc.visibilityState === 'hidden') flush(); };

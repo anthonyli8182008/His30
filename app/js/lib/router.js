@@ -87,6 +87,13 @@
   function go(hash) {
     if (root.location.hash === hash) render(); else root.location.hash = hash;
   }
+  /**
+   * Give the page now on screen a new address without re-rendering or adding a history entry — e.g. a
+   * submitted answer's own URL, so a reload, Back/Forward or an exam switch comes back to that answer.
+   */
+  function setHash(hash) {
+    if (root.location.hash !== hash) root.history.replaceState(null, '', hash);
+  }
   /** Navigate without adding a history entry (for redirects, so Back never loops into them). */
   function replace(hash) {
     if (root.location.hash !== hash) root.history.replaceState(null, '', hash);
@@ -106,6 +113,7 @@
     add,
     go,
     replace,
+    setHash,
     refresh: render,
     start() {
       root.addEventListener('hashchange', onHashChange);

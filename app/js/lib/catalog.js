@@ -181,9 +181,11 @@
     readingLabel: (r) => (r ? `${r.authorShort || r.author} ${r.pages}` : ''),
     sortTerms: (arr, mode) => {
       const a = arr.slice();
-      if (mode === 'alpha') a.sort(U.by((t) => t.term.toLowerCase()));
+      // Alphabetise by the words themselves: "*Opticks*" files under O and "“Revolution”" under R.
+      const key = (t) => U.plain(t.term).replace(/^[\s“”"‘’'(\[]+/, '').toLowerCase();
+      if (mode === 'alpha') a.sort((x, y) => key(x).localeCompare(key(y)));
       else if (mode === 'chrono') a.sort(U.by((t) => t.year));
-      else a.sort((x, y) => (y.importance - x.importance) || (Math.min(...x.weeks) - Math.min(...y.weeks)) || x.term.localeCompare(y.term));
+      else a.sort((x, y) => (y.importance - x.importance) || (Math.min(...x.weeks) - Math.min(...y.weeks)) || key(x).localeCompare(key(y)));
       return a;
     },
   };

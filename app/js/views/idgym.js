@@ -70,10 +70,12 @@
 
   V.idgym = function (main, { params, query }) {
     const t = C.term(params.id);
-    if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', action: html`<a class="btn" href="#/idgym">ID Gym</a>` })); return; }
+    if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', level: 1, action: html`<a class="btn" href="#/idgym">ID Gym</a>` })); return; }
     const drafts = store.state.drafts || {};
     const hasDraft = (lv) => drafts[`id:${t.id}:${lv}`] && !drafts[`id:${t.id}:${lv}`].deleted;
     const level = U.clamp(+(query.level || (hasDraft(3) ? 3 : hasDraft(2) ? 2 : S.recommendLevel(t.id))), 1, 3);
+    // Record the level shown in the address, so Back later returns to this level (not today's recommendation).
+    if (!query.level) H30.router.setHash(`#/idgym/${t.id}?level=${level}`);
     // A restored draft keeps the significance statement (X) it was written against.
     const draftKey = `id:${t.id}:${level}`;
     const prior = (store.state.drafts || {})[draftKey];
@@ -84,7 +86,10 @@
     const started = Date.now();
     const steps = html`<nav class="level-steps" aria-label="Practice level">${[[1, 'Study the model'], [2, 'Complete the frame'], [3, 'Write it cold (8 min)']].map(([n, l]) =>
       n === level ? html`<span class="cur" aria-current="step">${n} · ${l}</span>` : html`<a href="#/idgym/${t.id}?level=${n}">${n} · ${l}</a>`)}</nav>`;
-    const header = ui.pageHeader({ kicker: html`ID Gym · ${C.CATEGORY_LABEL[t.category]} · Week ${t.weeks.join(', ')}`, title: U.md(t.term), sub: steps });
+    const pending = unscoredAttempt(t.id);
+    const header = html`${ui.pageHeader({ kicker: html`ID Gym · ${C.CATEGORY_LABEL[t.category]} · Week ${t.weeks.join(', ')}`, title: U.md(t.term), sub: steps })}
+      ${pending ? html`<div class="callout warn" style="margin-bottom:1rem">${ui.icon('pen')}<div>Your answer from ${U.fmtDate(pending.t, { weekday: false })}, ${U.fmtTime(pending.t)} hasn’t been scored yet.
+        <a class="btn btn-sm btn-primary" href="#/idgym/${t.id}/attempt/${pending.t}">Score it</a></div></div>` : ''}`;
 
     if (level === 1) {
       ui.setHTML(main, html`${header}
@@ -178,13 +183,18 @@
     return () => { draft3.stop(); if (timer) timer.stop(); };
   };
 
-  function feedback(main, t, text, level, sec, sigIndex, overtime, parts) {
+  function feedback(main, t, text, level, sec, sigIndex, overtime, parts, existingT) {
     // Level 2 is checked on what the student wrote, never on the app's own sentence frame.
     const chk = parts ? G.checkFrame(parts, t) : G.checkId(text, t);
     // Record the attempt now (unscored) so the answer is kept even if the rubric is never filled in.
-    const attemptT = S.now();
-    S.recordId(t.id, { t: attemptT, level, score: null, max: 0, sec, words: chk.words, cov: Math.round(chk.coverage.ratio * 100) / 100, text: text.slice(0, 2000), overtime: !!overtime });
-    S.logMinutes(sec / 60);
+    // Re-opening a stored attempt (existingT) records nothing new.
+    const attemptT = existingT || S.now();
+    if (!existingT) {
+      S.recordId(t.id, { t: attemptT, level, score: null, max: 0, sec, words: chk.words, cov: Math.round(chk.coverage.ratio * 100) / 100,
+        text: text.slice(0, 2000), parts: parts || undefined, sig: sigIndex, overtime: !!overtime });
+      S.logMinutes(sec / 60);
+      H30.router.setHash(`#/idgym/${t.id}/attempt/${attemptT}`); // reload / exam switch come back here
+    }
     const scores = {};
     let saved = false; // one attempt is recorded once, even if rubric buttons are clicked again
     ui.setHTML(main, html`
@@ -199,7 +209,7 @@
         </section>
         <section class="card"><h2>Model answer</h2>
           <p class="prose" style="max-width:none">${U.md(t.identification)}</p>
-          ${(t.significance || []).map((s, k) => html`<div style="${k === sigIndex ? '' : 'opacity:.92'}">${ui.xyz(s)}</div>`)}
+          ${(t.significance || []).map((s, k) => html`<div>${k === sigIndex && (t.significance || []).length > 1 ? html`<span class="badge info">The lens you practised</span>` : ''}${ui.xyz(s)}</div>`)}
           <details class="disclosure mt1"><summary>Key facts</summary><div class="disclosure-body"><ul>${(t.keyFacts || []).map((k) => html`<li>${U.md(k)}</li>`)}</ul></div></details>
         </section>
       </div>
@@ -242,8 +252,19 @@
         <div class="btn-row">${next ? html`<a class="btn btn-primary" href="#/idgym/${next.t.id}">Next: ${U.md(next.t.term)}</a>` : ''}
           <a class="btn" href="#/idgym/${t.id}?level=${score >= 7 ? 3 : 1}">${score >= 7 ? 'Write it cold again' : 'Study the model'}</a><a class="btn" href="#/idgym">ID Gym</a></div>
       </section>`);
+      // The Save button is now disabled: move focus to the result instead of letting it drop to the page.
+      const h = main.querySelector('#after h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
     });
     const h1 = main.querySelector('h1'); if (h1) h1.focus();
   }
   V.idFeedback = feedback;
+
+  V.idgymAttempt = function (main, { params }) {
+    const t = C.term(params.id);
+    const a = t && S.idAttempts(t.id).find((x) => String(x.t) === String(params.t));
+    if (!t || !a || !(a.text || '').trim()) { ui.setHTML(main, ui.emptyState({ title: 'Answer not found', level: 1, action: html`<a class="btn" href="#/idgym${t ? '/' + t.id : ''}">ID Gym</a>` })); return; }
+    feedback(main, t, a.text, a.level || 3, a.sec || 0, a.sig || 0, !!a.overtime, a.parts || null, a.t);
+  };
+  /** A written answer that was never scored (e.g. the page was reloaded on the feedback screen). */
+  const unscoredAttempt = (termId) => S.idAttempts(termId).slice().reverse().find((x) => x.level >= 2 && x.score == null && (x.text || '').trim());
 })(typeof self !== 'undefined' ? self : this);

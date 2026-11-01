@@ -146,17 +146,13 @@
     main.addEventListener('change', (e) => {
       const cb = e.target.closest('[data-task]');
       if (cb) {
-        store.update((st) => {
-          const d = (st.plan[dayKey] = st.plan[dayKey] || {});
-          d.done = d.done || {};
-          d.done[cb.dataset.task] = cb.checked;
-        });
+        store.updateAt(['plan', dayKey], (d) => { d.done = d.done || {}; d.done[cb.dataset.task] = cb.checked; });
         cb.closest('.task').classList.toggle('done', cb.checked);
       }
     });
     const intention = main.querySelector('#intention');
     if (intention) intention.addEventListener('input', U.debounce(() => {
-      store.update((st) => { (st.plan[dayKey] = st.plan[dayKey] || {}).intention = intention.value; });
+      store.updateAt(['plan', dayKey], (d) => { d.intention = intention.value; });
     }, 400));
   };
 })(typeof self !== 'undefined' ? self : this);

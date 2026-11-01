@@ -58,7 +58,7 @@
       main.querySelector('#tcount').textContent = `${terms.length} term${terms.length === 1 ? '' : 's'}`;
       ui.setHTML(list, terms.length ? terms.map((t) => html`<a class="term-row" href="#/terms/${t.id}">
         <span class="t-name">${U.md(t.term)}</span>${ui.stars(t.importance)}
-        <span class="t-meta">${V.masteryDot(t.id)} ${C.CATEGORY_LABEL[t.category]} · ${t.when} · Week ${t.weeks.join(', ')}</span>
+        <span class="t-meta">${V.masteryDot(t.id)} ${C.CATEGORY_LABEL[t.category]} · ${U.md(t.when)} · Week ${t.weeks.join(', ')}</span>
         ${f.show ? html`<span class="t-id">${U.md(t.identification)}</span>` : ''}
       </a>`) : ui.emptyState({ iconName: 'search', title: 'No matching terms', text: 'Try a different search or widen the scope.' }));
     }
@@ -110,7 +110,7 @@
 
   V.term = function (main, { params }) {
     const t = C.term(params.id);
-    if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', action: html`<a class="btn" href="#/terms">All terms</a>` })); return; }
+    if (!t) { ui.setHTML(main, ui.emptyState({ title: 'Term not found', level: 1, action: html`<a class="btn" href="#/terms">All terms</a>` })); return; }
     const hide = store.state.settings.hideTermAnswers;
     const related = (t.related || []).map(C.term).filter(Boolean);
     const relatedBy = (t.relatedBy || []).filter((id) => !(t.related || []).includes(id)).map(C.term).filter(Boolean);
@@ -119,7 +119,7 @@
     const themes = (t.themes || []).map(C.theme).filter(Boolean);
 
     ui.setHTML(main, html`
-      ${ui.pageHeader({ kicker: html`${C.CATEGORY_LABEL[t.category]} · ${t.when} · Week ${t.weeks.join(', ')}`, title: U.md(t.term),
+      ${ui.pageHeader({ kicker: html`${C.CATEGORY_LABEL[t.category]} · ${U.md(t.when)} · Week ${t.weeks.join(', ')}`, title: U.md(t.term),
         sub: t.aka && t.aka.length ? html`Also: ${U.md(t.aka.join(' · '))}` : '',
         actions: html`<a class="btn btn-primary" href="#/idgym/${t.id}">${ui.icon('pen')} Write this ID</a><a class="btn" href="#/review?terms=${t.id}">${ui.icon('review')} Drill</a>` })}
       <div class="row" style="margin-bottom:1rem">${ui.stars(t.importance)} ${cardStatus(t)}</div>

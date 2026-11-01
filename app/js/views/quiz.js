@@ -31,7 +31,7 @@
       out.push({
         id: `auto:which:${t.id}`, kind: 'Which term?', prompt: `Which term fits this identification?\n\n“${mask(t.identification, t)}”`,
         choices: opts.map((o) => U.plain(o.term)), answer: opts.indexOf(t),
-        explanation: `It's ${U.plain(t.term)} (${t.when}). ${ds[0] ? `Don't confuse it with ${U.plain(ds[0].term)}: ${U.plain(ds[0].identification).split('. ')[0].replace(/\.?$/, '.')}` : ''}`,
+        explanation: `It's ${U.plain(t.term)} (${U.plain(t.when)}). ${ds[0] ? `Don't confuse it with ${U.plain(ds[0].term)}: ${U.plain(ds[0].identification).split('. ')[0].replace(/\.?$/, '.')}` : ''}`,
         terms: [t.id], source: t.sources && t.sources[0],
       });
     }
@@ -219,7 +219,7 @@
       </div>`);
       main.querySelector('#next').addEventListener('click', () => { i++; render(); });
       main.querySelector('#next').focus({ preventScroll: true });
-      main.querySelector('#fb').scrollIntoView({ block: 'nearest' });
+      main.querySelector('#next').scrollIntoView({ block: 'nearest' }); // the feedback above it comes into view too
       ui.announce(ok ? 'Correct.' : `Incorrect. The answer is ${q.choices[q.answer]}.`);
     }
     function summary() {
