@@ -501,7 +501,7 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
    its card instead of widening the page. */
 .table td { overflow-wrap: break-word; }
 /* ui.wrapTables puts each table in this box: it scrolls sideways by itself (keyboard too), never the page. */
-.table-scroll { overflow-x: auto; max-width: 100%; border-radius: 8px; }
+.table-scroll { overflow-x: auto; max-width: 100%; border-radius: 8px; contain: layout; } /* layout containment: mobile browsers must not widen the page for the hidden part */
 .table-scroll:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 /* Narrow screens: the chronology game's arrows and long term names stay on screen. */
 .order-item .oi-text { min-width: 0; overflow-wrap: anywhere; }
@@ -527,3 +527,13 @@ html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-mo
 /* Any other text (e.g. a long search query echoed back) wraps rather than widening the page. */
 main { overflow-wrap: break-word; }
 .break-any { overflow-wrap: anywhere; } /* inside grids, where break-word alone can't shrink the column */
+
+/* 320px phones with large text: the bottom navigation and fieldsets shrink to the screen instead of
+   widening the page (labels scale down slightly, then truncate, rather than overflow). */
+@media (max-width: 899px) {
+  .bottom-nav { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .bottom-nav a { font-size: clamp(.6rem, 3.4vw, .7rem); min-width: 0; }
+  .bottom-nav a > span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+fieldset { min-width: 0; }
+.check { overflow-wrap: anywhere; } /* long option text like "who/what/when/where" wraps on narrow phones */
