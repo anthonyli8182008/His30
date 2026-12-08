@@ -537,3 +537,26 @@ main { overflow-wrap: break-word; }
 }
 fieldset { min-width: 0; }
 .check { overflow-wrap: anywhere; } /* long option text like "who/what/when/where" wraps on narrow phones */
+
+/* Final vocab (#/final): the curated list, one row per pick; "Also covers" on the card back. */
+.fv-list { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; gap: .6rem; }
+.fv-row { padding: .85rem 1rem; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); min-width: 0; }
+.fv-head { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .7rem; }
+.fv-head .t-name { font-weight: 650; font-family: var(--font-read); font-size: 1.08rem; }
+.fv-why { margin: .35rem 0 0; color: var(--text-2); font-size: .95rem; }
+.fv-meta { margin: .3rem 0 0; font-size: .82rem; color: var(--text-3); }
+.fv-also { margin: .55rem 0 0; display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+.fv-also .lbl { font-size: .82rem; color: var(--text-3); font-weight: 600; margin-right: .15rem; }
+.fv-also-box { margin: .9rem 0 .6rem; padding: .8rem 1rem; border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border); }
+.fv-also-box h3 { margin: 0 0 .4rem; font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--text-3); }
+.fv-also-box dl { margin: 0; }
+.fv-also-box dt { font-weight: 650; margin-top: .6rem; }
+.fv-also-box dt:first-child { margin-top: 0; }
+.fv-also-box dd { margin: .1rem 0 0; font-size: .92rem; color: var(--text-2); }
+.fv-head .t-name, .fv-why, .fv-meta, .fv-also-box { overflow-wrap: anywhere; }
+/* On Today it sits under the one primary next step, so it is outlined rather than filled. */
+.next-action.fv-today { background: var(--surface); color: var(--text); border: 1.5px solid var(--primary); box-shadow: none; }
+.next-action.fv-today:hover { background: var(--primary-soft); color: var(--text); }
+.next-action.fv-today .icon { color: var(--primary); }
+.next-action.fv-today span { opacity: 1; color: var(--text-2); }
+.next-action.fv-today strong { color: var(--text); }

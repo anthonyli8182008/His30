@@ -83,7 +83,7 @@
           </div>
         </div>
       </section>
-
+      ${exam.id === 'final' && !S.examPast(exam) && V.finalTodayCard ? V.finalTodayCard() : ''}
 
       <div class="grid-2 mt1" style="margin-top:1rem">
         <section class="card" aria-labelledby="plan-h">

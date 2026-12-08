@@ -142,6 +142,28 @@
   // The term a card is about (for quote/check cards: undefined)
   const cardTerm = (card) => (card.termId ? termsById.get(card.termId) : null);
 
+  // ---------- final exam vocab (curated list in content/final-vocab.json) ----------
+  // Units keep the authored order; each pick may fold in near-duplicate terms ("also covers").
+  const FV = SRC.finalVocab && Array.isArray(SRC.finalVocab.units) ? SRC.finalVocab : null;
+  const finalUnits = FV ? FV.units.map((u) => Object.assign({}, u, {
+    terms: arr(u.terms).filter((e) => termsById.has(e.id)).map((e) => Object.assign({}, e, { also: arr(e.also).filter((id) => termsById.has(id)) })),
+  })).filter((u) => u.terms.length) : [];
+  const finalPick = new Map();   // pick id → { unit, entry, index }
+  const finalParent = new Map(); // folded-in id → the pick that covers it
+  finalUnits.forEach((u) => u.terms.forEach((e) => {
+    finalPick.set(e.id, { unit: u, entry: e, index: finalPick.size });
+    e.also.forEach((id) => finalParent.set(id, e.id));
+  }));
+  const finalVocab = finalUnits.length ? {
+    title: FV.title || 'Final exam vocab',
+    intro: FV.intro || '',
+    units: finalUnits,
+    termIds: () => [...finalPick.keys()],
+    unit: (id) => finalUnits.find((u) => u.id === id) || null,
+    pick: (id) => finalPick.get(id) || null,     // is this term one of the picks?
+    coveredBy: (id) => finalParent.get(id) || null, // which pick folds this term in?
+  } : null;
+
   H30.catalog = {
     raw: RAW,
     generated: RAW.generated,
@@ -156,6 +178,7 @@
     themes: RAW.themes || [],
     essays: RAW.essays || [],
     moves: RAW.moves || [],
+    finalVocab,
     CATEGORY_LABEL,
     term: (id) => termsById.get(id),
     reading: (id) => readingsById.get(id),

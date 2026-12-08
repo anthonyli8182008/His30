@@ -141,7 +141,53 @@ function validateReading(data) {
   return { errors: errors.slice(), warnings: warns.slice() };
 }
 
-module.exports = { validateReading, THEMES, CATEGORIES, ID_RE };
+/*
+ * The curated final-exam vocab list (content/final-vocab.json). `knownIds` is anything with has(id): the
+ * compiled term ids. Every id must be a real term and may appear once in the whole list — either as a pick
+ * or folded in under one pick's "also" — so no term is drilled twice or silently dropped.
+ */
+const FINAL_VOCAB_MAX = 90;
+function validateFinalVocab(fv, knownIds) {
+  const errs = [];
+  if (!fv || typeof fv !== 'object') return ['root must be an object'];
+  if (typeof fv.title !== 'string' || !fv.title.trim()) errs.push('title missing');
+  if (typeof fv.intro !== 'string' || !fv.intro.trim()) errs.push('intro missing');
+  if (!Array.isArray(fv.units) || !fv.units.length) return errs.concat('units must be a non-empty array');
+  const where = new Map();
+  const unitIds = new Set();
+  let picks = 0;
+  fv.units.forEach((u, i) => {
+    const p = `units[${i}]${u && u.id ? `(${u.id})` : ''}`;
+    if (!u || typeof u !== 'object') { errs.push(`${p}: must be an object`); return; }
+    if (!ID_RE.test(u.id || '')) errs.push(`${p}.id must be kebab-case`);
+    else if (unitIds.has(u.id)) errs.push(`${p}.id is used twice`);
+    else unitIds.add(u.id);
+    if (typeof u.title !== 'string' || !u.title.trim()) errs.push(`${p}.title missing`);
+    if (!Array.isArray(u.weeks) || !u.weeks.length || !u.weeks.every(Number.isInteger)) errs.push(`${p}.weeks must be a non-empty array of week numbers`);
+    if (!Array.isArray(u.terms) || !u.terms.length) { errs.push(`${p}.terms must be a non-empty array`); return; }
+    u.terms.forEach((e, j) => {
+      const q = `${p}.terms[${j}]${e && e.id ? `(${e.id})` : ''}`;
+      if (!e || typeof e !== 'object') { errs.push(`${q}: must be an object`); return; }
+      picks += 1;
+      const claim = (id, role) => {
+        if (typeof id !== 'string' || !knownIds.has(id)) { errs.push(`${q}: unknown term id ${JSON.stringify(id)}`); return; }
+        if (where.has(id)) errs.push(`${q}: "${id}" is already listed (${where.get(id)})`);
+        else where.set(id, role);
+      };
+      claim(e.id, `a pick in ${u.id}`);
+      if (typeof e.why !== 'string' || !e.why.trim()) errs.push(`${q}.why missing`);
+      else if (/<[a-z][^>]*>/i.test(e.why)) errs.push(`${q}.why contains HTML`);
+      if (e.also !== undefined) {
+        if (!Array.isArray(e.also)) errs.push(`${q}.also must be an array`);
+        else e.also.forEach((id) => claim(id, `folded in under ${e.id}`));
+      }
+    });
+  });
+  if (picks > FINAL_VOCAB_MAX) errs.push(`${picks} picks — the list is capped at ${FINAL_VOCAB_MAX}`);
+  return errs;
+}
+
+module.exports = { validateReading, validateFinalVocab, FINAL_VOCAB_MAX, THEMES, CATEGORIES, ID_RE };
 
 if (require.main === module) {
   const fs = require('fs');

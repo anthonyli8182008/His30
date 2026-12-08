@@ -27,7 +27,7 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const ROUTES = ['#/today', '#/learn', '#/learn/week/9', '#/learn/w9-kuhn-a', '#/learn/w10-biagioli/dump', '#/terms', '#/terms/galileo', '#/review', '#/review?mode=new',
   '#/practice', '#/quiz', '#/idgym', '#/idgym/copernicus?level=1', '#/idgym/copernicus?level=2', '#/idgym/copernicus?level=3', '#/essays', '#/essays/mt2-galileo-affair',
   '#/essays/mt2-galileo-affair/write?mode=plan', '#/mock', '#/timeline', '#/timeline?game=1', '#/themes', '#/themes/patronage-and-institutions', '#/plan', '#/progress',
-  '#/settings', '#/method', '#/method/exam-day', '#/search?q=kepler', '#/more',
+  '#/settings', '#/method', '#/method/exam-day', '#/search?q=kepler', '#/more', '#/final', '#/final/cards?mode=all',
   // Screens that need saved work: an unscored essay and IDs (re-opened for scoring), an unmarked mock.
   '#/essays/mt2-galileo-affair', '#/essays/mt2-galileo-affair/attempt/1793400000000', '#/idgym/kuhn',
   '#/idgym/kuhn/attempt/1793400000001', '#/idgym/galileo/attempt/1793400000002', '#/mock/a11ymock'];

@@ -36,7 +36,8 @@ function serve() {
 
 const ROUTES = ['#/today', '#/learn', '#/learn/week/9', '#/learn/w9-kuhn-b', '#/learn/w10-shapin/dump', '#/terms', '#/terms?show=1&scope=all',
   '#/review', '#/practice', '#/quiz', '#/idgym', '#/essays', '#/mock', '#/timeline', '#/timeline?game=1', '#/themes',
-  '#/themes/science-and-religion', '#/plan', '#/progress', '#/settings', '#/method', '#/method/exam-day', '#/search?q=medici', '#/more'];
+  '#/themes/science-and-religion', '#/plan', '#/progress', '#/settings', '#/method', '#/method/exam-day', '#/search?q=medici', '#/more',
+  '#/final', '#/final/cards?unit=laura-bassi', '#/terms/tychonic-system'];
 
 async function run() {
   const server = await serve();
@@ -89,6 +90,18 @@ async function run() {
     }
     const reviewed = await page.evaluate(() => Object.keys(window.H30.store.state.cards).length);
     if (reviewed < 4) problems.push(`[${vp.name}] flashcards: only ${reviewed} cards recorded`);
+
+    // Final vocab: a full pass starts with the first pick; its identification card shows what it folds in
+    await page.evaluate(() => { location.hash = '#/final/cards?mode=all'; });
+    await page.waitForSelector('.flashcard');
+    await page.keyboard.press('Space');
+    await page.waitForSelector('.rate');
+    if (!(await page.locator('.fv-also-box dt').count())) problems.push(`[${vp.name}] final vocab: first card has no "Also covers" box`);
+    await shot('final-card-back');
+    const logBefore = await page.evaluate(() => window.H30.store.state.log.length);
+    await page.locator('[data-g="3"]').click();
+    const logged = await page.evaluate((n) => window.H30.store.state.log.length > n && window.H30.store.state.log.slice(-1)[0].c === 'id:whig-history', logBefore);
+    if (!logged) problems.push(`[${vp.name}] final vocab: rating the first card (id:whig-history) was not recorded`);
 
     // Quiz: two questions
     await page.evaluate(() => { location.hash = '#/quiz'; });

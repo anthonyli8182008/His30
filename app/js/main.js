@@ -35,6 +35,7 @@
   const NAV = [
     { group: 'Study' },
     { id: 'today', label: 'Today', icon: 'today', href: '#/today' },
+    { id: 'final', label: 'Final vocab', icon: 'flag', href: '#/final' },
     { id: 'learn', label: 'Readings', icon: 'learn', href: '#/learn' },
     { id: 'terms', label: 'ID terms', icon: 'terms', href: '#/terms' },
     { id: 'review', label: 'Review cards', icon: 'review', href: '#/review', count: true },
@@ -60,7 +61,7 @@
     { id: 'more', label: 'More', icon: 'more', href: '#/more' },
   ];
   const PRACTICE = ['practice', 'quiz', 'idgym', 'essays', 'mock'];
-  const MORE = ['more', 'terms', 'timeline', 'themes', 'plan', 'progress', 'settings', 'method', 'search'];
+  const MORE = ['more', 'final', 'terms','timeline', 'themes', 'plan', 'progress', 'settings', 'method', 'search'];
 
   function renderNav() {
     const due = C.hasContent ? S.dueCards().length : 0;
@@ -142,6 +143,8 @@
   // ---------- routes ----------
   const routes = [
     ['/today', V.today, 'today'],
+    ['/final', V.final, 'final'],
+    ['/final/cards', V.finalCards, 'final'],
     ['/learn', V.learnIndex, 'learn'],
     ['/learn/week/:week', V.learnWeek, 'learn'],
     ['/learn/:id', V.reading, 'learn'],

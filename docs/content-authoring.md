@@ -80,3 +80,24 @@ Rules that matter:
   "counterarguments": ["…"], "pitfalls": ["…"], "keyTerms": ["galileo", "…"]
 }
 ```
+
+## Final vocab schema
+
+```jsonc
+{
+  "title": "Final exam vocab", "intro": "Why these terms (markdown)",
+  "units": [{
+    "id": "copernican-revolution", "title": "Copernicus, Tycho and Kepler", "weeks": [9],
+    "terms": [{ "id": "tycho-brahe", "also": ["tychonic-system", "nova-of-1572"], "why": "One line: why it made the list" }]
+  }]
+}
+```
+
+- Every `id` and `also` entry must be an existing term id, and each term may appear only once in the whole list
+  (as a pick or folded in under one pick). The list is capped at 90 picks; the build refuses anything else.
+- `also` holds near-duplicates the pick's flashcard should carry: they appear in an "Also covers" box on the
+  identification card and as links on the list.
+- Each pick must belong to one of its unit's `weeks` (`npm test` checks this).
+- The same list drives the finals-only app (`finals/`): `npm run build` writes `finals/data.js`, one card per pick
+  in list order, with up to 2 significance statements (from different readings where possible), 4 key facts,
+  2 pitfalls, and the `also` terms. Rebuild after editing the list or any of its terms.

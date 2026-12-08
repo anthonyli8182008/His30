@@ -253,7 +253,8 @@
   // "More" page (mobile navigation hub)
   V.more = function (main) {
     const items = [
-      ['terms', 'ID terms', 'Every term with identification, significance and sources.', '#/terms'],
+      ...(C.finalVocab ? [['flag', 'Final vocab', `The ${C.finalVocab.termIds().length} terms to master for the final, with flashcards.`, '#/final']] : []),
+      ['terms', 'ID terms','Every term with identification, significance and sources.', '#/terms'],
       ['timeline', 'Timeline', 'Chronology from the Greeks to the Enlightenment, plus an ordering game.', '#/timeline'],
       ['themes', 'Themes', 'The course\'s big questions with evidence across weeks — essay fuel.', '#/themes'],
       ['plan', 'Plan & grades', 'Day-by-day plan to the exam and an A+ grade calculator.', '#/plan'],

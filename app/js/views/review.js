@@ -31,6 +31,27 @@
       const fresh = cards.filter((c) => S.isNew(c.id)).sort(C.comparePriority).slice(0, limitNew);
       return { due, fresh };
     };
+    if (query.final && C.finalVocab) {
+      // The curated final-exam list (#/final/cards): the whole list or one unit, in the list's own order.
+      const FV = C.finalVocab;
+      const unit = query.final === 'all' ? null : FV.unit(query.final);
+      const ids = (unit ? unit.terms : FV.units.flatMap((u) => u.terms)).map((e) => e.id);
+      const pos = new Map(ids.map((id, n) => [id, n]));
+      const label = unit ? `Final vocab: ${unit.title}` : 'Final vocab';
+      const cards = C.deck().filter((c) => c.termId && pos.has(c.termId) && types[c.kind] !== false);
+      // A complete ID per term (identification, then significance) in list order; the reverse
+      // "which term?" cards come once those are started, when telling terms apart is the next skill.
+      const KO = { id: 0, sig: 1, rev: 2 };
+      const listOrder = (a, b) => ((a.kind === 'rev') - (b.kind === 'rev')) || (pos.get(a.termId) - pos.get(b.termId)) || (KO[a.kind] - KO[b.kind]);
+      if (query.mode === 'all') return { title: `${label} · every card`, cards: cards.sort(listOrder) };
+      const end = U.studyDayEnd(S.now());
+      const due = cards.filter((c) => !S.isNew(c.id) && S.cardState(c.id).due <= end).sort((a, b) => S.cardState(a.id).due - S.cardState(b.id).due);
+      // One unit (at most 27 cards) can be started in a sitting; the whole list is paced by "new cards per session".
+      const fresh = cards.filter((c) => S.isNew(c.id)).sort(listOrder).slice(0, unit ? undefined : limitNew);
+      if (query.mode === 'due') return { title: `${label} · due`, cards: due };
+      if (query.mode === 'new') return { title: `${label} · new`, cards: fresh };
+      return { title: label, cards: due.concat(fresh) };
+    }
     if (query.terms) {
       const ids = query.terms.split(',');
       const cards = C.deck().filter((c) => c.termId && ids.includes(c.termId) && types[c.kind] !== false);
@@ -85,11 +106,28 @@
   V.review = function (main, { query }) {
     const exam = S.activeExam();
     if (query.menu) { startScreen(main, exam); return; }
-    if (!query.mode && !query.week && !query.reading && !query.terms) query.mode = 'due';
+    const finalMode = !!(query.final && C.finalVocab);
+    // Final-vocab sessions start from and return to the Final vocab page.
+    const finalHref = (mode) => {
+      const qs = new URLSearchParams();
+      if (query.final !== 'all') qs.set('unit', query.final);
+      if (mode) qs.set('mode', mode);
+      return `#/final/cards${qs.toString() ? '?' + qs : ''}`;
+    };
+    const home = finalMode ? '#/final' : '#/review?menu=1';
+    if (!finalMode && !query.mode && !query.week && !query.reading && !query.terms) query.mode = 'due';
     const { title, cards } = buildQueue(query);
-    if (!cards.length) { startScreen(main, exam); return; }
+    if (!cards.length) {
+      if (finalMode) {
+        ui.setHTML(main, html`${ui.pageHeader({ kicker: title, title: 'Nothing due right now',
+          sub: 'Every card here is scheduled for later — coming back then is what makes it stick. To go over everything again anyway, take a full pass.' })}
+          <div class="btn-row"><a class="btn btn-primary" href="${finalHref('all')}">${ui.icon('layers')} Go through every card</a><a class="btn" href="#/final">Back to Final vocab</a></div>`);
+        return;
+      }
+      startScreen(main, exam); return;
+    }
 
-    const queue = cards.slice(0, query.terms ? 200 : BATCH);
+    const queue = cards.slice(0, query.terms || (finalMode && query.mode === 'all') ? 200 : BATCH);
     const total = queue.length;
     const results = new Map(); // cardId -> {first: g, final: g, tries}
     let i = 0;
@@ -105,13 +143,21 @@
       if (card.kind === 'quote') return html`<div class="fc-front small-front">“${U.md(r.guide.keyQuotes[card.index].quote)}”</div>`;
       return html`<div class="fc-front small-front">${U.md(r.guide.checkYourself[card.index].q)}</div>`;
     }
+    // Final vocab: the near-duplicate terms folded into this pick — learning the pick means learning these too.
+    function alsoCovers(t) {
+      const p = finalMode && C.finalVocab.pick(t.id);
+      const also = p ? p.entry.also.map(C.term).filter(Boolean) : [];
+      if (!also.length) return '';
+      return html`<section class="fv-also-box" aria-label="Also covers"><h3>Also covers</h3>
+        <dl>${also.map((a) => html`<dt><a href="#/terms/${a.id}" target="_blank">${U.md(a.term)}</a></dt><dd>${U.md(a.identification)}</dd>`)}</dl></section>`;
+    }
     function backOf(card, typed) {
       const t = C.cardTerm(card);
       const cov = t && typed && typed.trim() ? G.coverage(typed, t.keywords || []) : null;
       const covHTML = cov ? html`<div class="callout ${cov.ratio >= 0.6 ? 'good' : 'warn'}" style="margin-bottom:.8rem">${ui.icon('check')}<div><strong>You mentioned ${cov.found.length} of ${cov.found.length + cov.missing.length} key ideas.</strong>
         <div class="cov">${cov.found.map((g) => html`<span class="hit">✓ ${g[0]}</span>`)}${cov.missing.map((g) => html`<span class="miss">✗ ${g[0]}</span>`)}</div></div></div>` : '';
       if (card.kind === 'id') return html`${covHTML}<div class="prose"><p>${U.md(t.identification)}</p><ul>${(t.keyFacts || []).slice(0, 6).map((k) => html`<li>${U.md(k)}</li>`)}</ul></div>
-        <p class="small"><a href="#/terms/${t.id}" target="_blank">Full term page</a></p>`;
+        ${alsoCovers(t)}<p class="small"><a href="#/terms/${t.id}" target="_blank">Full term page</a></p>`;
       if (card.kind === 'sig') return html`${covHTML}${(t.significance || []).slice(0, 3).map((s) => ui.xyz(s, { labels: false }))}
         <p class="small mt1"><a href="#/terms/${t.id}" target="_blank">Full term page</a></p>`;
       if (card.kind === 'rev') return html`<div class="fc-front" style="font-size:1.4rem">${U.md(t.term)}</div><p class="small muted mb0">${C.CATEGORY_LABEL[t.category]} · ${U.md(t.when)}</p>`;
@@ -140,7 +186,7 @@
         : html`<span class="badge info">${KIND[card.kind].label}</span>${isNewCard ? html`<span class="badge warn">New</span>` : ''}<span>Week ${r.week} · ${r.authorShort}</span>`;
       ui.setHTML(main, html`
         <div class="session-top">
-          <a class="icon-btn" href="#/review?menu=1" aria-label="End session">${ui.icon('x')}</a>
+          <a class="icon-btn" href="${home}" aria-label="End session">${ui.icon('x')}</a>
           ${ui.progressBar(done / total, { label: 'Session progress' })}
           <span class="small muted" aria-live="polite">${queue.length - i} left</span>
         </div>
@@ -206,6 +252,13 @@
       render();
     }
 
+    // The next final-vocab session in the same scope (whole list or one unit): due cards first, then new.
+    function finalNext() {
+      const next = buildQueue({ final: query.final }).cards.length;
+      if (!next) return '';
+      return html`<a class="btn btn-primary" href="${finalHref()}">Next ${Math.min(next, BATCH)} final-vocab cards</a>`;
+    }
+
     function finish() {
       if (unbind) unbind();
       H30.busy = false;
@@ -240,8 +293,8 @@
           <p>You struggled with these. Writing a full ID is the best next step:</p>
           <div class="chips">${missedTerms.slice(0, 8).map((id) => html`<a class="chip" href="#/idgym/${id}">${ui.icon('pen', { size: 14 })} ${U.md(C.term(id).term)}</a>`)}</div></section>` : ''}
         <div class="btn-row" style="margin-top:1rem">
-          ${moreDue ? html`<a class="btn btn-primary" href="#/review?mode=due">Review ${Math.min(moreDue, BATCH)} more due</a>` : moreNew ? html`<a class="btn btn-primary" href="#/review?mode=new">Learn ${Math.min(moreNew, store.state.settings.newPerSession)} more new</a>` : ''}
-          <a class="btn" href="#/today">Back to Today</a>
+          ${finalMode ? finalNext() : moreDue ? html`<a class="btn btn-primary" href="#/review?mode=due">Review ${Math.min(moreDue, BATCH)} more due</a>` : moreNew ? html`<a class="btn btn-primary" href="#/review?mode=new">Learn ${Math.min(moreNew, store.state.settings.newPerSession)} more new</a>` : ''}
+          ${finalMode ? html`<a class="btn" href="#/final">Back to Final vocab</a>` : html`<a class="btn" href="#/today">Back to Today</a>`}
         </div>
       `);
       const h1 = main.querySelector('h1'); if (h1) h1.focus();

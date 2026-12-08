@@ -9,7 +9,8 @@
     "test": "node --test tests/*.test.js",
     "test:e2e": "node tests/e2e/smoke.js",
     "serve": "python3 -m http.server 8030",
-    "test:a11y": "node tests/e2e/a11y.js"
+    "test:a11y": "node tests/e2e/a11y.js",
+    "test:finals": "node tests/e2e/finals.js"
   },
   "engines": {
     "node": ">=18"

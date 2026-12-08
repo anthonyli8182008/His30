@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>History 30 final: flashcards</title>
+  <meta name="description" content="Flashcards for the History 30 cumulative final: the 59 terms most likely to come up, one card at a time.">
+  <meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121a2e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='7' width='24' height='18' rx='3' fill='%232a4a9e'/%3E%3Crect x='8' y='13' width='16' height='2.5' rx='1.25' fill='%23fff'/%3E%3Crect x='11' y='17.5' width='10' height='2' rx='1' fill='%23fff' opacity='.7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the card</a>
+
+  <header class="top">
+    <a class="brand" href="#cards">History 30 final</a>
+    <p class="countdown" id="countdown"></p>
+    <nav class="views" aria-label="View">
+      <a href="#cards" id="tab-cards">Cards</a>
+      <a href="#list" id="tab-list">All terms</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="noscript">This flashcard app needs JavaScript. Please turn it on and reload.</p></noscript>
+
+    <section id="view-cards" aria-labelledby="cards-title">
+      <h1 id="cards-title" class="sr-only" tabindex="-1">Flashcards</h1>
+
+      <div class="deckbar">
+        <label class="deck-label" for="deck">Deck</label>
+        <select id="deck"></select>
+        <button type="button" class="chip" id="shuffle" aria-pressed="false">Shuffle</button>
+      </div>
+
+      <div class="strip" id="strip" aria-hidden="true"></div>
+      <div class="meta">
+        <p class="legend" id="legend"></p>
+        <p class="position" id="position"></p>
+      </div>
+
+      <div class="stage">
+        <article class="card" id="card"></article>
+      </div>
+
+      <div class="controls" id="controls">
+        <div class="marks">
+          <button type="button" class="btn btn-learning" id="btn-learning" aria-pressed="false" aria-keyshortcuts="1">Still learning</button>
+          <button type="button" class="btn btn-got" id="btn-got" aria-pressed="false" aria-keyshortcuts="2">Got it</button>
+        </div>
+        <div class="moves">
+          <button type="button" class="btn btn-quiet" id="btn-prev" aria-keyshortcuts="ArrowLeft">Previous</button>
+          <button type="button" class="btn btn-flip" id="btn-flip" aria-keyshortcuts="Space">Show answer</button>
+          <button type="button" class="btn btn-quiet" id="btn-next" aria-keyshortcuts="ArrowRight">Next</button>
+        </div>
+        <p class="keys">Keys: <kbd>Space</kbd> flip, <kbd>←</kbd> <kbd>→</kbd> move, <kbd>1</kbd> still learning, <kbd>2</kbd> got it</p>
+      </div>
+    </section>
+
+    <section id="view-list" aria-labelledby="list-title" hidden>
+      <h1 id="list-title" tabindex="-1"></h1>
+      <p class="intro" id="list-intro"></p>
+      <div class="list-tools">
+        <input type="search" id="search" placeholder="Search terms and definitions" aria-label="Search terms and definitions" autocomplete="off">
+        <div class="filters" role="group" aria-label="Show terms">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="learning" aria-pressed="false">Still learning</button>
+          <button type="button" class="chip" data-filter="none" aria-pressed="false">Not marked</button>
+          <button type="button" class="chip" data-filter="got" aria-pressed="false">Got it</button>
+        </div>
+      </div>
+      <div id="list"></div>
+      <p class="list-empty" id="list-empty" hidden></p>
+      <p class="reset"><button type="button" class="link" id="btn-reset">Clear all my marks</button></p>
+    </section>
+  </main>
+
+  <div class="sr-only" id="sr" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

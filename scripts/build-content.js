@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /*
- * build-content.js — compiles the study content in /content into app/data/content.js.
+ * build-content.js — compiles the study content in /content into app/data/content.js, plus the
+ * finals-only flashcard app's deck (finals/data.js, built from content/final-vocab.json).
  *
- *   node scripts/build-content.js           validate + write app/data/content.js
- *   node scripts/build-content.js --check   validate + fail if app/data/content.js is out of date
+ *   node scripts/build-content.js           validate + write app/data/content.js and finals/data.js
+ *   node scripts/build-content.js --check   validate + fail if either generated file is out of date
  *
  * Why a generated .js file instead of fetching JSON? The app must work when opened straight from disk
  * (file://), where browsers block fetch(); a script tag that sets window.H30_CONTENT always works.
@@ -14,11 +15,12 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { validateReading } = require('./lib/validate');
+const { validateReading, validateFinalVocab } = require('./lib/validate');
 
 const ROOT = path.resolve(__dirname, '..');
 const CONTENT = path.join(ROOT, 'content');
 const OUT = path.join(ROOT, 'app', 'data', 'content.js');
+const FINALS_OUT = path.join(ROOT, 'finals', 'data.js');
 const check = process.argv.includes('--check');
 
 const readJSON = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
@@ -160,6 +162,14 @@ function build() {
   const order = (t) => Math.min(...t.weeks) * 1000 - t.importance * 100;
   const allTerms = [...terms.values()].sort((a, b) => order(a) - order(b) || b.centrality - a.centrality || a.term.localeCompare(b.term));
 
+  // ---- final exam vocab (a curated list of term ids; optional) ----
+  const finalPath = path.join(CONTENT, 'final-vocab.json');
+  let finalVocab = null;
+  if (fs.existsSync(finalPath)) {
+    try { finalVocab = readJSON(finalPath); } catch (e) { errors.push(`final-vocab.json: invalid JSON — ${e.message}`); }
+    if (finalVocab) validateFinalVocab(finalVocab, terms).forEach((e) => errors.push(`final-vocab.json: ${e}`));
+  }
+
   return {
     generated: new Date().toISOString().slice(0, 10),
     course: { title: course.title, subtitle: course.subtitle, term: course.term, note: course.note, weeks: course.weeks, exams: course.exams, grading: course.grading, letterGrades: course.letterGrades, books: course.books },
@@ -170,27 +180,90 @@ function build() {
     questions,
     timeline,
     essays,
+    finalVocab,
+  };
+}
+
+/*
+ * The finals app gets a small, self-contained deck: one card per final-vocab pick, carrying only what a
+ * flashcard back needs (identification, a couple of significance statements from different readings, a few
+ * key facts and pitfalls) plus the terms folded into that pick.
+ */
+function buildFinals(d) {
+  const fv = d.finalVocab;
+  if (!fv) return null;
+  const byId = new Map(d.terms.map((t) => [t.id, t]));
+  const rd = new Map(d.readings.map((r) => [r.id, r]));
+  const author = (rid) => (rd.get(rid) || {}).authorShort || rid;
+  const exam = d.course.exams.find((e) => e.id === 'final') || {};
+  // Round-robin over readings so two statements show two different readings' angles on the term.
+  const pickSigs = (t, n) => {
+    const groups = new Map();
+    for (const sg of t.significance || []) { if (!groups.has(sg.reading)) groups.set(sg.reading, []); groups.get(sg.reading).push(sg); }
+    const out = [];
+    for (let i = 0; out.length < n && [...groups.values()].some((g) => g.length > i); i++) {
+      for (const g of groups.values()) if (g[i] && out.length < n) out.push(g[i]);
+    }
+    return out;
+  };
+  const cards = [];
+  for (const u of fv.units) {
+    for (const e of u.terms) {
+      const t = byId.get(e.id);
+      if (!t) continue;
+      cards.push({
+        id: t.id,
+        unit: u.id,
+        term: t.term,
+        aka: (t.aka || []).slice(0, 4),
+        when: t.when || '',
+        readings: [...new Set(t.readings.map(author))],
+        why: e.why,
+        ident: t.identification,
+        sig: pickSigs(t, 2).map((sg) => ({ x: sg.x, y: sg.y, z: sg.z, by: author(sg.reading) })),
+        facts: (t.keyFacts || []).slice(0, 4),
+        watch: (t.pitfalls || []).slice(0, 2),
+        also: (e.also || []).map((id) => byId.get(id)).filter(Boolean).map((a) => ({ term: a.term, when: a.when || '', ident: a.identification })),
+      });
+    }
+  }
+  return {
+    course: d.course.title,
+    exam: { name: exam.name || 'Final exam', date: String(exam.date || '').slice(0, 10) },
+    intro: fv.intro,
+    units: fv.units.map((u) => ({ id: u.id, title: u.title, weeks: u.weeks })),
+    cards,
   };
 }
 
 const data = build();
+const finals = buildFinals(data);
 warnings.forEach((w) => console.log('warn  ' + w));
 errors.forEach((e) => console.log('ERROR ' + e));
 const body = JSON.stringify(Object.assign({}, data, { generated: 'GENERATED' }));
 const out = `/* GENERATED by scripts/build-content.js from /content — do not edit by hand. Run: npm run build */\nwindow.H30_CONTENT = ${body.replace('"generated":"GENERATED"', `"generated":"${data.generated}"`)};\n`;
-const stats = `${data.readings.length} readings · ${data.terms.length} terms · ${data.questions.length} questions · ${data.timeline.length} timeline events · ${data.essays.length} essay prompts`;
+const finalPicks = data.finalVocab ? data.finalVocab.units.reduce((n, u) => n + u.terms.length, 0) : 0;
+const stats = `${data.readings.length} readings · ${data.terms.length} terms · ${data.questions.length} questions · ${data.timeline.length} timeline events · ${data.essays.length} essay prompts${finalPicks ? ` · ${finalPicks} final-vocab picks` : ''}`;
 
 if (errors.length) {
   console.log(`\n✗ ${errors.length} error(s). Fix them before building.`);
   process.exit(1);
 }
+const finalsOut = finals && `/* GENERATED by scripts/build-content.js from content/final-vocab.json — do not edit by hand. Run: npm run build */\nwindow.FINALS = ${JSON.stringify(finals)};\n`;
 if (check) {
-  const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
+  // Compare with line endings normalised: a Windows checkout (core.autocrlf) turns the generated LF into CRLF.
+  const read = (p) => (fs.existsSync(p) ? fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n') : '');
   const strip = (s) => s.replace(/"generated":"[^"]*"/, '');
-  if (strip(current) !== strip(out)) { console.log('\n✗ app/data/content.js is out of date. Run: npm run build'); process.exit(1); }
-  console.log(`✓ content.js is up to date (${stats})`);
+  if (strip(read(OUT)) !== strip(out)) { console.log('\n✗ app/data/content.js is out of date. Run: npm run build'); process.exit(1); }
+  if (finalsOut && read(FINALS_OUT) !== finalsOut) { console.log('\n✗ finals/data.js is out of date. Run: npm run build'); process.exit(1); }
+  console.log(`✓ content.js${finalsOut ? ' and finals/data.js are' : ' is'} up to date (${stats})`);
 } else {
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, out);
   console.log(`✓ wrote app/data/content.js — ${stats} (${(out.length / 1024).toFixed(0)} KB)`);
+  if (finalsOut) {
+    fs.mkdirSync(path.dirname(FINALS_OUT), { recursive: true });
+    fs.writeFileSync(FINALS_OUT, finalsOut);
+    console.log(`✓ wrote finals/data.js — ${finals.cards.length} cards (${(finalsOut.length / 1024).toFixed(0)} KB)`);
+  }
 }

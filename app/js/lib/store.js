@@ -21,7 +21,7 @@
       textSize: 'm',            // s | m | l | xl
       motion: 'system',         // system | reduce
       examId: 'auto',           // auto = next upcoming exam
-      finalScope: 'new',        // new | cumulative
+      finalScope: 'cumulative', // new | cumulative (the final covers the whole course)
       examDates: {},            // overrides, e.g. { final: '2026-12-14T08:00' }
       dailyMinutes: 60,
       newPerSession: 20,

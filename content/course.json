@@ -289,8 +289,7 @@
       "id": "final",
       "name": "Final Exam",
       "short": "Final",
-      "date": "2026-12-14T08:00",
-      "dateEstimated": true,
+      "date": "2026-12-18T08:00",
       "weeks": [
         12,
         13,
@@ -310,7 +309,7 @@
         15
       ],
       "weight": 25,
-      "note": "The syllabus does not give the final's date or say whether it is cumulative. The date shown is an estimate (the first day of Berkeley's finals week) — set the real date on the Plan page once it is announced."
+      "note": "Friday, December 18. Cumulative: it covers the whole course, from the first week on. The start time shown is a placeholder; check the exam schedule for the time and room."
     }
   ],
   "grading": [

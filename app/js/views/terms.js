@@ -94,6 +94,15 @@
       <span class="small muted">Next review ${dueIn <= 0 ? 'now' : 'in ' + U.fmtInterval(dueIn)}</span>`;
   }
 
+  // Whether the term is on the final vocab list — as a pick, or folded in under one.
+  function finalMark(t) {
+    const FV = C.finalVocab;
+    if (!FV) return '';
+    if (FV.pick(t.id)) return html`<a class="chip" href="#/final">${ui.icon('flag', { size: 14 })} On your final vocab list</a>`;
+    const parent = FV.coveredBy(t.id) && C.term(FV.coveredBy(t.id));
+    return parent ? html`<a class="chip" href="#/terms/${parent.id}">${ui.icon('flag', { size: 14 })} Final vocab: covered under ${U.md(parent.term)}</a>` : '';
+  }
+
   function sigBlock(t) {
     const exam = S.activeExam();
     const scope = S.scopeWeeks(exam);
@@ -122,7 +131,7 @@
       ${ui.pageHeader({ kicker: html`${C.CATEGORY_LABEL[t.category]} · ${U.md(t.when)} · Week ${t.weeks.join(', ')}`, title: U.md(t.term),
         sub: t.aka && t.aka.length ? html`Also: ${U.md(t.aka.join(' · '))}` : '',
         actions: html`<a class="btn btn-primary" href="#/idgym/${t.id}">${ui.icon('pen')} Write this ID</a><a class="btn" href="#/review?terms=${t.id}">${ui.icon('review')} Drill</a>` })}
-      <div class="row" style="margin-bottom:1rem">${ui.stars(t.importance)} ${cardStatus(t)}</div>
+      <div class="row" style="margin-bottom:1rem">${ui.stars(t.importance)} ${cardStatus(t)} ${finalMark(t)}</div>
 
       ${hide ? html`<section class="card" id="try-first">
         <h2>Try it first</h2>
