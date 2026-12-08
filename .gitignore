@@ -1,3 +1,20 @@
+# This repository is public. It tracks only what GitHub Pages needs to publish the finals flashcard app:
+#   finals/      the app itself (index.html, app.js, style.css, data.js)
+#   .github/     the deploy workflow, and the README GitHub shows for this repository
+#   .gitignore   this file
+#
+# Everything else stays on this computer only and is never committed: the full study app (app/), its content
+# source and build scripts (content/, scripts/), tests, docs, package.json, the long README.md, and the course
+# materials (readings/, course-information/), which must not be published.
+#
+# This is an allowlist: anything new at the top level is ignored unless it is added below.
+/*
+!/.gitignore
+!/.github/
+!/finals/
+
+# Never commit these, even inside the folders above.
 node_modules/
 .DS_Store
+Thumbs.db
 *.log
